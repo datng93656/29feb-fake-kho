@@ -1342,7 +1342,7 @@ body.has-pending .fab-widget-btn:not(.has-custom-pos) {
 
 .fab-tabs {
   display: grid;
-  grid-template-columns: minmax(0, 0.92fr) minmax(0, 0.92fr) minmax(0, 1.16fr);
+  grid-template-columns: minmax(0, 0.84fr) minmax(0, 0.84fr) minmax(0, 1.32fr);
   gap: 4px;
   padding: 6px 8px;
   background: #ffffff;
