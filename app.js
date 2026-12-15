@@ -4,6 +4,17 @@
   const DEFAULT_SHEET_URL = 'https://docs.google.com/spreadsheets/d/1eSE3l3RjEzXFKuzmIt0ehFgLDe7C8FWiBNy9wNiZE6g/edit';
   const STORAGE_TICKS_KEY = '29feb_fake_kho_local_ticks_v1';
   const STORAGE_GAS_URL_KEY = '29feb_fake_kho_gas_url_v1';
+  const STORAGE_FAB_POS_KEY = '29feb_fake_kho_fab_pos_v1';
+  const STORAGE_FB_TAB_KEY = '29feb_fake_kho_feedback_tab_v1';
+  const STORAGE_FB_LOG_KEY = '29feb_fake_kho_feedback_log_v1';
+  const DRAG_THRESHOLD_PX = 6;
+
+  const TAB_LABELS = {
+    tab1: '🔥 Cần Fake Kho',
+    tab2: '🏭 Cần Gọi Xưởng',
+    tab3: '🔴 Đang Mở & Lỗi Đỏ',
+    tab4: '⛔ Đã Ngừng SX',
+  };
 
   const CHIP_LABELS = {
     all: 'Tất cả',
@@ -25,6 +36,10 @@
     gasUrl: '',
     localState: loadLocalState(),
     pendingNoteTarget: null,
+    fabOpen: false,
+    feedbackTab: loadFeedbackTab(),
+    feedbackLog: loadFeedbackLog(),
+    fabPos: loadFabPosition(),
   };
 
   const els = {
@@ -68,6 +83,22 @@
     btnSettingsSave: document.getElementById('btnSettingsSave'),
     toast: document.getElementById('toast'),
     toastText: document.getElementById('toastText'),
+    fabWidgetBtn: document.getElementById('fabWidgetBtn'),
+    fabCountBadge: document.getElementById('fabCountBadge'),
+    fabPopover: document.getElementById('fabPopover'),
+    fabSyncPill: document.getElementById('fabSyncPill'),
+    btnCloseFabPopover: document.getElementById('btnCloseFabPopover'),
+    fabPanelCompose: document.getElementById('fabPanelCompose'),
+    fabPanelGuide: document.getElementById('fabPanelGuide'),
+    fabContextPreview: document.getElementById('fabContextPreview'),
+    fabFeedbackForm: document.getElementById('fabFeedbackForm'),
+    fbSkuInput: document.getElementById('fbSkuInput'),
+    fbDescInput: document.getElementById('fbDescInput'),
+    btnFbSubmit: document.getElementById('btnFbSubmit'),
+    fbHistoryTitle: document.getElementById('fbHistoryTitle'),
+    btnFbCopyAll: document.getElementById('btnFbCopyAll'),
+    btnFbClearAll: document.getElementById('btnFbClearAll'),
+    fbHistoryList: document.getElementById('fbHistoryList'),
   };
 
   let toastTimer = null;
@@ -100,6 +131,54 @@
   function saveLocalState() {
     try {
       localStorage.setItem(STORAGE_TICKS_KEY, JSON.stringify(state.localState));
+    } catch (e) {}
+  }
+
+  function loadFabPosition() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(STORAGE_FAB_POS_KEY) || 'null');
+      if (raw && Number.isFinite(raw.left) && Number.isFinite(raw.top)) {
+        return { left: Number(raw.left), top: Number(raw.top) };
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  function saveFabPosition(pos) {
+    try {
+      if (pos && Number.isFinite(pos.left) && Number.isFinite(pos.top)) {
+        localStorage.setItem(STORAGE_FAB_POS_KEY, JSON.stringify({ left: pos.left, top: pos.top }));
+      } else {
+        localStorage.removeItem(STORAGE_FAB_POS_KEY);
+      }
+    } catch (e) {}
+  }
+
+  function loadFeedbackTab() {
+    try {
+      const saved = String(localStorage.getItem(STORAGE_FB_TAB_KEY) || '').trim();
+      if (saved === 'bug' || saved === 'idea' || saved === 'guide') return saved;
+    } catch (e) {}
+    return 'bug';
+  }
+
+  function saveFeedbackTab(tabKey) {
+    try {
+      localStorage.setItem(STORAGE_FB_TAB_KEY, tabKey);
+    } catch (e) {}
+  }
+
+  function loadFeedbackLog() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(STORAGE_FB_LOG_KEY) || '[]');
+      if (Array.isArray(raw)) return raw.slice(0, 50);
+    } catch (e) {}
+    return [];
+  }
+
+  function saveFeedbackLog() {
+    try {
+      localStorage.setItem(STORAGE_FB_LOG_KEY, JSON.stringify(state.feedbackLog.slice(0, 50)));
     } catch (e) {}
   }
 
@@ -395,11 +474,11 @@
     return lines.join('\n');
   }
 
-  async function copyChangesToClipboard() {
-    const text = buildCopySummaryText();
+  async function copyTextToClipboard(text, successMsg) {
     try {
       await navigator.clipboard.writeText(text);
-      showToast('Đã copy thay đổi — dán gửi Đạt / AI nhé!');
+      showToast(successMsg);
+      return true;
     } catch (e) {
       const ta = document.createElement('textarea');
       ta.value = text;
@@ -407,14 +486,21 @@
       ta.style.opacity = '0';
       document.body.appendChild(ta);
       ta.select();
+      let copied = false;
       try {
-        document.execCommand('copy');
-        showToast('Đã copy thay đổi — dán gửi Đạt / AI nhé!');
+        copied = document.execCommand('copy');
+        if (copied) showToast(successMsg);
+        else showToast('Không copy tự động được — hãy mở Console/Sheet.');
       } catch (e2) {
         showToast('Không copy tự động được — hãy mở Console/Sheet.');
       }
       document.body.removeChild(ta);
+      return copied;
     }
+  }
+
+  async function copyChangesToClipboard() {
+    await copyTextToClipboard(buildCopySummaryText(), 'Đã copy thay đổi — dán gửi Đạt / AI nhé!');
   }
 
   function renderUrgentStrip() {
@@ -940,6 +1026,8 @@
     els.btnResetLocal.classList.toggle('hidden', pendingCount === 0);
     els.stickyPendingBar.classList.toggle('hidden', pendingCount === 0);
     els.stickyPendingText.textContent = `${pendingCount} thay đổi đã lưu trên máy`;
+    document.body.classList.toggle('has-pending', pendingCount > 0);
+    if (state.fabOpen) positionFabPopover();
 
     if (state.gasUrl) {
       els.syncDot.className = 'sync-dot live';
@@ -957,6 +1045,7 @@
     els.syncText.textContent = updatedLabel
       ? `Dữ liệu ${updatedLabel} · ${(items.tab1 || []).length} Fake / ${(items.tab2 || []).length} Xưởng / ${(items.tab3 || []).length} Mở`
       : 'Sẵn sàng';
+    renderFeedbackWidgetMeta();
   }
 
   function renderTabsAndChips() {
@@ -969,6 +1058,7 @@
       btn.classList.toggle('active', btn.getAttribute('data-chip') === state.activeChip);
     });
     els.btnClearSearch.classList.toggle('hidden', !state.searchQuery);
+    updateFeedbackContextPreview();
   }
 
   function renderAll() {
@@ -1025,6 +1115,7 @@
 
     els.chkHideHandled.addEventListener('change', () => {
       state.hideHandled = Boolean(els.chkHideHandled.checked);
+      updateFeedbackContextPreview();
       renderActiveBoard();
     });
 
@@ -1147,6 +1238,481 @@
       renderAll();
       showToast(state.gasUrl ? 'Đã lưu GAS Web App URL.' : 'Đã xóa GAS URL, dùng chế độ lưu tạm.');
     });
+
+    bindFeedbackWidgetEvents();
+    bindFabDragAndToggle();
+  }
+
+  function getCurrentBoardContext() {
+    return {
+      tabKey: state.activeTab,
+      tabLabel: TAB_LABELS[state.activeTab] || state.activeTab,
+      chipKey: state.activeChip,
+      chipLabel: CHIP_LABELS[state.activeChip] || state.activeChip,
+      searchQuery: state.searchQuery.trim(),
+      hideHandled: Boolean(state.hideHandled),
+    };
+  }
+
+  function formatFeedbackContext(ctx) {
+    if (!ctx) return 'Chưa rõ ngữ cảnh';
+    const parts = [
+      ctx.tabLabel || TAB_LABELS[ctx.tabKey] || ctx.tabKey || 'Tab 1',
+      `Lọc: ${ctx.chipLabel || CHIP_LABELS[ctx.chipKey] || 'Tất cả'}`,
+    ];
+    if (ctx.searchQuery) parts.push(`Tìm: "${ctx.searchQuery}"`);
+    if (ctx.hideHandled) parts.push('Ẩn đã xử lý');
+    return parts.join(' · ');
+  }
+
+  function updateFeedbackContextPreview() {
+    if (!els.fabContextPreview) return;
+    const ctxText = formatFeedbackContext(getCurrentBoardContext());
+    els.fabContextPreview.textContent = `Ngữ cảnh tự bắt: ${ctxText}`;
+  }
+
+  function renderFeedbackWidgetMeta() {
+    const count = state.feedbackLog.length;
+    if (els.fabCountBadge) {
+      els.fabCountBadge.textContent = String(count);
+      els.fabCountBadge.classList.toggle('hidden', count === 0);
+    }
+    if (els.fabSyncPill) {
+      if (state.gasUrl) {
+        els.fabSyncPill.textContent = 'Sync Sheet ✓';
+        els.fabSyncPill.classList.add('is-gas');
+      } else {
+        els.fabSyncPill.textContent = 'Lưu máy';
+        els.fabSyncPill.classList.remove('is-gas');
+      }
+    }
+  }
+
+  function buildSingleFeedbackZaloText(entry) {
+    const heading = entry.type === 'idea'
+      ? '💡 Ý TƯỞNG BẢNG FAKE KHO'
+      : '🐛 BÁO LỖI BẢNG FAKE KHO';
+    const when = formatShortTime(entry.createdAt) || entry.createdAt;
+    const lines = [`${heading} (${when})`];
+    if (entry.sku) lines.push(`- Mã SP: ${entry.sku}`);
+    lines.push(`- Ngữ cảnh: ${formatFeedbackContext(entry.context)}`);
+    lines.push(`- Nội dung: ${entry.description}`);
+    return lines.join('\n');
+  }
+
+  function buildAllFeedbackZaloText() {
+    if (!state.feedbackLog.length) return 'Chưa có báo lỗi / ý tưởng nào.';
+    return state.feedbackLog.map((entry, idx) => `${idx + 1}. ${buildSingleFeedbackZaloText(entry)}`).join('\n\n');
+  }
+
+  function renderFeedbackHistory() {
+    if (!els.fbHistoryList) return;
+    const items = state.feedbackLog;
+    if (els.fbHistoryTitle) els.fbHistoryTitle.textContent = `Nhật ký đã lưu (${items.length})`;
+    if (els.btnFbCopyAll) els.btnFbCopyAll.classList.toggle('hidden', items.length < 2);
+    if (els.btnFbClearAll) els.btnFbClearAll.classList.toggle('hidden', items.length === 0);
+
+    if (!items.length) {
+      els.fbHistoryList.innerHTML = '<div class="fab-history-empty">Chưa có mục nào — ghi nhanh lỗi hoặc ý tưởng ở trên nhé!</div>';
+      renderFeedbackWidgetMeta();
+      return;
+    }
+
+    els.fbHistoryList.innerHTML = items.map(it => {
+      const isIdea = it.type === 'idea';
+      const badgeCls = isIdea ? 'fb-type-idea' : 'fb-type-bug';
+      const badgeText = isIdea ? '💡 Ý tưởng' : '🐛 Lỗi';
+      const syncTag = it.gasSynced ? ' · ✓ Sheet' : '';
+      return `
+        <article class="fab-history-item" data-fb-id="${escapeHtml(it.id)}">
+          <div class="fab-item-top">
+            <div class="fab-item-badges">
+              <span class="fb-type-badge ${badgeCls}">${badgeText}</span>
+              ${it.sku ? `<span class="fb-sku-pill">${escapeHtml(it.sku)}</span>` : ''}
+              <span class="fb-time-meta">${escapeHtml(formatShortTime(it.createdAt))}${escapeHtml(syncTag)}</span>
+            </div>
+            <button class="fb-item-del" type="button" data-fb-delete="${escapeHtml(it.id)}" title="Xóa mục này" aria-label="Xóa mục này">✕</button>
+          </div>
+          <p class="fb-item-desc">${escapeHtml(it.description)}</p>
+          <div class="fb-item-ctx">${escapeHtml(formatFeedbackContext(it.context))}</div>
+          <button class="fb-item-copy" type="button" data-fb-copy="${escapeHtml(it.id)}">📋 Copy gửi Zalo Đạt</button>
+        </article>
+      `;
+    }).join('');
+    renderFeedbackWidgetMeta();
+  }
+
+  function renderFeedbackTabs() {
+    const tab = state.feedbackTab;
+    document.querySelectorAll('.fab-tab-btn').forEach(btn => {
+      const isAct = btn.getAttribute('data-fb-tab') === tab;
+      btn.classList.toggle('active', isAct);
+      btn.setAttribute('aria-selected', String(isAct));
+    });
+
+    const isGuide = tab === 'guide';
+    if (els.fabPanelCompose) els.fabPanelCompose.classList.toggle('hidden', isGuide);
+    if (els.fabPanelGuide) els.fabPanelGuide.classList.toggle('hidden', !isGuide);
+
+    if (!isGuide && els.fbDescInput && els.btnFbSubmit) {
+      if (tab === 'idea') {
+        els.fbDescInput.placeholder = 'Ghi nhanh ý tưởng cải tiến quy trình hoặc tính năng mới cho bảng...';
+        els.btnFbSubmit.textContent = '💡 Lưu & gửi ý tưởng';
+        els.btnFbSubmit.classList.add('is-idea');
+      } else {
+        els.fbDescInput.placeholder = 'Mô tả nhanh lỗi gặp phải (vd: sai tồn kệ, nhầm màu, chưa ẩn mã ngừng SX)...';
+        els.btnFbSubmit.textContent = '🐛 Gửi báo lỗi';
+        els.btnFbSubmit.classList.remove('is-idea');
+      }
+    }
+    updateFeedbackContextPreview();
+    renderFeedbackHistory();
+  }
+
+  async function postFeedbackToGas(entry) {
+    if (!state.gasUrl) return false;
+    try {
+      const resp = await fetch(state.gasUrl, {
+        method: 'POST',
+        credentials: 'omit',
+        redirect: 'follow',
+        headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+        body: JSON.stringify({
+          action: 'feedback',
+          source: 'web_fake_kho',
+          feedbackId: entry.id,
+          type: entry.type,
+          typeLabel: entry.typeLabel,
+          sku: entry.sku,
+          description: entry.description,
+          context: entry.context,
+          contextText: formatFeedbackContext(entry.context),
+          createdAt: entry.createdAt,
+        }),
+      });
+      const json = await resp.json().catch(() => null);
+      if (json && json.ok) {
+        const target = state.feedbackLog.find(x => x.id === entry.id);
+        if (target) {
+          target.gasSynced = true;
+          target.gasStatus = 'synced';
+          saveFeedbackLog();
+          renderFeedbackHistory();
+        }
+        showToast('Đã lưu & gửi lên Google Sheet (Góp Ý & Lỗi)!');
+        return true;
+      }
+    } catch (err) {
+      // Quiet fallback: item is preserved locally with 1-tap Copy
+    }
+    return false;
+  }
+
+  function clampFabPosition(left, top) {
+    const btn = els.fabWidgetBtn;
+    if (!btn) return { left: 16, top: 16 };
+    const margin = 10;
+    const rect = btn.getBoundingClientRect();
+    const w = rect.width || 132;
+    const h = rect.height || 42;
+    const maxLeft = Math.max(margin, window.innerWidth - w - margin);
+    const maxTop = Math.max(margin, window.innerHeight - h - margin);
+    return {
+      left: Math.round(Math.min(Math.max(margin, left), maxLeft)),
+      top: Math.round(Math.min(Math.max(margin, top), maxTop)),
+    };
+  }
+
+  function applyFabPosition() {
+    const btn = els.fabWidgetBtn;
+    if (!btn) return;
+    if (!state.fabPos) {
+      btn.classList.remove('has-custom-pos');
+      btn.style.left = '';
+      btn.style.top = '';
+      btn.style.right = '';
+      btn.style.bottom = '';
+      return;
+    }
+    const clamped = clampFabPosition(state.fabPos.left, state.fabPos.top);
+    state.fabPos = clamped;
+    btn.classList.add('has-custom-pos');
+    btn.style.right = 'auto';
+    btn.style.bottom = 'auto';
+    btn.style.left = `${clamped.left}px`;
+    btn.style.top = `${clamped.top}px`;
+  }
+
+  function positionFabPopover() {
+    const btn = els.fabWidgetBtn;
+    const pop = els.fabPopover;
+    if (!btn || !pop || !state.fabOpen) return;
+
+    const margin = 10;
+    const gap = 10;
+    const vw = window.innerWidth;
+    const vh = window.innerHeight;
+    const fab = btn.getBoundingClientRect();
+
+    const maxAllowedH = vw < 600
+      ? Math.max(240, Math.min(460, vh - fab.height - margin * 2 - gap))
+      : Math.max(260, Math.min(500, vh - margin * 2));
+    pop.style.maxHeight = `${Math.round(maxAllowedH)}px`;
+
+    const popRect = pop.getBoundingClientRect();
+    const popW = popRect.width || Math.min(368, vw - margin * 2);
+    const popH = popRect.height || Math.min(440, maxAllowedH);
+
+    const spaceAbove = fab.top - margin - gap;
+    const spaceBelow = vh - fab.bottom - margin - gap;
+    const spaceLeft = fab.left - margin - gap;
+    const spaceRight = vw - fab.right - margin - gap;
+
+    let left;
+    let top;
+
+    if (spaceAbove >= popH || spaceAbove >= spaceBelow) {
+      top = fab.top - popH - gap;
+      left = (fab.left + fab.width / 2 > vw / 2) ? (fab.right - popW) : fab.left;
+    } else if (spaceBelow >= popH) {
+      top = fab.bottom + gap;
+      left = (fab.left + fab.width / 2 > vw / 2) ? (fab.right - popW) : fab.left;
+    } else if (spaceLeft >= popW) {
+      left = fab.left - popW - gap;
+      top = fab.bottom - popH;
+    } else if (spaceRight >= popW) {
+      left = fab.right + gap;
+      top = fab.bottom - popH;
+    } else {
+      top = spaceAbove >= spaceBelow ? (fab.top - popH - gap) : (fab.bottom + gap);
+      left = (fab.left + fab.width / 2 > vw / 2) ? (fab.right - popW) : fab.left;
+    }
+
+    const maxLeft = Math.max(margin, vw - popW - margin);
+    const maxTop = Math.max(margin, vh - popH - margin);
+    left = Math.round(Math.min(Math.max(margin, left), maxLeft));
+    top = Math.round(Math.min(Math.max(margin, top), maxTop));
+
+    pop.style.left = `${left}px`;
+    pop.style.top = `${top}px`;
+    pop.style.right = 'auto';
+    pop.style.bottom = 'auto';
+  }
+
+  function setFabOpen(isOpen) {
+    state.fabOpen = Boolean(isOpen);
+    if (els.fabWidgetBtn) {
+      els.fabWidgetBtn.classList.toggle('is-open', state.fabOpen);
+      els.fabWidgetBtn.setAttribute('aria-expanded', String(state.fabOpen));
+    }
+    if (els.fabPopover) {
+      els.fabPopover.classList.toggle('hidden', !state.fabOpen);
+    }
+    if (state.fabOpen) {
+      renderFeedbackTabs();
+      positionFabPopover();
+    }
+  }
+
+  function bindFeedbackWidgetEvents() {
+    document.querySelectorAll('.fab-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const nextTab = btn.getAttribute('data-fb-tab') || 'bug';
+        if (nextTab !== 'bug' && nextTab !== 'idea' && nextTab !== 'guide') return;
+        state.feedbackTab = nextTab;
+        saveFeedbackTab(nextTab);
+        renderFeedbackTabs();
+        positionFabPopover();
+      });
+    });
+
+    if (els.btnCloseFabPopover) {
+      els.btnCloseFabPopover.addEventListener('click', () => setFabOpen(false));
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && state.fabOpen) setFabOpen(false);
+    });
+
+    if (els.fabFeedbackForm) {
+      els.fabFeedbackForm.addEventListener('submit', async e => {
+        e.preventDefault();
+        const desc = els.fbDescInput ? els.fbDescInput.value.trim() : '';
+        if (!desc) {
+          showToast('Nhập mô tả nhanh trước khi lưu nhé!');
+          if (els.fbDescInput) els.fbDescInput.focus();
+          return;
+        }
+        const sku = els.fbSkuInput ? els.fbSkuInput.value.trim().toUpperCase() : '';
+        const type = state.feedbackTab === 'idea' ? 'idea' : 'bug';
+        const entry = {
+          id: `fb_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+          type,
+          typeLabel: type === 'idea' ? '💡 Ý tưởng' : '🐛 Lỗi',
+          sku,
+          description: desc,
+          context: getCurrentBoardContext(),
+          createdAt: new Date().toISOString(),
+          gasSynced: false,
+          gasStatus: state.gasUrl ? 'pending' : 'local_only',
+        };
+        state.feedbackLog = [entry, ...state.feedbackLog].slice(0, 50);
+        saveFeedbackLog();
+        if (els.fbSkuInput) els.fbSkuInput.value = '';
+        if (els.fbDescInput) els.fbDescInput.value = '';
+        renderFeedbackHistory();
+        positionFabPopover();
+
+        if (state.gasUrl) {
+          const synced = await postFeedbackToGas(entry);
+          if (!synced) showToast('Đã lưu trên máy — dùng nút Copy gửi Zalo Đạt nhé!');
+        } else {
+          showToast('Đã lưu trên máy — chạm 📋 Copy gửi Zalo Đạt nhé!');
+        }
+      });
+    }
+
+    if (els.fbHistoryList) {
+      els.fbHistoryList.addEventListener('click', e => {
+        const copyBtn = e.target.closest('[data-fb-copy]');
+        if (copyBtn) {
+          const id = copyBtn.getAttribute('data-fb-copy');
+          const entry = state.feedbackLog.find(x => x.id === id);
+          if (entry) {
+            copyTextToClipboard(buildSingleFeedbackZaloText(entry), 'Đã copy — dán gửi Zalo Đạt nhé!');
+          }
+          return;
+        }
+        const delBtn = e.target.closest('[data-fb-delete]');
+        if (delBtn) {
+          const id = delBtn.getAttribute('data-fb-delete');
+          state.feedbackLog = state.feedbackLog.filter(x => x.id !== id);
+          saveFeedbackLog();
+          renderFeedbackHistory();
+          positionFabPopover();
+          showToast('Đã xóa mục khỏi nhật ký.');
+        }
+      });
+    }
+
+    if (els.btnFbCopyAll) {
+      els.btnFbCopyAll.addEventListener('click', () => {
+        copyTextToClipboard(buildAllFeedbackZaloText(), 'Đã copy toàn bộ nhật ký gửi Zalo Đạt!');
+      });
+    }
+
+    if (els.btnFbClearAll) {
+      els.btnFbClearAll.addEventListener('click', () => {
+        state.feedbackLog = [];
+        saveFeedbackLog();
+        renderFeedbackHistory();
+        positionFabPopover();
+        showToast('Đã xóa sạch nhật ký góp ý trên máy.');
+      });
+    }
+
+    window.addEventListener('resize', () => {
+      if (state.fabPos) applyFabPosition();
+      if (state.fabOpen) positionFabPopover();
+    });
+  }
+
+  function bindFabDragAndToggle() {
+    const btn = els.fabWidgetBtn;
+    if (!btn) return;
+
+    let dragState = null;
+    let suppressClickUntil = 0;
+    let ignoreMouseUntil = 0;
+
+    function startDrag(clientX, clientY, mode, touchId) {
+      const rect = btn.getBoundingClientRect();
+      dragState = {
+        mode,
+        touchId,
+        startX: clientX,
+        startY: clientY,
+        startLeft: rect.left,
+        startTop: rect.top,
+        moved: false,
+      };
+    }
+
+    function moveDrag(clientX, clientY, event) {
+      if (!dragState) return;
+      const dx = clientX - dragState.startX;
+      const dy = clientY - dragState.startY;
+      if (!dragState.moved) {
+        if (Math.hypot(dx, dy) <= DRAG_THRESHOLD_PX) return;
+        dragState.moved = true;
+        btn.classList.add('is-dragging');
+      }
+      if (event && event.cancelable) event.preventDefault();
+      const next = clampFabPosition(dragState.startLeft + dx, dragState.startTop + dy);
+      state.fabPos = next;
+      applyFabPosition();
+      if (state.fabOpen) positionFabPopover();
+    }
+
+    function endDrag() {
+      if (!dragState) return;
+      const wasMoved = dragState.moved;
+      const wasTouch = dragState.mode === 'touch';
+      dragState = null;
+      btn.classList.remove('is-dragging');
+      if (wasMoved) {
+        suppressClickUntil = Date.now() + 350;
+        saveFabPosition(state.fabPos);
+      }
+      if (wasTouch) {
+        ignoreMouseUntil = Date.now() + 500;
+      }
+    }
+
+    btn.addEventListener('mousedown', e => {
+      if (e.button !== 0) return;
+      if (Date.now() < ignoreMouseUntil) return;
+      startDrag(e.clientX, e.clientY, 'mouse', null);
+    });
+
+    document.addEventListener('mousemove', e => {
+      if (!dragState || dragState.mode !== 'mouse') return;
+      moveDrag(e.clientX, e.clientY, e);
+    });
+
+    document.addEventListener('mouseup', () => {
+      if (!dragState || dragState.mode !== 'mouse') return;
+      endDrag();
+    });
+
+    btn.addEventListener('touchstart', e => {
+      if (!e.changedTouches || !e.changedTouches.length) return;
+      const t = e.changedTouches[0];
+      startDrag(t.clientX, t.clientY, 'touch', t.identifier);
+    }, { passive: true });
+
+    document.addEventListener('touchmove', e => {
+      if (!dragState || dragState.mode !== 'touch') return;
+      const touch = Array.from(e.touches).find(t => t.identifier === dragState.touchId) || e.touches[0];
+      if (!touch) return;
+      moveDrag(touch.clientX, touch.clientY, e);
+    }, { passive: false });
+
+    document.addEventListener('touchend', e => {
+      if (!dragState || dragState.mode !== 'touch') return;
+      const ended = Array.from(e.changedTouches || []).some(t => t.identifier === dragState.touchId);
+      if (ended || e.touches.length === 0) endDrag();
+    });
+
+    document.addEventListener('touchcancel', () => {
+      if (!dragState || dragState.mode !== 'touch') return;
+      endDrag();
+    });
+
+    btn.addEventListener('click', () => {
+      if (Date.now() < suppressClickUntil) return;
+      setFabOpen(!state.fabOpen);
+    });
   }
 
   function init() {
@@ -1155,6 +1721,8 @@
       els.btnSettings.classList.remove('hidden');
     }
     bindEvents();
+    applyFabPosition();
+    renderFeedbackTabs();
     fetchData(true);
   }
 

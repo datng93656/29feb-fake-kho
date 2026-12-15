@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" href="logo-29feb.png" />
   <link rel="apple-touch-icon" href="logo-29feb.png" />
   <title>29FEB · Fake Kho &amp; Gọi Hàng</title>
-  <link rel="stylesheet" href="styles.css?v=20261215v1" />
+  <link rel="stylesheet" href="styles.css?v=20261215v2" />
 </head>
 <body>
   <div class="board-shell">
@@ -198,11 +198,117 @@
     </div>
   </div>
 
+  <!-- Draggable Floating Action Button & Non-Modal Popover -->
+  <button
+    id="fabWidgetBtn"
+    class="fab-widget-btn"
+    type="button"
+    aria-label="Mở hộp Báo lỗi, Ý tưởng và Hướng dẫn 30s"
+    aria-expanded="false"
+    aria-controls="fabPopover"
+    title="Kéo để di chuyển · Chạm để Báo lỗi / Ý tưởng / Hướng dẫn 30s"
+  >
+    <span class="fab-icon" aria-hidden="true">💬</span>
+    <span class="fab-label">Báo lỗi · HD</span>
+    <span id="fabCountBadge" class="fab-count-badge hidden">0</span>
+  </button>
+
+  <aside
+    id="fabPopover"
+    class="fab-popover hidden"
+    role="region"
+    aria-label="Hỗ trợ nhanh: Báo lỗi, Ý tưởng và Hướng dẫn 30s"
+  >
+    <div class="fab-popover-head">
+      <div class="fab-popover-title-wrap">
+        <span class="fab-popover-title">Góp ý &amp; Hướng dẫn</span>
+        <span id="fabSyncPill" class="fab-sync-pill">Lưu máy</span>
+      </div>
+      <button id="btnCloseFabPopover" class="fab-close-btn" type="button" aria-label="Đóng hộp hỗ trợ">✕</button>
+    </div>
+
+    <div class="fab-tabs" role="tablist" aria-label="Chế độ hỗ trợ nhanh">
+      <button class="fab-tab-btn active" role="tab" aria-selected="true" data-fb-tab="bug" type="button">🐛 Báo lỗi</button>
+      <button class="fab-tab-btn" role="tab" aria-selected="false" data-fb-tab="idea" type="button">💡 Ý tưởng</button>
+      <button class="fab-tab-btn" role="tab" aria-selected="false" data-fb-tab="guide" type="button">📖 Hướng dẫn 30s</button>
+    </div>
+
+    <div class="fab-popover-body">
+      <div id="fabPanelCompose" class="fab-panel">
+        <div id="fabContextPreview" class="fab-context-chip">Ngữ cảnh: Đang tải...</div>
+
+        <form id="fabFeedbackForm" class="fab-form" novalidate>
+          <input
+            id="fbSkuInput"
+            class="fab-input"
+            type="text"
+            maxlength="40"
+            placeholder="Mã SP / Biến thể (tuỳ chọn, vd A632, CV77)..."
+            autocomplete="off"
+          />
+          <textarea
+            id="fbDescInput"
+            class="fab-textarea"
+            rows="3"
+            maxlength="600"
+            placeholder="Mô tả nhanh lỗi gặp phải (vd: sai tồn kệ, nhầm màu, chưa ẩn mã ngừng SX)..."
+          ></textarea>
+          <div class="fab-form-actions">
+            <button id="btnFbSubmit" class="fab-submit-btn" type="submit">🐛 Gửi báo lỗi</button>
+          </div>
+        </form>
+
+        <div class="fab-history-wrap">
+          <div class="fab-history-head">
+            <span id="fbHistoryTitle" class="fab-history-title">Nhật ký trên máy (0)</span>
+            <div class="fab-history-tools">
+              <button id="btnFbCopyAll" class="fab-mini-btn hidden" type="button">📋 Copy hết</button>
+              <button id="btnFbClearAll" class="fab-mini-btn fab-mini-danger hidden" type="button">Xóa hết</button>
+            </div>
+          </div>
+          <div id="fbHistoryList" class="fab-history-list">
+            <div class="fab-history-empty">Chưa có mục nào — ghi nhanh lỗi hoặc ý tưởng ở trên nhé!</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="fabPanelGuide" class="fab-panel hidden">
+        <div class="fab-guide-list">
+          <div class="fab-guide-card guide-red">
+            <div class="fab-guide-head">a) 🚨 Khung Đỏ đầu trang</div>
+            <p class="fab-guide-text">Gom 3 việc gấp nhất: <strong>Lỗi Đỏ</strong>, <strong>Đắp +30 Gấp</strong> và <strong>Cháy Kệ 0-3N</strong>. Chạm thẳng vào bất kỳ mã nào để nhảy đúng Tab và lọc sẵn mã đó.</p>
+          </div>
+          <div class="fab-guide-card">
+            <div class="fab-guide-head">b) 🗂️ 4 Tab chuyên biệt</div>
+            <ul class="fab-guide-bullets">
+              <li><strong>🔥 Cần Fake Kho:</strong> Biến thể sắp hết kệ, cần bật Fake trên sàn.</li>
+              <li><strong>🏭 Cần Gọi Xưởng:</strong> Mã cần gọi thêm xưởng hoặc DSX trễ hẹn.</li>
+              <li><strong>🔴 Đang Mở &amp; Lỗi Đỏ:</strong> Lệch PO, nhãn sẵn hàng, chiến dịch cần gỡ.</li>
+              <li><strong>⛔ Đã Ngừng SX:</strong> Danh sách mã/biến thể ngừng bán (A600...).</li>
+            </ul>
+          </div>
+          <div class="fab-guide-card">
+            <div class="fab-guide-head">c) ☑️ Tick 2 cấp (Mã cha · Biến thể · Đã xử lý)</div>
+            <ul class="fab-guide-bullets">
+              <li><strong>☑ Đã Fake / Đã Gọi / Đã xử lý:</strong> Đánh dấu việc đã làm xong.</li>
+              <li><strong>⛔ Ngừng Biến thể:</strong> Chỉ tắt riêng 1 màu/size (các màu khác vẫn bán bình thường).</li>
+              <li><strong>⛔ Ngừng Mã cha:</strong> Tắt cả mã sang Tab 4 (muốn mở lại chỉ cần bỏ tick ở Tab 4).</li>
+            </ul>
+          </div>
+          <div class="fab-guide-card guide-accent">
+            <div class="fab-guide-head">d) 📋 Copy gửi Đạt/AI &amp; Nút lơ lửng</div>
+            <p class="fab-guide-text">Mọi tick tự lưu trên máy (hoặc tự đồng bộ Sheet nếu đã bật GAS). Xong việc bấm <strong>📋 Copy thay đổi gửi Đạt/AI</strong> dán Zalo. Nút lơ lửng góc dưới kéo thả tự do quanh màn hình — chạm để <strong>🐛 Báo lỗi</strong> (tự gắn Tab &amp; lọc đang xem) hoặc ghi <strong>💡 Ý tưởng</strong> rồi copy gửi Đạt.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
   <!-- Toast -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite">
     <span id="toastText" class="toast-text"></span>
   </div>
 
-  <script src="app.js?v=20261215v1"></script>
+  <script src="app.js?v=20261215v2"></script>
 </body>
 </html>
