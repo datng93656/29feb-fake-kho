@@ -1265,8 +1265,8 @@ body.has-pending .fab-widget-btn:not(.has-custom-pos) {
 .fab-popover {
   position: fixed;
   z-index: 45;
-  width: min(368px, calc(100vw - 20px));
-  max-height: min(500px, calc(100vh - 88px));
+  width: min(376px, calc(100vw - 20px));
+  max-height: min(540px, calc(100vh - 88px));
   background: #ffffff;
   color: var(--ink);
   border: 1.5px solid var(--border-strong);
@@ -1342,7 +1342,7 @@ body.has-pending .fab-widget-btn:not(.has-custom-pos) {
 
 .fab-tabs {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 0.92fr) minmax(0, 1.16fr);
   gap: 4px;
   padding: 6px 8px;
   background: #ffffff;
@@ -1352,7 +1352,7 @@ body.has-pending .fab-widget-btn:not(.has-custom-pos) {
 
 .fab-tab-btn {
   height: 32px;
-  padding: 0 6px;
+  padding: 0 5px;
   border-radius: 8px;
   border: 1px solid transparent;
   background: var(--surface-muted);
@@ -1362,6 +1362,13 @@ body.has-pending .fab-widget-btn:not(.has-custom-pos) {
   white-space: nowrap;
   cursor: pointer;
   transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+
+@media (max-width: 420px) {
+  .fab-tab-btn {
+    font-size: 11px;
+    padding: 0 4px;
+  }
 }
 
 .fab-tab-btn.active {

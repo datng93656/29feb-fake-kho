@@ -1456,11 +1456,11 @@
 
     const maxAllowedH = vw < 600
       ? Math.max(240, Math.min(460, vh - fab.height - margin * 2 - gap))
-      : Math.max(260, Math.min(500, vh - margin * 2));
+      : Math.max(260, Math.min(540, vh - margin * 2));
     pop.style.maxHeight = `${Math.round(maxAllowedH)}px`;
 
     const popRect = pop.getBoundingClientRect();
-    const popW = popRect.width || Math.min(368, vw - margin * 2);
+    const popW = popRect.width || Math.min(376, vw - margin * 2);
     const popH = popRect.height || Math.min(440, maxAllowedH);
 
     const spaceAbove = fab.top - margin - gap;
