@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <meta name="darkreader-lock" />
+  <meta name="theme-color" content="#f6f4f1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="icon" type="image/png" href="logo-29feb.png" />
+  <link rel="apple-touch-icon" href="logo-29feb.png" />
+  <title>29FEB · Fake Kho &amp; Gọi Hàng</title>
+  <link rel="stylesheet" href="styles.css?v=20261215v1" />
+</head>
+<body>
+  <div class="board-shell">
+    <!-- Sticky Top Header -->
+    <header class="board-topbar">
+      <div class="brand-cluster">
+        <div class="brand-logo-wrap">
+          <img src="logo-29feb.png" alt="29feb.closet" class="brand-logo-img" />
+        </div>
+        <div class="brand-copy">
+          <h1>Fake Kho &amp; Gọi Hàng</h1>
+          <div class="sync-inline" role="status" aria-live="polite">
+            <span id="syncDot" class="sync-dot"></span>
+            <span id="syncText" class="sync-text">Đang tải dữ liệu...</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <a
+          id="btnSheetLink"
+          class="tool-btn tool-btn-sheet"
+          href="https://docs.google.com/spreadsheets/d/1eSE3l3RjEzXFKuzmIt0ehFgLDe7C8FWiBNy9wNiZE6g/edit"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Mở Google Sheet 4 tab"
+        >
+          <span aria-hidden="true">📊</span>
+          <span class="tool-label">Google Sheet</span>
+        </a>
+
+        <button id="btnCopyChanges" class="tool-btn tool-btn-copy" type="button" title="Copy danh sách tick gửi Đạt / AI">
+          <span aria-hidden="true">📋</span>
+          <span class="tool-label">Copy thay đổi gửi Đạt/AI</span>
+          <span id="pendingCountBadge" class="tool-badge hidden">0</span>
+        </button>
+
+        <button id="btnRefresh" class="icon-tool-btn" type="button" title="Làm mới dữ liệu" aria-label="Làm mới dữ liệu">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+          </svg>
+        </button>
+
+        <button id="btnSettings" class="icon-tool-btn hidden" type="button" title="Cài đặt GAS Web App" aria-label="Cài đặt GAS Web App">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- IMMEDIATE TOP ALERT STRIP -->
+    <section id="urgentStrip" class="urgent-strip" aria-label="Cảnh báo khẩn cấp">
+      <div class="urgent-strip-head">
+        <div class="urgent-title-group">
+          <span class="urgent-pulse" aria-hidden="true"></span>
+          <h2 class="urgent-strip-title">Việc Khẩn Cần Xử Lý Ngay</h2>
+          <span id="urgentTotalBadge" class="urgent-total-pill">0 việc</span>
+        </div>
+        <button id="btnToggleUrgent" class="urgent-collapse-btn" type="button" aria-expanded="true">Thu gọn</button>
+      </div>
+      <div id="urgentStripBody" class="urgent-grid">
+        <div class="urgent-empty">Đang tổng hợp cảnh báo khẩn...</div>
+      </div>
+    </section>
+
+    <!-- Local Pending Banner (when GAS not deployed yet or changes pending) -->
+    <section id="localModeBanner" class="sync-notice-bar" aria-live="polite">
+      <div class="sync-notice-copy">
+        <span id="syncModePill" class="mode-pill mode-local">Lưu tạm trên máy</span>
+        <span id="syncModeDetail" class="mode-detail">
+          Tick 2 cấp (Mã cha / Biến thể / Đã xử lý) tự lưu trên máy — xong chạm <strong>Copy thay đổi gửi Đạt/AI</strong> hoặc mở Sheet.
+        </span>
+      </div>
+      <div class="sync-notice-actions">
+        <button id="btnCopyChangesInline" class="notice-btn-primary" type="button">📋 Copy thay đổi gửi Đạt/AI</button>
+        <button id="btnResetLocal" class="notice-btn-ghost hidden" type="button">Xóa tick tạm</button>
+      </div>
+    </section>
+
+    <!-- 4 Main Navigation Tabs -->
+    <nav class="tab-nav" role="tablist" aria-label="4 Bảng Fake Kho &amp; Gọi Hàng">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-tab="tab1" type="button">
+        <span>🔥 Cần Fake Kho</span>
+        <span class="tab-count" id="cntTab1">0</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab2" type="button">
+        <span>🏭 Cần Gọi Xưởng</span>
+        <span class="tab-count" id="cntTab2">0</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab3" type="button">
+        <span>🔴 Đang Mở &amp; Lỗi Đỏ</span>
+        <span class="tab-count" id="cntTab3">0</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab4" type="button">
+        <span>⛔ Đã Ngừng SX</span>
+        <span class="tab-count" id="cntTab4">0</span>
+      </button>
+    </nav>
+
+    <!-- Search & Quick Filter Chips -->
+    <section class="filter-toolbar" aria-label="Tìm kiếm và lọc nhanh">
+      <div class="search-box">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          id="searchInput"
+          class="search-input"
+          type="search"
+          placeholder="Tìm mã cha, biến thể, DSX, màu sắc, ghi chú (vd A632, CV77)..."
+          autocomplete="off"
+        />
+        <button id="btnClearSearch" class="search-clear hidden" type="button" aria-label="Xóa tìm kiếm">✕</button>
+      </div>
+
+      <div class="chip-row" id="chipRow" role="group" aria-label="Bộ lọc nhanh">
+        <button class="filter-chip active" data-chip="all" type="button">Tất cả</button>
+        <button class="filter-chip chip-red" data-chip="urgent_0_3d" type="button">Khẩn 0-3N</button>
+        <button class="filter-chip chip-red" data-chip="topup_30" type="button">Bù +30</button>
+        <button class="filter-chip chip-orange" data-chip="new_open" type="button">Mở mới</button>
+        <button class="filter-chip chip-green" data-chip="hero" type="button">Chủ lực</button>
+        <button class="filter-chip chip-amber" data-chip="clearance" type="button">Xả hàng</button>
+        <button class="filter-chip chip-slate" data-chip="slow" type="button">Bán chậm</button>
+      </div>
+
+      <div class="toolbar-meta">
+        <span id="visibleCountText" class="visible-count">Đang hiển thị 0 mục</span>
+        <label class="hide-done-toggle">
+          <input id="chkHideHandled" type="checkbox" />
+          <span>Ẩn mục đã tick xử lý</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- Main Board Content (PC Table + Mobile Cards) -->
+    <main id="boardContent" class="board-content" aria-live="polite">
+      <div class="empty-state">Đang tải bảng Fake Kho &amp; Gọi Hàng...</div>
+    </main>
+
+    <footer class="board-footer">
+      <span>29feb.closet · Bảng Theo Dõi Fake Kho &amp; Gọi Hàng · 0% dữ liệu giá vốn/lợi nhuận</span>
+    </footer>
+  </div>
+
+  <!-- Sticky Mobile Pending Action Bar -->
+  <div id="stickyPendingBar" class="sticky-pending-bar hidden">
+    <span id="stickyPendingText" class="sticky-pending-text">0 thay đổi chưa gửi</span>
+    <button id="btnStickyCopy" class="sticky-copy-btn" type="button">📋 Copy gửi Đạt/AI</button>
+  </div>
+
+  <!-- Note & 2-Level Confirm Modal -->
+  <div id="noteModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="noteModalTitle">
+    <div class="modal-sheet">
+      <div class="sheet-grabber" aria-hidden="true"></div>
+      <h2 id="noteModalTitle">Ghi chú</h2>
+      <p id="noteModalDesc" class="modal-desc"></p>
+      <div class="note-wrap">
+        <label class="field-label" for="noteInput">Nội dung ghi chú (Chị Hà / Đạt)</label>
+        <textarea id="noteInput" class="text-area" rows="3" maxlength="240" placeholder="Ví dụ: Đã báo xưởng may 200c, hẹn 20/12 về..."></textarea>
+      </div>
+      <div class="modal-actions">
+        <button id="btnNoteCancel" class="btn-secondary" type="button">Đóng</button>
+        <button id="btnNoteSave" class="btn-primary" type="button">Lưu ghi chú</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin GAS Settings Modal (?admin=1) -->
+  <div id="settingsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-sheet">
+      <div class="sheet-grabber" aria-hidden="true"></div>
+      <h2 id="settingsTitle">Cài đặt GAS Web App</h2>
+      <p class="modal-desc">Dán liên kết Google Apps Script (/exec) sau khi Founder bấm Allow/Deploy 1 chạm để bật đồng bộ 2 chiều trực tiếp về Google Sheet.</p>
+      <label class="field-label" for="gasUrlInput">GAS Web App URL (/exec)</label>
+      <input id="gasUrlInput" class="text-input" type="url" placeholder="https://script.google.com/macros/s/.../exec" />
+      <div class="modal-actions">
+        <button id="btnSettingsClose" class="btn-secondary" type="button">Đóng</button>
+        <button id="btnSettingsSave" class="btn-primary" type="button">Lưu URL</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite">
+    <span id="toastText" class="toast-text"></span>
+  </div>
+
+  <script src="app.js?v=20261215v1"></script>
+</body>
+</html>
