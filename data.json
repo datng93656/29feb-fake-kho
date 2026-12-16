@@ -10,15 +10,16 @@
   "gasWebAppUrl": "",
   "gasStatus": "NEEDS_FOUNDER_1_CLICK_GAS_AUTH",
   "summary": {
-    "tab1_count": 49,
-    "tab2_count": 55,
+    "tab1_count": 46,
+    "tab2_count": 54,
     "tab3_count": 11,
-    "tab4_count": 9,
+    "tab4_count": 10,
     "red_error_count": 8,
     "topup_30_count": 10,
-    "urgent_0_3d_count": 15,
+    "urgent_0_3d_count": 14,
+    "urgent_zero_count": 3,
     "new_open_count": 23,
-    "stopped_parents_count": 9,
+    "stopped_parents_count": 10,
     "stopped_variants_count": 0,
     "stopped_parents": [
       "A583",
@@ -28,6 +29,7 @@
       "A609",
       "A610",
       "A614",
+      "A625",
       "CV67",
       "CV77"
     ]
@@ -319,16 +321,6 @@
         "hot": "Top#27 1🔥 | 3.7 cái/ngày"
       },
       {
-        "parent_code": "A625",
-        "variant_code": "A625TRKEFREESIZE",
-        "variant_label": "A625TrKeFreesize (Trắng Kem · Freesize)",
-        "group": "🔴 Cháy kệ 0–3 ngày (Chưa đơn xưởng)",
-        "proposal": "Đặt xưởng 110 -> Đề xuất +30 cái / 15 ngày (tốc độ 5.1 cái/ngày)",
-        "shelf": "Kệ còn 0c (0.0 ngày) · Đang Fake 0c",
-        "dsx": "Chưa có đơn xưởng (0c)",
-        "hot": "Top#28 3🔥 | 5.1 cái/ngày"
-      },
-      {
         "parent_code": "A615",
         "variant_code": "A615XADUFREESIZE",
         "variant_label": "A615XaDuFreesize (Xanh dương · Freesize)",
@@ -357,6 +349,50 @@
         "shelf": "Kệ còn 6c (1.2 ngày) · Đang Fake 0c",
         "dsx": "Chưa có đơn xưởng (0c)",
         "hot": "Top#1 2🔥 Bán chạy | 4.9 cái/ngày"
+      }
+    ]
+  },
+  "urgent_stockout_zero": {
+    "updated_at": "2026-12-16T09:15:55+07:00",
+    "parents_zero_count": 2,
+    "variants_zero_count": 1,
+    "total_count": 3,
+    "items": [
+      {
+        "key": "P:A612",
+        "level": "parent",
+        "code": "A612",
+        "parent_code": "A612",
+        "variant_code": "",
+        "name": "Áo sơ mi kẻ tay bồng dáng rộng - A612",
+        "real_avail": -1,
+        "rate": 0.43,
+        "qty_7d": 3,
+        "incoming": 0
+      },
+      {
+        "key": "P:V254",
+        "level": "parent",
+        "code": "V254",
+        "parent_code": "V254",
+        "variant_code": "",
+        "name": "Váy hai dây thô kẻ kèm dây buộc eo - V254",
+        "real_avail": 0,
+        "rate": 0.0,
+        "qty_7d": 0,
+        "incoming": 0
+      },
+      {
+        "key": "V:A634BEXL",
+        "level": "variant",
+        "code": "A634BeXL",
+        "parent_code": "A634",
+        "variant_code": "A634BeXL",
+        "name": "Áo thun len lông thỏ cổ sen cúc bọc layer giả hai lớp - A634 - Be - XL",
+        "real_avail": 0,
+        "rate": 5.0,
+        "qty_7d": 243,
+        "incoming": 100
       }
     ]
   },
@@ -843,19 +879,6 @@
       ],
       [
         "🔴 Cháy kệ 0–3 ngày (Chưa đơn xưởng)",
-        "A625",
-        "A625TrKeFreesize (Trắng Kem · Freesize)",
-        "Top#28 3🔥 | 5.1 cái/ngày",
-        "Kệ còn 0c (0.0 ngày) · Đang Fake 0c",
-        "Chưa có đơn xưởng (0c)",
-        "Đặt xưởng 110 -> Đề xuất +30 cái / 15 ngày (tốc độ 5.1 cái/ngày)",
-        false,
-        false,
-        "",
-        "2026-12-16T09:15:55+07:00"
-      ],
-      [
-        "🔴 Cháy kệ 0–3 ngày (Chưa đơn xưởng)",
         "A615",
         "A615XaDuFreesize (Xanh dương · Freesize)",
         "Top#23 3🔥 | 12.7 cái/ngày",
@@ -973,38 +996,12 @@
       ],
       [
         "🟡 Theo dõi gọi xưởng & bật Fake",
-        "A625",
-        "A625DeFreesize (Đen · Freesize)",
-        "Top#28 3🔥 | 2.7 cái/ngày",
-        "Kệ còn 16c (5.9 ngày) · Đang Fake 0c",
-        "Chưa có đơn xưởng (0c)",
-        "Đặt xưởng 50 -> Đề xuất +30 cái / 15 ngày (tốc độ 2.7 cái/ngày)",
-        false,
-        false,
-        "",
-        "2026-12-16T09:15:55+07:00"
-      ],
-      [
-        "🟡 Theo dõi gọi xưởng & bật Fake",
         "A597",
         "A597KeDo (Kẻ đỏ)",
         "Top#4 1🔥 Bán chạy | 48.3 cái/ngày",
         "Kệ còn 339c (7.0 ngày) · Đang Fake 0c",
         "Chưa có đơn xưởng (0c)",
         "Đặt xưởng 680 -> Đề xuất +30 cái / 15 ngày (tốc độ 48.3 cái/ngày)",
-        false,
-        false,
-        "",
-        "2026-12-16T09:15:55+07:00"
-      ],
-      [
-        "🟡 Theo dõi gọi xưởng & bật Fake",
-        "A625",
-        "A625TrKeXL (Trắng Kem · XL)",
-        "Top#28 3🔥 | 4.1 cái/ngày",
-        "Kệ còn 32c (7.8 ngày) · Đang Fake 0c",
-        "Chưa có đơn xưởng (0c)",
-        "Đặt xưởng 60 -> Đề xuất +30 cái / 15 ngày (tốc độ 4.1 cái/ngày)",
         false,
         false,
         "",
@@ -1051,20 +1048,6 @@
       ]
     ],
     "Cần Gọi Xưởng": [
-      [
-        "🔴 Gọi xưởng ngay (Chưa đơn)",
-        "A625",
-        "A625TrKeFreesize(kệ 0c, bán 5.1/ngày); A625DeXL(kệ 7c, bán 1.3/ngày); A625DeFreesize(kệ 16c, bán 2.7/ngày)",
-        "Top#28 3🔥 | 13.2 cái/ngày (7 ngày: 86c)",
-        "Kệ 55c + Đơn xưởng 0c = 55c",
-        "4.2 ngày / 60 ngày",
-        "Đặt xưởng +740c",
-        "",
-        false,
-        false,
-        "",
-        "2026-12-16T09:15:55+07:00"
-      ],
       [
         "🔴 Gọi xưởng ngay (Chưa đơn)",
         "A595",
@@ -2022,6 +2005,15 @@
       ],
       [
         "Mã cha",
+        "A625",
+        "A625",
+        true,
+        "Không",
+        "Cắt mã ngừng SX (Anh Thành 16/12 — hủy đơn SX, dừng booking)",
+        "2026-12-16T11:42:39+07:00"
+      ],
+      [
+        "Mã cha",
         "CV67",
         "CV67",
         true,
@@ -2804,30 +2796,8 @@
         ]
       },
       {
-        "id": "tab1:A625TRKEFREESIZE",
-        "row_index": 33,
-        "group": "🔴 Cháy kệ 0–3 ngày (Chưa đơn xưởng)",
-        "parent_code": "A625",
-        "variant_code": "A625TRKEFREESIZE",
-        "variant_label": "A625TrKeFreesize (Trắng Kem · Freesize)",
-        "hot": "Top#28 3🔥 | 5.1 cái/ngày",
-        "rate": 5.1,
-        "shelf": "Kệ còn 0c (0.0 ngày) · Đang Fake 0c",
-        "shelf_days": 0.0,
-        "dsx": "Chưa có đơn xưởng (0c)",
-        "proposal": "Đặt xưởng 110 -> Đề xuất +30 cái / 15 ngày (tốc độ 5.1 cái/ngày)",
-        "dkv_hint": "",
-        "handled_fake": false,
-        "stopped_variant": false,
-        "note": "",
-        "updated_at": "2026-12-16T09:15:55+07:00",
-        "chips": [
-          "urgent_0_3d"
-        ]
-      },
-      {
         "id": "tab1:A615XADUFREESIZE",
-        "row_index": 34,
+        "row_index": 33,
         "group": "🔴 Cháy kệ 0–3 ngày (Chưa đơn xưởng)",
         "parent_code": "A615",
         "variant_code": "A615XADUFREESIZE",
@@ -2850,7 +2820,7 @@
       },
       {
         "id": "tab1:A620KAKIFREESIZE",
-        "row_index": 35,
+        "row_index": 34,
         "group": "🔴 Cháy kệ 0–3 ngày (Chưa đơn xưởng)",
         "parent_code": "A620",
         "variant_code": "A620KAKIFREESIZE",
@@ -2872,7 +2842,7 @@
       },
       {
         "id": "tab1:A594DEXL",
-        "row_index": 36,
+        "row_index": 35,
         "group": "🔴 Cháy kệ 0–3 ngày (Chưa đơn xưởng)",
         "parent_code": "A594",
         "variant_code": "A594DEXL",
@@ -2895,7 +2865,7 @@
       },
       {
         "id": "tab1:A611KE-FREESIZE",
-        "row_index": 37,
+        "row_index": 36,
         "group": "🟡 Theo dõi gọi xưởng & bật Fake",
         "parent_code": "A611",
         "variant_code": "A611KE-FREESIZE",
@@ -2915,7 +2885,7 @@
       },
       {
         "id": "tab1:A623DE",
-        "row_index": 38,
+        "row_index": 37,
         "group": "🟡 Theo dõi gọi xưởng & bật Fake",
         "parent_code": "A623",
         "variant_code": "A623DE",
@@ -2937,7 +2907,7 @@
       },
       {
         "id": "tab1:A604XADU",
-        "row_index": 39,
+        "row_index": 38,
         "group": "🟡 Theo dõi gọi xưởng & bật Fake",
         "parent_code": "A604",
         "variant_code": "A604XADU",
@@ -2959,7 +2929,7 @@
       },
       {
         "id": "tab1:A350DE",
-        "row_index": 40,
+        "row_index": 39,
         "group": "🟡 Theo dõi gọi xưởng & bật Fake",
         "parent_code": "A350",
         "variant_code": "A350DE",
@@ -2981,7 +2951,7 @@
       },
       {
         "id": "tab1:A629TRKE",
-        "row_index": 41,
+        "row_index": 40,
         "group": "🟡 Theo dõi gọi xưởng & bật Fake",
         "parent_code": "A629",
         "variant_code": "A629TRKE",
@@ -3003,7 +2973,7 @@
       },
       {
         "id": "tab1:A626GHDA",
-        "row_index": 42,
+        "row_index": 41,
         "group": "🟡 Theo dõi gọi xưởng & bật Fake",
         "parent_code": "A626",
         "variant_code": "A626GHDA",
@@ -3022,28 +2992,8 @@
         "chips": []
       },
       {
-        "id": "tab1:A625DEFREESIZE",
-        "row_index": 43,
-        "group": "🟡 Theo dõi gọi xưởng & bật Fake",
-        "parent_code": "A625",
-        "variant_code": "A625DEFREESIZE",
-        "variant_label": "A625DeFreesize (Đen · Freesize)",
-        "hot": "Top#28 3🔥 | 2.7 cái/ngày",
-        "rate": 2.7,
-        "shelf": "Kệ còn 16c (5.9 ngày) · Đang Fake 0c",
-        "shelf_days": 5.9,
-        "dsx": "Chưa có đơn xưởng (0c)",
-        "proposal": "Đặt xưởng 50 -> Đề xuất +30 cái / 15 ngày (tốc độ 2.7 cái/ngày)",
-        "dkv_hint": "",
-        "handled_fake": false,
-        "stopped_variant": false,
-        "note": "",
-        "updated_at": "2026-12-16T09:15:55+07:00",
-        "chips": []
-      },
-      {
         "id": "tab1:A597KEDO",
-        "row_index": 44,
+        "row_index": 42,
         "group": "🟡 Theo dõi gọi xưởng & bật Fake",
         "parent_code": "A597",
         "variant_code": "A597KEDO",
@@ -3064,28 +3014,8 @@
         ]
       },
       {
-        "id": "tab1:A625TRKEXL",
-        "row_index": 45,
-        "group": "🟡 Theo dõi gọi xưởng & bật Fake",
-        "parent_code": "A625",
-        "variant_code": "A625TRKEXL",
-        "variant_label": "A625TrKeXL (Trắng Kem · XL)",
-        "hot": "Top#28 3🔥 | 4.1 cái/ngày",
-        "rate": 4.1,
-        "shelf": "Kệ còn 32c (7.8 ngày) · Đang Fake 0c",
-        "shelf_days": 7.8,
-        "dsx": "Chưa có đơn xưởng (0c)",
-        "proposal": "Đặt xưởng 60 -> Đề xuất +30 cái / 15 ngày (tốc độ 4.1 cái/ngày)",
-        "dkv_hint": "",
-        "handled_fake": false,
-        "stopped_variant": false,
-        "note": "",
-        "updated_at": "2026-12-16T09:15:55+07:00",
-        "chips": []
-      },
-      {
         "id": "tab1:A595KEDO",
-        "row_index": 46,
+        "row_index": 43,
         "group": "🟡 Theo dõi gọi xưởng & bật Fake",
         "parent_code": "A595",
         "variant_code": "A595KEDO",
@@ -3105,7 +3035,7 @@
       },
       {
         "id": "tab1:A616KEXATHXL",
-        "row_index": 47,
+        "row_index": 44,
         "group": "🟡 Theo dõi gọi xưởng & bật Fake",
         "parent_code": "A616",
         "variant_code": "A616KEXATHXL",
@@ -3125,7 +3055,7 @@
       },
       {
         "id": "tab1:A630KEFREESIZE",
-        "row_index": 48,
+        "row_index": 45,
         "group": "🟡 Theo dõi gọi xưởng & bật Fake",
         "parent_code": "A630",
         "variant_code": "A630KEFREESIZE",
@@ -3146,28 +3076,8 @@
     ],
     "tab2": [
       {
-        "id": "tab2:A625",
-        "row_index": 0,
-        "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
-        "key": "A625",
-        "parent_code": "A625",
-        "detail": "A625TrKeFreesize(kệ 0c, bán 5.1/ngày); A625DeXL(kệ 7c, bán 1.3/ngày); A625DeFreesize(kệ 16c, bán 2.7/ngày)",
-        "hot": "Top#28 3🔥 | 13.2 cái/ngày (7 ngày: 86c)",
-        "stock": "Kệ 55c + Đơn xưởng 0c = 55c",
-        "cover": "4.2 ngày / 60 ngày",
-        "call_hint": "Đặt xưởng +740c",
-        "dkv_hint": "",
-        "handled_call": false,
-        "stopped_parent": false,
-        "note": "",
-        "updated_at": "2026-12-16T09:15:55+07:00",
-        "chips": [
-          "urgent_0_3d"
-        ]
-      },
-      {
         "id": "tab2:A595",
-        "row_index": 1,
+        "row_index": 0,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A595",
         "parent_code": "A595",
@@ -3187,7 +3097,7 @@
       },
       {
         "id": "tab2:A620",
-        "row_index": 2,
+        "row_index": 1,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A620",
         "parent_code": "A620",
@@ -3207,7 +3117,7 @@
       },
       {
         "id": "tab2:A626",
-        "row_index": 3,
+        "row_index": 2,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A626",
         "parent_code": "A626",
@@ -3227,7 +3137,7 @@
       },
       {
         "id": "tab2:A623",
-        "row_index": 4,
+        "row_index": 3,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A623",
         "parent_code": "A623",
@@ -3248,7 +3158,7 @@
       },
       {
         "id": "tab2:A630",
-        "row_index": 5,
+        "row_index": 4,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A630",
         "parent_code": "A630",
@@ -3268,7 +3178,7 @@
       },
       {
         "id": "tab2:A350",
-        "row_index": 6,
+        "row_index": 5,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A350",
         "parent_code": "A350",
@@ -3289,7 +3199,7 @@
       },
       {
         "id": "tab2:A611",
-        "row_index": 7,
+        "row_index": 6,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A611",
         "parent_code": "A611",
@@ -3309,7 +3219,7 @@
       },
       {
         "id": "tab2:A622",
-        "row_index": 8,
+        "row_index": 7,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A622",
         "parent_code": "A622",
@@ -3330,7 +3240,7 @@
       },
       {
         "id": "tab2:A616",
-        "row_index": 9,
+        "row_index": 8,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A616",
         "parent_code": "A616",
@@ -3350,7 +3260,7 @@
       },
       {
         "id": "tab2:A619",
-        "row_index": 10,
+        "row_index": 9,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A619",
         "parent_code": "A619",
@@ -3371,7 +3281,7 @@
       },
       {
         "id": "tab2:A607",
-        "row_index": 11,
+        "row_index": 10,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A607",
         "parent_code": "A607",
@@ -3391,7 +3301,7 @@
       },
       {
         "id": "tab2:A615",
-        "row_index": 12,
+        "row_index": 11,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A615",
         "parent_code": "A615",
@@ -3412,7 +3322,7 @@
       },
       {
         "id": "tab2:A589",
-        "row_index": 13,
+        "row_index": 12,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A589",
         "parent_code": "A589",
@@ -3433,7 +3343,7 @@
       },
       {
         "id": "tab2:A635",
-        "row_index": 14,
+        "row_index": 13,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A635",
         "parent_code": "A635",
@@ -3453,7 +3363,7 @@
       },
       {
         "id": "tab2:A597",
-        "row_index": 15,
+        "row_index": 14,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A597",
         "parent_code": "A597",
@@ -3473,7 +3383,7 @@
       },
       {
         "id": "tab2:A629",
-        "row_index": 16,
+        "row_index": 15,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A629",
         "parent_code": "A629",
@@ -3493,7 +3403,7 @@
       },
       {
         "id": "tab2:A627",
-        "row_index": 17,
+        "row_index": 16,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A627",
         "parent_code": "A627",
@@ -3511,7 +3421,7 @@
       },
       {
         "id": "tab2:A596",
-        "row_index": 18,
+        "row_index": 17,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A596",
         "parent_code": "A596",
@@ -3531,7 +3441,7 @@
       },
       {
         "id": "tab2:A582",
-        "row_index": 19,
+        "row_index": 18,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A582",
         "parent_code": "A582",
@@ -3551,7 +3461,7 @@
       },
       {
         "id": "tab2:A594",
-        "row_index": 20,
+        "row_index": 19,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A594",
         "parent_code": "A594",
@@ -3571,7 +3481,7 @@
       },
       {
         "id": "tab2:A632",
-        "row_index": 21,
+        "row_index": 20,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A632",
         "parent_code": "A632",
@@ -3589,7 +3499,7 @@
       },
       {
         "id": "tab2:A636",
-        "row_index": 22,
+        "row_index": 21,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A636",
         "parent_code": "A636",
@@ -3607,7 +3517,7 @@
       },
       {
         "id": "tab2:A591",
-        "row_index": 23,
+        "row_index": 22,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A591",
         "parent_code": "A591",
@@ -3627,7 +3537,7 @@
       },
       {
         "id": "tab2:A621",
-        "row_index": 24,
+        "row_index": 23,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A621",
         "parent_code": "A621",
@@ -3647,7 +3557,7 @@
       },
       {
         "id": "tab2:A634",
-        "row_index": 25,
+        "row_index": 24,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A634",
         "parent_code": "A634",
@@ -3665,7 +3575,7 @@
       },
       {
         "id": "tab2:A617",
-        "row_index": 26,
+        "row_index": 25,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A617",
         "parent_code": "A617",
@@ -3683,7 +3593,7 @@
       },
       {
         "id": "tab2:A618",
-        "row_index": 27,
+        "row_index": 26,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A618",
         "parent_code": "A618",
@@ -3703,7 +3613,7 @@
       },
       {
         "id": "tab2:Q81",
-        "row_index": 28,
+        "row_index": 27,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "Q81",
         "parent_code": "Q81",
@@ -3723,7 +3633,7 @@
       },
       {
         "id": "tab2:A604 (A604XADU)",
-        "row_index": 29,
+        "row_index": 28,
         "group": "🟡 Thiếu màu / size lẻ",
         "key": "A604 (A604XADU)",
         "parent_code": "A604",
@@ -3743,7 +3653,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202611-028 (A618)",
-        "row_index": 30,
+        "row_index": 29,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202611-028 (A618)",
         "parent_code": "A618",
@@ -3763,7 +3673,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-003 (A594)",
-        "row_index": 31,
+        "row_index": 30,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-003 (A594)",
         "parent_code": "A594",
@@ -3783,7 +3693,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-004 (A617)",
-        "row_index": 32,
+        "row_index": 31,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-004 (A617)",
         "parent_code": "A617",
@@ -3803,7 +3713,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202611-013 (S285)",
-        "row_index": 33,
+        "row_index": 32,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202611-013 (S285)",
         "parent_code": "S285",
@@ -3823,7 +3733,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202611-022 (A641)",
-        "row_index": 34,
+        "row_index": 33,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202611-022 (A641)",
         "parent_code": "A641",
@@ -3843,7 +3753,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202611-021 (A640)",
-        "row_index": 35,
+        "row_index": 34,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202611-021 (A640)",
         "parent_code": "A640",
@@ -3863,7 +3773,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202611-027 (A582)",
-        "row_index": 36,
+        "row_index": 35,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202611-027 (A582)",
         "parent_code": "A582",
@@ -3883,7 +3793,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-002 (A596)",
-        "row_index": 37,
+        "row_index": 36,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-002 (A596)",
         "parent_code": "A596",
@@ -3903,7 +3813,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202611-026 (A642)",
-        "row_index": 38,
+        "row_index": 37,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202611-026 (A642)",
         "parent_code": "A642",
@@ -3923,7 +3833,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-008 (A597)",
-        "row_index": 39,
+        "row_index": 38,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-008 (A597)",
         "parent_code": "A597",
@@ -3943,7 +3853,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-011 (A629)",
-        "row_index": 40,
+        "row_index": 39,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-011 (A629)",
         "parent_code": "A629",
@@ -3963,7 +3873,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-007 (A636)",
-        "row_index": 41,
+        "row_index": 40,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-007 (A636)",
         "parent_code": "A636",
@@ -3983,7 +3893,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-022 (A634)",
-        "row_index": 42,
+        "row_index": 41,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-022 (A634)",
         "parent_code": "A634",
@@ -4003,7 +3913,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-023 (A636)",
-        "row_index": 43,
+        "row_index": 42,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-023 (A636)",
         "parent_code": "A636",
@@ -4023,7 +3933,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-024 (A627)",
-        "row_index": 44,
+        "row_index": 43,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-024 (A627)",
         "parent_code": "A627",
@@ -4043,7 +3953,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-012 (Q81)",
-        "row_index": 45,
+        "row_index": 44,
         "group": "🟡 Đơn xưởng đang chờ hẹn về",
         "key": "DSX-29FEB-202612-012 (Q81)",
         "parent_code": "Q81",
@@ -4061,7 +3971,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-017 (A621)",
-        "row_index": 46,
+        "row_index": 45,
         "group": "🟡 Đơn xưởng đang chờ hẹn về",
         "key": "DSX-29FEB-202612-017 (A621)",
         "parent_code": "A621",
@@ -4079,7 +3989,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-026 (A617)",
-        "row_index": 47,
+        "row_index": 46,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-026 (A617)",
         "parent_code": "A617",
@@ -4099,7 +4009,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-021 (A632)",
-        "row_index": 48,
+        "row_index": 47,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-021 (A632)",
         "parent_code": "A632",
@@ -4119,7 +4029,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-009 (A643)",
-        "row_index": 49,
+        "row_index": 48,
         "group": "🟡 Đơn xưởng đang chờ hẹn về",
         "key": "DSX-29FEB-202612-009 (A643)",
         "parent_code": "A643",
@@ -4137,7 +4047,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-010 (V255)",
-        "row_index": 50,
+        "row_index": 49,
         "group": "🟡 Đơn xưởng đang chờ hẹn về",
         "key": "DSX-29FEB-202612-010 (V255)",
         "parent_code": "V255",
@@ -4155,7 +4065,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-013 (A644)",
-        "row_index": 51,
+        "row_index": 50,
         "group": "🟡 Đơn xưởng đang chờ hẹn về",
         "key": "DSX-29FEB-202612-013 (A644)",
         "parent_code": "A644",
@@ -4173,7 +4083,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-014 (A646)",
-        "row_index": 52,
+        "row_index": 51,
         "group": "🟡 Đơn xưởng đang chờ hẹn về",
         "key": "DSX-29FEB-202612-014 (A646)",
         "parent_code": "A646",
@@ -4191,7 +4101,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-015 (A645)",
-        "row_index": 53,
+        "row_index": 52,
         "group": "🟡 Đơn xưởng đang chờ hẹn về",
         "key": "DSX-29FEB-202612-015 (A645)",
         "parent_code": "A645",
@@ -4209,7 +4119,7 @@
       },
       {
         "id": "tab2:DSX-29FEB-202612-018 (A591)",
-        "row_index": 54,
+        "row_index": 53,
         "group": "🟡 Đơn xưởng đang chờ hẹn về",
         "key": "DSX-29FEB-202612-018 (A591)",
         "parent_code": "A591",
@@ -4559,8 +4469,21 @@
         ]
       },
       {
-        "id": "tab4:Mã cha:CV67",
+        "id": "tab4:Mã cha:A625",
         "row_index": 7,
+        "level": "Mã cha",
+        "code": "A625",
+        "parent_code": "A625",
+        "stopped": true,
+        "open_hint": "Không",
+        "reason": "Cắt mã ngừng SX (Anh Thành 16/12 — hủy đơn SX, dừng booking)",
+        "updated_at": "2026-12-16T11:42:39+07:00",
+        "dkv_hint": "",
+        "chips": []
+      },
+      {
+        "id": "tab4:Mã cha:CV67",
+        "row_index": 8,
         "level": "Mã cha",
         "code": "CV67",
         "parent_code": "CV67",
@@ -4575,7 +4498,7 @@
       },
       {
         "id": "tab4:Mã cha:CV77",
-        "row_index": 8,
+        "row_index": 9,
         "level": "Mã cha",
         "code": "CV77",
         "parent_code": "CV77",
