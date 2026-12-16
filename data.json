@@ -7,8 +7,8 @@
   "today_hcm": "2026-12-16",
   "spreadsheet_id": "1eSE3l3RjEzXFKuzmIt0ehFgLDe7C8FWiBNy9wNiZE6g",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1eSE3l3RjEzXFKuzmIt0ehFgLDe7C8FWiBNy9wNiZE6g/edit",
-  "gasWebAppUrl": "",
-  "gasStatus": "NEEDS_FOUNDER_1_CLICK_GAS_AUTH",
+  "gasWebAppUrl": "https://script.google.com/macros/s/AKfycbxFfOvMSFIYExQTzAd1pB3EXb3xUMXyyJblwx8tGBRRPidZPxPS30tVm6Sj8OgEvVco/exec",
+  "gasStatus": "ACTIVE",
   "summary": {
     "tab1_count": 48,
     "tab2_count": 55,
