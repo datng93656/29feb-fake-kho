@@ -2,8 +2,8 @@
   "schema_version": 1,
   "shop": "29feb.closet",
   "title": "29FEB · Fake Kho & Gọi Hàng",
-  "generated_at": "2026-12-16T08:37:20+07:00",
-  "daily_checked_at": "2026-12-16T08:37:20+07:00",
+  "generated_at": "2026-12-16T08:44:41+07:00",
+  "daily_checked_at": "2026-12-16T08:44:41+07:00",
   "today_hcm": "2026-12-16",
   "spreadsheet_id": "1eSE3l3RjEzXFKuzmIt0ehFgLDe7C8FWiBNy9wNiZE6g",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1eSE3l3RjEzXFKuzmIt0ehFgLDe7C8FWiBNy9wNiZE6g/edit",
@@ -77,8 +77,8 @@
       {
         "parent_code": "A629",
         "severity": "🔴 Lỗi Đỏ",
-        "action": "A629 (Shopee 56371296910): đang mở fake kho nhưng Hàng Đặt Trước Shopee đang TẮT! ; A629 (A629BeKaki trên TikTok): pre_order_ship_day=20 > trần 15 ngày (lệch Shopee / rủi ro hủy đơn)!",
-        "shopee": "PO TẮT (2N) · Nhãn OK",
+        "action": "A629 (A629BeKaki trên TikTok): pre_order_ship_day=20 > trần 15 ngày (lệch Shopee / rủi ro hủy đơn)! ; A629 (batch#26): Shopee ĐÃ bật Pre-Order 15 ngày nhưng DKV vẫn để preorderShopee=false.",
+        "shopee": "PO BẬT (15N) · Nhãn OK",
         "tiktok": "A629BeKaki:20N",
         "eta": "2026-12-22 (6N)",
         "fls": "Không dính CD",
@@ -87,7 +87,7 @@
       {
         "parent_code": "A632",
         "severity": "🔴 Lỗi Đỏ",
-        "action": "A632: Màu 'Xám nhạt(Fresize~7N)' đang có sẵn hàng (tồn 45) nhưng thiếu nhãn 'Xám nhạt(Fresiz(Sẵn)'. ; A632 (batch#30): Shopee ĐÃ bật Pre-Order 15 ngày nhưng DKV vẫn để preorderShopee=false. ; A632 (A632XamNhFreesize trên TikTok): SKU không fake kho nhưng đang bật Pre-Order (7 ngày).",
+        "action": "A632: Màu 'Xám nhạt(Fresize~7N)' đang có sẵn hàng (tồn 46) nhưng thiếu nhãn 'Xám nhạt(Fresiz(Sẵn)'. ; A632 (batch#30): Shopee ĐÃ bật Pre-Order 15 ngày nhưng DKV vẫn để preorderShopee=false. ; A632 (A632XamNhFreesize trên TikTok): SKU không fake kho nhưng đang bật Pre-Order (7 ngày).",
         "shopee": "PO BẬT (15N) · Lệch nhãn (1)",
         "tiktok": "A632XamNhFreesize:7N, A632BeNhFreesize:15N",
         "eta": "2026-12-28 (12N)",
@@ -120,7 +120,7 @@
         "variant_code": "A594TR",
         "variant_label": "A594Tr (Trắng)",
         "proposal": "Kiểm lên +30 vào Đợt #34 (50 -> 80) / 7N (tốc độ 49.6/N, đang về 750, hẹn về 2026-12-21, không mở đợt trùng)",
-        "shelf": "Kệ -33c (0.0N) · Fake 50c",
+        "shelf": "Kệ -34c (0.0N) · Fake 50c",
         "hot": "Top#1 2🔥 Hero | 49.6/N",
         "dsx": "+600c · DSX-29FEB-202612-003 · Cần: 2026-12-14 (CHƯA HẸN)"
       },
@@ -304,7 +304,7 @@
         "variant_label": "A582TrFreesize (Trắng · Freesize)",
         "group": "🔴 Mở Fake Mới (0-3N)",
         "proposal": "Đề xuất +30 cái / 15N (tốc độ 64.4/N, đang về 839, nhu cầu ~970c)",
-        "shelf": "Kệ 191c (3.0N) · Fake 0c",
+        "shelf": "Kệ 189c (2.9N) · Fake 0c",
         "dsx": "+800c · DSX-29FEB-202611-027 · Cần: 2026-12-14 (CHƯA HẸN)",
         "hot": "Top#5 2🔥 Hero | 64.4/N"
       },
@@ -423,20 +423,20 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Đắp +30 (Đợt mở)",
         "A594",
         "A594Tr (Trắng)",
         "Top#1 2🔥 Hero | 49.6/N",
-        "Kệ -33c (0.0N) · Fake 50c",
+        "Kệ -34c (0.0N) · Fake 50c",
         "+600c · DSX-29FEB-202612-003 · Cần: 2026-12-14 (CHƯA HẸN)",
         "Kiểm lên +30 vào Đợt #34 (50 -> 80) / 7N (tốc độ 49.6/N, đang về 750, hẹn về 2026-12-21, không mở đợt trùng)",
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Đắp +30 (Đợt mở)",
@@ -449,7 +449,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Đắp +30 (Đợt mở)",
@@ -462,7 +462,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Đắp +30 (Đợt mở)",
@@ -475,7 +475,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Đắp +30 (Đợt mở)",
@@ -488,7 +488,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Đắp +30 (Đợt mở)",
@@ -501,7 +501,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Đắp +30 (Đợt mở)",
@@ -514,7 +514,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Đắp +30 (Đợt mở)",
@@ -527,7 +527,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Đắp +30 (Đợt mở)",
@@ -540,7 +540,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Mở Fake Mới (0-3N)",
@@ -553,7 +553,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Mở Fake Mới (0-3N)",
@@ -566,7 +566,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Mở Fake Mới (0-3N)",
@@ -579,7 +579,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Mở Fake Mới (0-3N)",
@@ -592,7 +592,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Mở Fake Mới (0-3N)",
@@ -605,7 +605,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Mở Fake Mới (0-3N)",
@@ -618,7 +618,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Mở Fake Mới (0-3N)",
@@ -631,7 +631,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Mở Fake Mới (0-3N)",
@@ -644,7 +644,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Mở Fake Mới (0-3N)",
@@ -657,7 +657,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Mở Fake Mới (0-3N)",
@@ -670,20 +670,20 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Mở Fake Mới (0-3N)",
         "A582",
         "A582TrFreesize (Trắng · Freesize)",
         "Top#5 2🔥 Hero | 64.4/N",
-        "Kệ 191c (3.0N) · Fake 0c",
+        "Kệ 189c (2.9N) · Fake 0c",
         "+800c · DSX-29FEB-202611-027 · Cần: 2026-12-14 (CHƯA HẸN)",
         "Đề xuất +30 cái / 15N (tốc độ 64.4/N, đang về 839, nhu cầu ~970c)",
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Mở Fake Mới (0-3N)",
@@ -696,7 +696,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Mở Fake Mới (Có DSX)",
@@ -709,7 +709,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Mở Fake Mới (Có DSX)",
@@ -722,7 +722,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Mở Fake Mới (Có DSX)",
@@ -735,7 +735,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Mở Fake Mới (Có DSX)",
@@ -748,7 +748,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Mở Fake Mới (Có DSX)",
@@ -761,7 +761,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Mở Fake Mới (Có DSX)",
@@ -774,7 +774,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Mở Fake Mới (Có DSX)",
@@ -787,7 +787,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Mở Fake Mới (Có DSX)",
@@ -800,7 +800,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Mở Fake Mới (Có DSX)",
@@ -813,7 +813,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Mở Fake Mới (Có DSX)",
@@ -826,7 +826,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Mở Fake Mới (Có DSX)",
@@ -839,7 +839,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Mở Fake Mới (Có DSX)",
@@ -852,7 +852,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Cháy Kệ 0-3N (Chưa DSX)",
@@ -865,7 +865,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Cháy Kệ 0-3N (Chưa DSX)",
@@ -878,7 +878,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Cháy Kệ 0-3N (Chưa DSX)",
@@ -891,7 +891,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Cháy Kệ 0-3N (Chưa DSX)",
@@ -904,7 +904,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 Theo Dõi Gọi & Fake",
@@ -917,7 +917,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 Theo Dõi Gọi & Fake",
@@ -930,7 +930,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 Theo Dõi Gọi & Fake",
@@ -943,7 +943,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 Theo Dõi Gọi & Fake",
@@ -956,7 +956,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 Theo Dõi Gọi & Fake",
@@ -969,7 +969,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 Theo Dõi Gọi & Fake",
@@ -982,7 +982,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 Theo Dõi Gọi & Fake",
@@ -995,7 +995,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 Theo Dõi Gọi & Fake",
@@ -1008,7 +1008,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 Theo Dõi Gọi & Fake",
@@ -1021,7 +1021,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 Theo Dõi Gọi & Fake",
@@ -1034,7 +1034,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 Theo Dõi Gọi & Fake",
@@ -1047,7 +1047,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 Theo Dõi Gọi & Fake",
@@ -1060,7 +1060,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ]
     ],
     "Cần Gọi Xưởng": [
@@ -1076,7 +1076,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Gọi Xưởng Ngay (Chưa DSX)",
@@ -1090,7 +1090,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Gọi Xưởng Ngay (Chưa DSX)",
@@ -1104,7 +1104,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Gọi Xưởng Ngay (Chưa DSX)",
@@ -1118,7 +1118,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Gọi Xưởng Ngay (Chưa DSX)",
@@ -1132,7 +1132,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Gọi Xưởng Ngay (Chưa DSX)",
@@ -1146,7 +1146,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Gọi Xưởng Ngay (Chưa DSX)",
@@ -1160,7 +1160,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Gọi Xưởng Ngay (Chưa DSX)",
@@ -1174,7 +1174,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Gọi Xưởng Ngay (Chưa DSX)",
@@ -1188,7 +1188,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Gọi Xưởng Ngay (Chưa DSX)",
@@ -1202,7 +1202,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Gọi Xưởng Ngay (Chưa DSX)",
@@ -1216,7 +1216,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Gọi Xưởng Ngay (Chưa DSX)",
@@ -1230,7 +1230,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Gọi Xưởng Ngay (Chưa DSX)",
@@ -1244,7 +1244,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Gọi Xưởng Ngay (Chưa DSX)",
@@ -1258,7 +1258,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 Gọi Xưởng Ngay (Chưa DSX)",
@@ -1272,7 +1272,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Có DSX Vẫn Thiếu",
@@ -1286,7 +1286,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Có DSX Vẫn Thiếu",
@@ -1300,7 +1300,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Có DSX Vẫn Thiếu",
@@ -1314,7 +1314,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Có DSX Vẫn Thiếu",
@@ -1328,35 +1328,35 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Có DSX Vẫn Thiếu",
         "A582",
-        "A582TrXL(kệ=11,tốc=21.7/N); A582TrFreesize(kệ=191,tốc=64.4/N)",
+        "A582TrXL(kệ=11,tốc=21.7/N); A582TrFreesize(kệ=189,tốc=64.4/N)",
         "Top#5 2🔥 Hero | 91.4/N (7N:608)",
-        "Kệ 671c + DSX 1047c = 1718c",
+        "Kệ 669c + DSX 1047c = 1716c",
         "18.8N / 60N",
         "Gọi +3770c · DSX: DSX-29FEB-202611-027 · Cần: 2026-12-14",
         "🔥 Chủ lực",
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Có DSX Vẫn Thiếu",
         "A594",
-        "A594Tr(kệ=-33,tốc=49.6/N); A594DeXL(kệ=6,tốc=4.9/N); A594De(kệ=98,tốc=10.0/N)",
+        "A594Tr(kệ=-34,tốc=49.6/N); A594DeXL(kệ=6,tốc=4.9/N); A594De(kệ=98,tốc=10.0/N)",
         "Top#1 2🔥 Hero | 182.2/N (7N:1152)",
-        "Kệ 2603c + DSX 996c = 3599c",
-        "19.8N / 60N",
+        "Kệ 2602c + DSX 996c = 3598c",
+        "19.7N / 60N",
         "Gọi +7340c · DSX: DSX-29FEB-202612-003 · Cần: 2026-12-14",
         "🔥 Chủ lực",
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Có DSX Vẫn Thiếu",
@@ -1370,7 +1370,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Có DSX Vẫn Thiếu",
@@ -1384,7 +1384,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Có DSX Vẫn Thiếu",
@@ -1398,7 +1398,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Có DSX Vẫn Thiếu",
@@ -1412,7 +1412,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Có DSX Vẫn Thiếu",
@@ -1426,7 +1426,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Có DSX Vẫn Thiếu",
@@ -1440,7 +1440,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Có DSX Vẫn Thiếu",
@@ -1454,7 +1454,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟠 Có DSX Vẫn Thiếu",
@@ -1468,7 +1468,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 Thiếu Màu / Size Lẻ",
@@ -1482,7 +1482,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1496,7 +1496,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1510,7 +1510,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1524,7 +1524,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1538,7 +1538,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1552,7 +1552,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1566,7 +1566,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1580,7 +1580,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1594,7 +1594,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1608,7 +1608,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1622,7 +1622,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1636,7 +1636,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1650,7 +1650,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1664,7 +1664,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1678,7 +1678,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 DSX Chờ Ngày Hẹn",
@@ -1692,7 +1692,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 DSX Chờ Ngày Hẹn",
@@ -1706,7 +1706,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 DSX Chờ Ngày Hẹn",
@@ -1720,7 +1720,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1734,7 +1734,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🔴 DSX Trống Ngày Hẹn",
@@ -1748,7 +1748,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 DSX Chờ Ngày Hẹn",
@@ -1762,7 +1762,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 DSX Chờ Ngày Hẹn",
@@ -1776,7 +1776,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 DSX Chờ Ngày Hẹn",
@@ -1790,7 +1790,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 DSX Chờ Ngày Hẹn",
@@ -1804,7 +1804,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 DSX Chờ Ngày Hẹn",
@@ -1818,7 +1818,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ],
       [
         "🟡 DSX Chờ Ngày Hẹn",
@@ -1832,7 +1832,7 @@
         false,
         false,
         "",
-        "2026-12-16T08:37:20+07:00"
+        "2026-12-16T08:44:41+07:00"
       ]
     ],
     "Đang Mở & Lỗi Đỏ": [
@@ -1889,10 +1889,10 @@
         "A629",
         "#26 A629BeKaki (Fake 30, Kệ 10, Giữ 24)",
         "2026-12-22 (6N)",
-        "PO TẮT (2N) · Nhãn OK",
+        "PO BẬT (15N) · Nhãn OK",
         "A629BeKaki:20N",
         "Không dính CD",
-        "A629 (Shopee 56371296910): đang mở fake kho nhưng Hàng Đặt Trước Shopee đang TẮT! ; A629 (A629BeKaki trên TikTok): pre_order_ship_day=20 > trần 15 ngày (lệch Shopee / rủi ro hủy đơn)!",
+        "A629 (A629BeKaki trên TikTok): pre_order_ship_day=20 > trần 15 ngày (lệch Shopee / rủi ro hủy đơn)! ; A629 (batch#26): Shopee ĐÃ bật Pre-Order 15 ngày nhưng DKV vẫn để preorderShopee=false.",
         "Đang bán bình thường",
         ""
       ],
@@ -1904,7 +1904,7 @@
         "PO BẬT (15N) · Lệch nhãn (1)",
         "A632XamNhFreesize:7N, A632BeNhFreesize:15N",
         "Không dính CD",
-        "A632: Màu 'Xám nhạt(Fresize~7N)' đang có sẵn hàng (tồn 45) nhưng thiếu nhãn 'Xám nhạt(Fresiz(Sẵn)'. ; A632 (batch#30): Shopee ĐÃ bật Pre-Order 15 ngày nhưng DKV vẫn để preorderShopee=false. ; A632 (A632XamNhFreesize trên TikTok): SKU không fake kho nhưng đang bật Pre-Order (7 ngày).",
+        "A632: Màu 'Xám nhạt(Fresize~7N)' đang có sẵn hàng (tồn 46) nhưng thiếu nhãn 'Xám nhạt(Fresiz(Sẵn)'. ; A632 (batch#30): Shopee ĐÃ bật Pre-Order 15 ngày nhưng DKV vẫn để preorderShopee=false. ; A632 (A632XamNhFreesize trên TikTok): SKU không fake kho nhưng đang bật Pre-Order (7 ngày).",
         "Đang bán bình thường",
         ""
       ],
@@ -2060,7 +2060,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30",
@@ -2076,7 +2076,7 @@
         "variant_label": "A594Tr (Trắng)",
         "hot": "Top#1 2🔥 Hero | 49.6/N",
         "rate": 49.6,
-        "shelf": "Kệ -33c (0.0N) · Fake 50c",
+        "shelf": "Kệ -34c (0.0N) · Fake 50c",
         "shelf_days": 0.0,
         "dsx": "+600c · DSX-29FEB-202612-003 · Cần: 2026-12-14 (CHƯA HẸN)",
         "proposal": "Kiểm lên +30 vào Đợt #34 (50 -> 80) / 7N (tốc độ 49.6/N, đang về 750, hẹn về 2026-12-21, không mở đợt trùng)",
@@ -2084,7 +2084,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30",
@@ -2108,7 +2108,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30"
@@ -2131,7 +2131,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30",
@@ -2155,7 +2155,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30"
@@ -2178,7 +2178,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30"
@@ -2201,7 +2201,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30"
@@ -2224,7 +2224,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30"
@@ -2247,7 +2247,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30"
@@ -2270,7 +2270,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30"
@@ -2293,7 +2293,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open"
@@ -2316,7 +2316,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open"
@@ -2339,7 +2339,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open",
@@ -2363,7 +2363,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open",
@@ -2387,7 +2387,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open",
@@ -2411,7 +2411,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open"
@@ -2434,7 +2434,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open"
@@ -2457,7 +2457,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open"
@@ -2480,7 +2480,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open"
@@ -2503,7 +2503,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open"
@@ -2518,15 +2518,15 @@
         "variant_label": "A582TrFreesize (Trắng · Freesize)",
         "hot": "Top#5 2🔥 Hero | 64.4/N",
         "rate": 64.4,
-        "shelf": "Kệ 191c (3.0N) · Fake 0c",
-        "shelf_days": 3.0,
+        "shelf": "Kệ 189c (2.9N) · Fake 0c",
+        "shelf_days": 2.9,
         "dsx": "+800c · DSX-29FEB-202611-027 · Cần: 2026-12-14 (CHƯA HẸN)",
         "proposal": "Đề xuất +30 cái / 15N (tốc độ 64.4/N, đang về 839, nhu cầu ~970c)",
         "dkv_hint": "🔥 Chủ lực",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open",
@@ -2550,7 +2550,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open",
@@ -2574,7 +2574,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "new_open",
           "hero"
@@ -2597,7 +2597,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "new_open",
           "clearance"
@@ -2620,7 +2620,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "new_open"
         ]
@@ -2642,7 +2642,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "new_open",
           "hero"
@@ -2665,7 +2665,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "new_open"
         ]
@@ -2687,7 +2687,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "new_open",
           "clearance"
@@ -2710,7 +2710,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "new_open"
         ]
@@ -2732,7 +2732,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "new_open"
         ]
@@ -2754,7 +2754,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "new_open"
         ]
@@ -2776,7 +2776,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "new_open",
           "hero"
@@ -2799,7 +2799,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "new_open",
           "hero"
@@ -2822,7 +2822,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "new_open"
         ]
@@ -2844,7 +2844,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -2866,7 +2866,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "clearance"
@@ -2889,7 +2889,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -2911,7 +2911,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "hero"
@@ -2934,7 +2934,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -2954,7 +2954,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "slow"
         ]
@@ -2976,7 +2976,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "slow"
         ]
@@ -2998,7 +2998,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "slow"
         ]
@@ -3020,7 +3020,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "slow"
         ]
@@ -3042,7 +3042,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -3062,7 +3062,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -3082,7 +3082,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "hero"
         ]
@@ -3104,7 +3104,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -3124,7 +3124,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -3144,7 +3144,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -3164,7 +3164,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       }
     ],
@@ -3184,7 +3184,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3204,7 +3204,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3224,7 +3224,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3244,7 +3244,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3264,7 +3264,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "slow"
@@ -3285,7 +3285,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3305,7 +3305,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "slow"
@@ -3326,7 +3326,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3346,7 +3346,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "slow"
@@ -3367,7 +3367,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3387,7 +3387,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "slow"
@@ -3408,7 +3408,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3428,7 +3428,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "clearance"
@@ -3449,7 +3449,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d",
           "slow"
@@ -3470,7 +3470,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3490,7 +3490,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "hero"
         ]
@@ -3510,7 +3510,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "slow"
         ]
@@ -3530,7 +3530,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -3548,7 +3548,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "hero"
         ]
@@ -3559,16 +3559,16 @@
         "group": "🟠 Có DSX Vẫn Thiếu",
         "key": "A582",
         "parent_code": "A582",
-        "detail": "A582TrXL(kệ=11,tốc=21.7/N); A582TrFreesize(kệ=191,tốc=64.4/N)",
+        "detail": "A582TrXL(kệ=11,tốc=21.7/N); A582TrFreesize(kệ=189,tốc=64.4/N)",
         "hot": "Top#5 2🔥 Hero | 91.4/N (7N:608)",
-        "stock": "Kệ 671c + DSX 1047c = 1718c",
+        "stock": "Kệ 669c + DSX 1047c = 1716c",
         "cover": "18.8N / 60N",
         "call_hint": "Gọi +3770c · DSX: DSX-29FEB-202611-027 · Cần: 2026-12-14",
         "dkv_hint": "🔥 Chủ lực",
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "hero"
         ]
@@ -3579,16 +3579,16 @@
         "group": "🟠 Có DSX Vẫn Thiếu",
         "key": "A594",
         "parent_code": "A594",
-        "detail": "A594Tr(kệ=-33,tốc=49.6/N); A594DeXL(kệ=6,tốc=4.9/N); A594De(kệ=98,tốc=10.0/N)",
+        "detail": "A594Tr(kệ=-34,tốc=49.6/N); A594DeXL(kệ=6,tốc=4.9/N); A594De(kệ=98,tốc=10.0/N)",
         "hot": "Top#1 2🔥 Hero | 182.2/N (7N:1152)",
-        "stock": "Kệ 2603c + DSX 996c = 3599c",
-        "cover": "19.8N / 60N",
+        "stock": "Kệ 2602c + DSX 996c = 3598c",
+        "cover": "19.7N / 60N",
         "call_hint": "Gọi +7340c · DSX: DSX-29FEB-202612-003 · Cần: 2026-12-14",
         "dkv_hint": "🔥 Chủ lực",
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "hero"
         ]
@@ -3608,7 +3608,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -3626,7 +3626,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -3644,7 +3644,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "hero"
         ]
@@ -3664,7 +3664,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "hero"
         ]
@@ -3684,7 +3684,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -3702,7 +3702,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -3720,7 +3720,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "slow"
         ]
@@ -3740,7 +3740,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "clearance"
         ]
@@ -3760,7 +3760,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "slow"
         ]
@@ -3780,7 +3780,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3800,7 +3800,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3820,7 +3820,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3840,7 +3840,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3860,7 +3860,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3880,7 +3880,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3900,7 +3900,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3920,7 +3920,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3940,7 +3940,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3960,7 +3960,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3980,7 +3980,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -4000,7 +4000,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -4020,7 +4020,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -4040,7 +4040,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -4060,7 +4060,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -4078,7 +4078,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -4096,7 +4096,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -4114,7 +4114,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -4134,7 +4134,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -4154,7 +4154,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -4172,7 +4172,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -4190,7 +4190,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -4208,7 +4208,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -4226,7 +4226,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       },
       {
@@ -4244,7 +4244,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-16T08:37:20+07:00",
+        "updated_at": "2026-12-16T08:44:41+07:00",
         "chips": []
       }
     ],
@@ -4339,10 +4339,10 @@
         "parent_code": "A629",
         "batches_text": "#26 A629BeKaki (Fake 30, Kệ 10, Giữ 24)",
         "eta_text": "2026-12-22 (6N)",
-        "shopee_text": "PO TẮT (2N) · Nhãn OK",
+        "shopee_text": "PO BẬT (15N) · Nhãn OK",
         "tiktok_text": "A629BeKaki:20N",
         "fls_text": "Không dính CD",
-        "action_text": "A629 (Shopee 56371296910): đang mở fake kho nhưng Hàng Đặt Trước Shopee đang TẮT! ; A629 (A629BeKaki trên TikTok): pre_order_ship_day=20 > trần 15 ngày (lệch Shopee / rủi ro hủy đơn)!",
+        "action_text": "A629 (A629BeKaki trên TikTok): pre_order_ship_day=20 > trần 15 ngày (lệch Shopee / rủi ro hủy đơn)! ; A629 (batch#26): Shopee ĐÃ bật Pre-Order 15 ngày nhưng DKV vẫn để preorderShopee=false.",
         "stop_status": "Đang bán bình thường",
         "note": "",
         "is_red": true,
@@ -4363,7 +4363,7 @@
         "shopee_text": "PO BẬT (15N) · Lệch nhãn (1)",
         "tiktok_text": "A632XamNhFreesize:7N, A632BeNhFreesize:15N",
         "fls_text": "Không dính CD",
-        "action_text": "A632: Màu 'Xám nhạt(Fresize~7N)' đang có sẵn hàng (tồn 45) nhưng thiếu nhãn 'Xám nhạt(Fresiz(Sẵn)'. ; A632 (batch#30): Shopee ĐÃ bật Pre-Order 15 ngày nhưng DKV vẫn để preorderShopee=false. ; A632 (A632XamNhFreesize trên TikTok): SKU không fake kho nhưng đang bật Pre-Order (7 ngày).",
+        "action_text": "A632: Màu 'Xám nhạt(Fresize~7N)' đang có sẵn hàng (tồn 46) nhưng thiếu nhãn 'Xám nhạt(Fresiz(Sẵn)'. ; A632 (batch#30): Shopee ĐÃ bật Pre-Order 15 ngày nhưng DKV vẫn để preorderShopee=false. ; A632 (A632XamNhFreesize trên TikTok): SKU không fake kho nhưng đang bật Pre-Order (7 ngày).",
         "stop_status": "Đang bán bình thường",
         "note": "",
         "is_red": true,
