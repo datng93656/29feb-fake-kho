@@ -18,13 +18,16 @@
 
   const CHIP_LABELS = {
     all: 'Tất cả',
-    urgent_0_3d: 'Khẩn 0-3N',
-    topup_30: 'Bù +30',
-    new_open: 'Mở mới',
-    hero: 'Chủ lực',
-    clearance: 'Xả hàng',
-    slow: 'Bán chậm',
+    urgent_0_3d: 'Cháy kệ 0–3 ngày',
+    topup_30: '🔴 Bơm thêm kho fake',
+    new_open: '🟠 Cần bật Fake mới',
+    hero: 'Bán chạy',
+    clearance: 'Xả tồn',
+    slow: 'Chậm bán',
   };
+
+  const DONE_TICK_TOOLTIP = 'Chỉ ẩn tạm trên màn hình cho gọn; số liệu thật tự cập nhật từ DKV lúc 09:15 & 14:15 (bỏ tick sẽ hiện lại)';
+  const TOPUP_TOOLTIP = 'Đợt fake đang mở sắp cạn, cần cộng thêm số lượng';
 
   const state = {
     data: null,
@@ -46,8 +49,12 @@
     syncDot: document.getElementById('syncDot'),
     syncText: document.getElementById('syncText'),
     btnSheetLink: document.getElementById('btnSheetLink'),
+    autoSyncPill: document.getElementById('autoSyncPill'),
+    localModeBanner: document.getElementById('localModeBanner'),
     btnCopyChanges: document.getElementById('btnCopyChanges'),
     btnCopyChangesInline: document.getElementById('btnCopyChangesInline'),
+    inlinePendingBadge: document.getElementById('inlinePendingBadge'),
+    btnEnableAutoSync: document.getElementById('btnEnableAutoSync'),
     btnStickyCopy: document.getElementById('btnStickyCopy'),
     pendingCountBadge: document.getElementById('pendingCountBadge'),
     stickyPendingBar: document.getElementById('stickyPendingBar'),
@@ -57,6 +64,8 @@
     btnSettings: document.getElementById('btnSettings'),
     syncModePill: document.getElementById('syncModePill'),
     syncModeDetail: document.getElementById('syncModeDetail'),
+    gasTestStatus: document.getElementById('gasTestStatus'),
+    btnSettingsDisconnect: document.getElementById('btnSettingsDisconnect'),
     urgentStrip: document.getElementById('urgentStrip'),
     urgentTotalBadge: document.getElementById('urgentTotalBadge'),
     urgentStripBody: document.getElementById('urgentStripBody'),
@@ -204,6 +213,31 @@
     const m = String(iso || '').match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}:\d{2})/);
     if (!m) return String(iso || '');
     return `${m[4]} · ${m[3]}/${m[2]}`;
+  }
+
+  function humanizeUiText(raw) {
+    let s = String(raw || '');
+    if (!s) return s;
+    s = s.replace(/🔴\s*Đắp\s*\+30\s*\(Đợt mở\)/gi, '🔴 Bơm thêm kho fake');
+    s = s.replace(/🔥\s*Đắp\s*\+30\s*Gấp\s*\(Đợt Mở\)/gi, '🔴 Bơm thêm kho fake');
+    s = s.replace(/Chủ lực/g, 'Bán chạy').replace(/chủ lực/g, 'bán chạy');
+    s = s.replace(/Xả hàng/g, 'Xả tồn').replace(/xả hàng/g, 'xả tồn');
+    s = s.replace(/Bán chậm/g, 'Chậm bán').replace(/bán chậm/g, 'chậm bán');
+    s = s.replace(/\bHero\b/g, 'Bán chạy');
+    return s;
+  }
+
+  async function fetchWithTimeout(url, options = {}, timeoutMs = 8000) {
+    if (typeof AbortController === 'undefined') {
+      return fetch(url, options);
+    }
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+      return await fetch(url, { ...options, signal: ctrl.signal });
+    } finally {
+      clearTimeout(timer);
+    }
   }
 
   function resolveGasUrl(dataGasUrl) {
@@ -362,26 +396,30 @@
   async function postUpdateToGas(changeEntry) {
     if (!state.gasUrl) return false;
     try {
-      const resp = await fetch(state.gasUrl, {
-        method: 'POST',
-        credentials: 'omit',
-        redirect: 'follow',
-        headers: { 'Content-Type': 'text/plain; charset=utf-8' },
-        body: JSON.stringify({
-          action: 'web_tick_update',
-          source: 'web_fake_kho',
-          change: changeEntry,
-          localSnapshot: state.localState,
-          updatedAt: new Date().toISOString(),
-        }),
-      });
+      const resp = await fetchWithTimeout(
+        state.gasUrl,
+        {
+          method: 'POST',
+          credentials: 'omit',
+          redirect: 'follow',
+          headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+          body: JSON.stringify({
+            action: 'web_tick_update',
+            source: 'web_fake_kho',
+            change: changeEntry,
+            localSnapshot: state.localState,
+            updatedAt: new Date().toISOString(),
+          }),
+        },
+        8000
+      );
       const json = await resp.json().catch(() => null);
       if (json && json.ok) {
-        showToast('Đã đồng bộ lên Google Sheet!');
+        showToast('Đã tự động đồng bộ về Sheet & AI!');
         return true;
       }
     } catch (err) {
-      // Fall back quietly to localStorage + Copy button
+      // Quiet fallback to localStorage
     }
     return false;
   }
@@ -419,41 +457,41 @@
     const fakeDone = Object.entries(ls.handled_fake || {}).filter(([, v]) => v.checked);
     if (fakeDone.length) {
       lines.push('');
-      lines.push('☑ ĐÃ FAKE KHO:');
+      lines.push('☑ ĐÃ ĐÁNH DẤU ĐÃ LÀM (FAKE KHO):');
       fakeDone.forEach(([vc, v]) => lines.push(`- ${vc}${v.parent_code ? ` (${v.parent_code})` : ''}`));
     }
 
     const callDone = Object.entries(ls.handled_call || {}).filter(([, v]) => v.checked);
     if (callDone.length) {
       lines.push('');
-      lines.push('☑ ĐÃ GỌI XƯỞNG / XỬ LÝ:');
+      lines.push('☑ ĐÃ ĐÁNH DẤU ĐÃ GỌI XƯỞNG:');
       callDone.forEach(([k]) => lines.push(`- ${k}`));
     }
 
     const redDone = Object.entries(ls.handled_red || {}).filter(([, v]) => v.checked);
     if (redDone.length) {
       lines.push('');
-      lines.push('✅ ĐÃ XỬ LÝ LỖI ĐỎ:');
+      lines.push('✅ ĐÃ ĐÁNH DẤU ĐÃ XỬ LÝ:');
       redDone.forEach(([k]) => lines.push(`- ${k}`));
     }
 
     const stopParents = Object.entries(ls.stopped_parents || {}).filter(([, v]) => v.stopped);
     if (stopParents.length) {
       lines.push('');
-      lines.push('⛔ NGỪNG SX MÃ CHA:');
+      lines.push('⛔ NGỪNG SX CẢ MÃ:');
       stopParents.forEach(([p, v]) => lines.push(`- ${p}${v.reason ? `: ${v.reason}` : ''}`));
     }
 
     const stopVars = Object.entries(ls.stopped_variants || {}).filter(([, v]) => v.stopped);
     if (stopVars.length) {
       lines.push('');
-      lines.push('⛔ NGỪNG SX BIẾN THỂ:');
+      lines.push('⛔ NGỪNG SX MÀU/SIZE:');
       stopVars.forEach(([vc, v]) => lines.push(`- ${vc}${v.reason ? `: ${v.reason}` : ''}`));
     }
 
     const reopened = [
-      ...Object.entries(ls.stopped_parents || {}).filter(([, v]) => v.stopped === false).map(([k]) => `Mã cha ${k}`),
-      ...Object.entries(ls.stopped_variants || {}).filter(([, v]) => v.stopped === false).map(([k]) => `Biến thể ${k}`),
+      ...Object.entries(ls.stopped_parents || {}).filter(([, v]) => v.stopped === false).map(([k]) => `Cả mã ${k}`),
+      ...Object.entries(ls.stopped_variants || {}).filter(([, v]) => v.stopped === false).map(([k]) => `Màu/size ${k}`),
     ];
     if (reopened.length) {
       lines.push('');
@@ -500,7 +538,7 @@
   }
 
   async function copyChangesToClipboard() {
-    await copyTextToClipboard(buildCopySummaryText(), 'Đã copy thay đổi — dán gửi Đạt / AI nhé!');
+    await copyTextToClipboard(buildCopySummaryText(), 'Đã copy thay đổi — dán gửi Zalo Đạt nhé!');
   }
 
   function renderUrgentStrip() {
@@ -517,16 +555,17 @@
     els.btnToggleUrgent.setAttribute('aria-expanded', String(!state.urgentCollapsed));
 
     if (total === 0) {
-      els.urgentStripBody.innerHTML = '<div class="urgent-empty">Không có lỗi đỏ hay mã cháy kệ 0-3N khẩn cấp.</div>';
+      els.urgentStripBody.innerHTML = '<div class="urgent-empty">Không có lỗi đỏ hay mã sắp cháy kệ 0–3 ngày.</div>';
       return;
     }
 
-    const renderBucket = (title, count, items, emptyText, rowBuilder) => `
+    const renderBucket = (title, count, items, emptyText, rowBuilder, subtitle = '') => `
       <div class="urgent-bucket">
         <div class="urgent-bucket-head">
           <span class="urgent-bucket-title">${escapeHtml(title)}</span>
           <span class="urgent-bucket-count">${count}</span>
         </div>
+        ${subtitle ? `<div class="urgent-bucket-sub">${escapeHtml(subtitle)}</div>` : ''}
         <div class="urgent-list">
           ${items.length ? items.map(rowBuilder).join('') : `<span class="urgent-empty">${escapeHtml(emptyText)}</span>`}
         </div>
@@ -534,45 +573,54 @@
     `;
 
     const redHtml = renderBucket(
-      '🔴 Lỗi Đỏ Cần Sửa',
+      '🔴 Lỗi đỏ cần sửa',
       reds.length,
       reds,
       'Không có lỗi đỏ',
       it => {
-        const cleanAction = String(it.action || '').replace(new RegExp('^' + escapeHtml(it.parent_code) + '\\s*[:\\-]?\\s*', 'i'), '');
+        const cleanAction = humanizeUiText(String(it.action || '').replace(new RegExp('^' + escapeHtml(it.parent_code) + '\\s*[:\\-]?\\s*', 'i'), ''));
         return `
         <button class="urgent-item-btn" type="button" data-jump-tab="tab3" data-jump-chip="all" data-jump-search="${escapeHtml(it.parent_code)}">
           <span class="urgent-sku">${escapeHtml(it.parent_code)}</span>
-          <span class="urgent-desc" title="${escapeHtml(it.action)}">${escapeHtml(cleanAction || it.action)}</span>
+          <span class="urgent-desc" title="${escapeHtml(cleanAction || it.action)}">${escapeHtml(cleanAction || it.action)}</span>
         </button>
       `;
       }
     );
 
     const topupHtml = renderBucket(
-      '🔥 Đắp +30 Gấp (Đợt Mở)',
+      '🔴 Bơm thêm kho fake',
       topups.length,
       topups,
-      'Chưa cần đắp +30',
-      it => `
-        <button class="urgent-item-btn" type="button" data-jump-tab="tab1" data-jump-chip="topup_30" data-jump-search="${escapeHtml(it.parent_code)}">
+      'Chưa có đợt nào cần bơm thêm',
+      it => {
+        const propText = humanizeUiText(it.proposal || '');
+        const shelfText = humanizeUiText(it.shelf || '');
+        return `
+        <button class="urgent-item-btn" type="button" data-jump-tab="tab1" data-jump-chip="topup_30" data-jump-search="${escapeHtml(it.parent_code)}" title="${escapeHtml(TOPUP_TOOLTIP)}">
           <span class="urgent-sku">${escapeHtml(it.variant_code || it.parent_code)}</span>
-          <span class="urgent-desc" title="${escapeHtml(it.shelf + ' · ' + it.proposal)}">${escapeHtml(it.shelf)} · ${escapeHtml(it.proposal)}</span>
+          <span class="urgent-desc" title="${escapeHtml(shelfText + ' · ' + propText)}">${escapeHtml(shelfText)} · ${escapeHtml(propText)}</span>
         </button>
-      `
+      `;
+      },
+      TOPUP_TOOLTIP
     );
 
     const u03Html = renderBucket(
-      '⚡ Cháy Kệ 0-3N',
+      '⚡ Cháy kệ 0–3 ngày',
       urgents.length,
       urgents,
-      'Không có mã cháy kệ 0-3N',
-      it => `
+      'Không có mã sắp cháy kệ 0–3 ngày',
+      it => {
+        const shelfText = humanizeUiText(it.shelf || '');
+        const dsxText = humanizeUiText(it.dsx || '');
+        return `
         <button class="urgent-item-btn" type="button" data-jump-tab="tab1" data-jump-chip="urgent_0_3d" data-jump-search="${escapeHtml(it.parent_code)}">
           <span class="urgent-sku">${escapeHtml(it.variant_code || it.parent_code)}</span>
-          <span class="urgent-desc" title="${escapeHtml(it.shelf + ' · ' + it.proposal)}">${escapeHtml(it.shelf)} · ${escapeHtml(it.dsx)}</span>
+          <span class="urgent-desc" title="${escapeHtml(shelfText + ' · ' + dsxText)}">${escapeHtml(shelfText)} · ${escapeHtml(dsxText)}</span>
         </button>
-      `
+      `;
+      }
     );
 
     els.urgentStripBody.innerHTML = redHtml + topupHtml + u03Html;
@@ -610,17 +658,17 @@
 
     return `
       <div class="tick-stack">
-        <label class="tick-pill tick-done ${done ? 'is-on' : ''}">
+        <label class="tick-pill tick-done ${done ? 'is-on' : ''}" title="${escapeHtml(DONE_TICK_TOOLTIP)}">
           <input type="checkbox" data-tick="handled_fake" data-code="${escapeHtml(vc)}" data-parent="${escapeHtml(pc)}" ${done ? 'checked' : ''} />
-          <span>☑ Đã Fake</span>
+          <span>☑ Đánh dấu đã làm</span>
         </label>
-        <label class="tick-pill tick-stop ${stopVar ? 'is-on' : ''}">
+        <label class="tick-pill tick-stop ${stopVar ? 'is-on' : ''}" title="Chỉ ẩn riêng màu/size này sang Tab 4; các màu khác vẫn bán bình thường">
           <input type="checkbox" data-tick="stopped_variant" data-code="${escapeHtml(vc)}" data-parent="${escapeHtml(pc)}" ${stopVar ? 'checked' : ''} />
-          <span>⛔ Ngừng Biến thể</span>
+          <span>⛔ Ngừng màu/size này</span>
         </label>
-        <label class="tick-pill tick-parent ${stopPar ? 'is-on' : ''}">
+        <label class="tick-pill tick-parent ${stopPar ? 'is-on' : ''}" title="Ẩn toàn bộ mã ${escapeHtml(pc)} sang Tab 4 Đã Ngừng SX">
           <input type="checkbox" data-tick="stopped_parent" data-code="${escapeHtml(pc)}" data-parent="${escapeHtml(pc)}" ${stopPar ? 'checked' : ''} />
-          <span>⛔ Ngừng Mã cha ${escapeHtml(pc)}</span>
+          <span>⛔ Ngừng cả mã ${escapeHtml(pc)}</span>
         </label>
         <button class="note-btn ${noteText ? 'has-note' : ''}" type="button" data-note-key="${escapeHtml(noteKey)}" data-note-title="Ghi chú ${escapeHtml(vc)}" data-note-current="${escapeHtml(noteText)}">
           ${noteText ? `📝 ${escapeHtml(noteText)}` : '✎ Thêm ghi chú'}
@@ -639,14 +687,14 @@
 
     return `
       <div class="tick-stack">
-        <label class="tick-pill tick-done ${done ? 'is-on' : ''}">
+        <label class="tick-pill tick-done ${done ? 'is-on' : ''}" title="${escapeHtml(DONE_TICK_TOOLTIP)}">
           <input type="checkbox" data-tick="handled_call" data-code="${escapeHtml(key)}" data-parent="${escapeHtml(pc)}" ${done ? 'checked' : ''} />
-          <span>☑ Đã Gọi / Xử Lý</span>
+          <span>☑ Đánh dấu đã gọi</span>
         </label>
         ${pc ? `
-          <label class="tick-pill tick-parent ${stopPar ? 'is-on' : ''}">
+          <label class="tick-pill tick-parent ${stopPar ? 'is-on' : ''}" title="Ẩn toàn bộ mã ${escapeHtml(pc)} sang Tab 4 Đã Ngừng SX">
             <input type="checkbox" data-tick="stopped_parent" data-code="${escapeHtml(pc)}" data-parent="${escapeHtml(pc)}" ${stopPar ? 'checked' : ''} />
-            <span>⛔ Ngừng Mã cha ${escapeHtml(pc)}</span>
+            <span>⛔ Ngừng cả mã ${escapeHtml(pc)}</span>
           </label>
         ` : ''}
         <button class="note-btn ${noteText ? 'has-note' : ''}" type="button" data-note-key="${escapeHtml(noteKey)}" data-note-title="Ghi chú ${escapeHtml(key)}" data-note-current="${escapeHtml(noteText)}">
@@ -665,13 +713,13 @@
 
     return `
       <div class="tick-stack">
-        <label class="tick-pill tick-done ${done ? 'is-on' : ''}">
+        <label class="tick-pill tick-done ${done ? 'is-on' : ''}" title="${escapeHtml(DONE_TICK_TOOLTIP)}">
           <input type="checkbox" data-tick="handled_red" data-code="${escapeHtml(pc)}" data-parent="${escapeHtml(pc)}" ${done ? 'checked' : ''} />
-          <span>☑ Đã xử lý</span>
+          <span>☑ Đánh dấu đã xử lý</span>
         </label>
-        <label class="tick-pill tick-parent ${stopPar ? 'is-on' : ''}">
+        <label class="tick-pill tick-parent ${stopPar ? 'is-on' : ''}" title="Ẩn toàn bộ mã ${escapeHtml(pc)} sang Tab 4 Đã Ngừng SX">
           <input type="checkbox" data-tick="stopped_parent" data-code="${escapeHtml(pc)}" data-parent="${escapeHtml(pc)}" ${stopPar ? 'checked' : ''} />
-          <span>⛔ Ngừng Mã cha ${escapeHtml(pc)}</span>
+          <span>⛔ Ngừng cả mã ${escapeHtml(pc)}</span>
         </label>
         <button class="note-btn ${noteText ? 'has-note' : ''}" type="button" data-note-key="${escapeHtml(noteKey)}" data-note-title="Ghi chú ${escapeHtml(pc)}" data-note-current="${escapeHtml(noteText)}">
           ${noteText ? `📝 ${escapeHtml(noteText)}` : '✎ Thêm ghi chú'}
@@ -693,7 +741,7 @@
       <div class="tick-stack">
         <label class="tick-pill tick-stop ${checked ? 'is-on' : ''}">
           <input type="checkbox" data-tick="${kind}" data-code="${escapeHtml(code)}" data-parent="${escapeHtml(pc)}" ${checked ? 'checked' : ''} />
-          <span>${checked ? '⛔ Đang Ngừng SX' : '🔓 Đã bỏ tick (Bán lại)'}</span>
+          <span>${checked ? '⛔ Đang ngừng SX' : '🔓 Đã mở bán lại'}</span>
         </label>
         <button class="note-btn ${noteText ? 'has-note' : ''}" type="button" data-note-key="${escapeHtml(noteKey)}" data-note-title="Lý do ${escapeHtml(code)}" data-note-current="${escapeHtml(noteText)}">
           ${noteText ? `📝 ${escapeHtml(noteText)}` : '✎ Sửa lý do'}
@@ -707,18 +755,24 @@
       const done = isHandled('tab1', it);
       const stopped = Boolean(stoppedParents[it.parent_code] || stoppedVariants[it.variant_code]);
       const cls = done ? 'is-handled' : (stopped ? 'is-stopped-row' : '');
+      const grpText = humanizeUiText(it.group);
+      const isTopup = (it.chips || []).includes('topup_30') || grpText.includes('Bơm thêm kho fake');
+      const dkvText = humanizeUiText(it.dkv_hint);
       return `
         <tr class="${cls}">
-          <td><span class="badge ${badgeClassFromText(it.group)}">${escapeHtml(it.group)}</span></td>
+          <td>
+            <span class="badge ${badgeClassFromText(grpText)}" ${isTopup ? `title="${escapeHtml(TOPUP_TOOLTIP)}"` : ''}>${escapeHtml(grpText)}</span>
+            ${isTopup ? `<div class="group-sub">${escapeHtml(TOPUP_TOOLTIP)}</div>` : ''}
+          </td>
           <td>
             <span class="sku-tag">${escapeHtml(it.parent_code)}</span>
-            ${it.dkv_hint ? `<div class="cell-sub"><span class="badge ${badgeClassFromText(it.dkv_hint)}">${escapeHtml(it.dkv_hint)}</span></div>` : ''}
+            ${dkvText ? `<div class="cell-sub"><span class="badge ${badgeClassFromText(dkvText)}">${escapeHtml(dkvText)}</span></div>` : ''}
           </td>
           <td><div class="cell-main">${escapeHtml(it.variant_label)}</div></td>
-          <td>${escapeHtml(it.hot)}</td>
-          <td><div class="cell-main">${escapeHtml(it.shelf)}</div></td>
-          <td>${escapeHtml(it.dsx)}</td>
-          <td>${escapeHtml(it.proposal)}</td>
+          <td>${escapeHtml(humanizeUiText(it.hot))}</td>
+          <td><div class="cell-main">${escapeHtml(humanizeUiText(it.shelf))}</div></td>
+          <td>${escapeHtml(humanizeUiText(it.dsx))}</td>
+          <td>${escapeHtml(humanizeUiText(it.proposal))}</td>
           <td>${renderTickControlsTab1(it, stoppedParents, stoppedVariants)}</td>
         </tr>
       `;
@@ -728,23 +782,27 @@
       const done = isHandled('tab1', it);
       const stopped = Boolean(stoppedParents[it.parent_code] || stoppedVariants[it.variant_code]);
       const cls = `item-card${done ? ' is-handled' : ''}${stopped ? ' is-stopped-row' : ''}`;
+      const grpText = humanizeUiText(it.group);
+      const isTopup = (it.chips || []).includes('topup_30') || grpText.includes('Bơm thêm kho fake');
+      const dkvText = humanizeUiText(it.dkv_hint);
       return `
         <article class="${cls}">
           <div class="card-top">
             <div class="card-title-col">
               <div class="card-title-row">
-                <span class="badge ${badgeClassFromText(it.group)}">${escapeHtml(it.group)}</span>
+                <span class="badge ${badgeClassFromText(grpText)}" ${isTopup ? `title="${escapeHtml(TOPUP_TOOLTIP)}"` : ''}>${escapeHtml(grpText)}</span>
                 <span class="sku-tag">${escapeHtml(it.parent_code)}</span>
-                ${it.dkv_hint ? `<span class="badge ${badgeClassFromText(it.dkv_hint)}">${escapeHtml(it.dkv_hint)}</span>` : ''}
+                ${dkvText ? `<span class="badge ${badgeClassFromText(dkvText)}">${escapeHtml(dkvText)}</span>` : ''}
               </div>
+              ${isTopup ? `<div class="group-sub">${escapeHtml(TOPUP_TOOLTIP)}</div>` : ''}
               <div class="card-variant-name">${escapeHtml(it.variant_label)}</div>
             </div>
           </div>
           <div class="card-kv-grid">
-            <div class="kv-cell"><span class="kv-label">Top / Tốc bán</span><span class="kv-val">${escapeHtml(it.hot)}</span></div>
-            <div class="kv-cell"><span class="kv-label">Kệ / Fake</span><span class="kv-val">${escapeHtml(it.shelf)}</span></div>
-            <div class="kv-cell full"><span class="kv-label">DSX chờ về</span><span class="kv-val">${escapeHtml(it.dsx)}</span></div>
-            <div class="kv-cell full"><span class="kv-label">Đề xuất xử lý</span><span class="kv-val">${escapeHtml(it.proposal)}</span></div>
+            <div class="kv-cell"><span class="kv-label">Độ bán chạy</span><span class="kv-val">${escapeHtml(humanizeUiText(it.hot))}</span></div>
+            <div class="kv-cell"><span class="kv-label">Tồn kệ / Đang Fake</span><span class="kv-val">${escapeHtml(humanizeUiText(it.shelf))}</span></div>
+            <div class="kv-cell full"><span class="kv-label">Đơn xưởng đang về</span><span class="kv-val">${escapeHtml(humanizeUiText(it.dsx))}</span></div>
+            <div class="kv-cell full"><span class="kv-label">Gợi ý xử lý</span><span class="kv-val">${escapeHtml(humanizeUiText(it.proposal))}</span></div>
           </div>
           <div class="card-actions">${renderTickControlsTab1(it, stoppedParents, stoppedVariants)}</div>
         </article>
@@ -756,14 +814,14 @@
         <table class="data-table">
           <thead>
             <tr>
-              <th>Nhóm</th>
-              <th>Mã SP</th>
-              <th>Biến thể (Màu / Size)</th>
-              <th>Top / Độ hot</th>
-              <th>Kệ / Fake</th>
-              <th>DSX chờ về</th>
-              <th>Đề xuất xử lý</th>
-              <th>Tick 2 Cấp &amp; Ghi chú</th>
+              <th>Tình trạng</th>
+              <th>Mã hàng</th>
+              <th>Màu / Size</th>
+              <th>Độ bán chạy</th>
+              <th>Tồn kệ / Đang Fake</th>
+              <th>Đơn xưởng đang về</th>
+              <th>Gợi ý xử lý</th>
+              <th>Đánh dấu &amp; Ghi chú</th>
             </tr>
           </thead>
           <tbody>${tableRows}</tbody>
@@ -778,16 +836,18 @@
       const done = isHandled('tab2', it);
       const stopped = Boolean(stoppedParents[it.parent_code]);
       const cls = done ? 'is-handled' : (stopped ? 'is-stopped-row' : '');
+      const grpText = humanizeUiText(it.group);
+      const dkvText = humanizeUiText(it.dkv_hint);
       return `
         <tr class="${cls}">
-          <td><span class="badge ${badgeClassFromText(it.group)}">${escapeHtml(it.group)}</span></td>
+          <td><span class="badge ${badgeClassFromText(grpText)}">${escapeHtml(grpText)}</span></td>
           <td><span class="sku-tag">${escapeHtml(it.key)}</span></td>
-          <td><div class="cell-main">${escapeHtml(it.detail)}</div></td>
-          <td>${escapeHtml(it.hot)}</td>
-          <td>${escapeHtml(it.stock)}</td>
-          <td><div class="cell-main">${escapeHtml(it.cover)}</div></td>
-          <td><div class="cell-main">${escapeHtml(it.call_hint)}</div></td>
-          <td>${it.dkv_hint ? `<span class="badge ${badgeClassFromText(it.dkv_hint)}">${escapeHtml(it.dkv_hint)}</span>` : '—'}</td>
+          <td><div class="cell-main">${escapeHtml(humanizeUiText(it.detail))}</div></td>
+          <td>${escapeHtml(humanizeUiText(it.hot))}</td>
+          <td>${escapeHtml(humanizeUiText(it.stock))}</td>
+          <td><div class="cell-main">${escapeHtml(humanizeUiText(it.cover))}</div></td>
+          <td><div class="cell-main">${escapeHtml(humanizeUiText(it.call_hint))}</div></td>
+          <td>${dkvText ? `<span class="badge ${badgeClassFromText(dkvText)}">${escapeHtml(dkvText)}</span>` : '—'}</td>
           <td>${renderTickControlsTab2(it, stoppedParents)}</td>
         </tr>
       `;
@@ -797,23 +857,25 @@
       const done = isHandled('tab2', it);
       const stopped = Boolean(stoppedParents[it.parent_code]);
       const cls = `item-card${done ? ' is-handled' : ''}${stopped ? ' is-stopped-row' : ''}`;
+      const grpText = humanizeUiText(it.group);
+      const dkvText = humanizeUiText(it.dkv_hint);
       return `
         <article class="${cls}">
           <div class="card-top">
             <div class="card-title-col">
               <div class="card-title-row">
-                <span class="badge ${badgeClassFromText(it.group)}">${escapeHtml(it.group)}</span>
+                <span class="badge ${badgeClassFromText(grpText)}">${escapeHtml(grpText)}</span>
                 <span class="sku-tag">${escapeHtml(it.key)}</span>
-                ${it.dkv_hint ? `<span class="badge ${badgeClassFromText(it.dkv_hint)}">${escapeHtml(it.dkv_hint)}</span>` : ''}
+                ${dkvText ? `<span class="badge ${badgeClassFromText(dkvText)}">${escapeHtml(dkvText)}</span>` : ''}
               </div>
-              <div class="card-variant-name">${escapeHtml(it.detail)}</div>
+              <div class="card-variant-name">${escapeHtml(humanizeUiText(it.detail))}</div>
             </div>
           </div>
           <div class="card-kv-grid">
-            <div class="kv-cell"><span class="kv-label">Top / Tốc bán</span><span class="kv-val">${escapeHtml(it.hot)}</span></div>
-            <div class="kv-cell"><span class="kv-label">Còn đủ bán</span><span class="kv-val">${escapeHtml(it.cover)}</span></div>
-            <div class="kv-cell full"><span class="kv-label">Tồn kệ + DSX</span><span class="kv-val">${escapeHtml(it.stock)}</span></div>
-            <div class="kv-cell full"><span class="kv-label">Gợi ý gọi / Hạn</span><span class="kv-val">${escapeHtml(it.call_hint)}</span></div>
+            <div class="kv-cell"><span class="kv-label">Độ bán chạy</span><span class="kv-val">${escapeHtml(humanizeUiText(it.hot))}</span></div>
+            <div class="kv-cell"><span class="kv-label">Đủ bán (ngày)</span><span class="kv-val">${escapeHtml(humanizeUiText(it.cover))}</span></div>
+            <div class="kv-cell full"><span class="kv-label">Tồn kệ + Đơn xưởng</span><span class="kv-val">${escapeHtml(humanizeUiText(it.stock))}</span></div>
+            <div class="kv-cell full"><span class="kv-label">Gợi ý gọi xưởng / Hẹn về</span><span class="kv-val">${escapeHtml(humanizeUiText(it.call_hint))}</span></div>
           </div>
           <div class="card-actions">${renderTickControlsTab2(it, stoppedParents)}</div>
         </article>
@@ -825,15 +887,15 @@
         <table class="data-table">
           <thead>
             <tr>
-              <th>Nhóm</th>
-              <th>Mã SP / DSX</th>
-              <th>Chi tiết</th>
-              <th>Top / Tốc bán</th>
-              <th>Tồn kệ + DSX</th>
-              <th>Còn đủ bán</th>
-              <th>Gợi ý gọi / Hạn</th>
-              <th>Gợi ý DKV</th>
-              <th>Tick 2 Cấp &amp; Ghi chú</th>
+              <th>Tình trạng</th>
+              <th>Mã hàng / Đơn xưởng</th>
+              <th>Chi tiết màu / size</th>
+              <th>Độ bán chạy</th>
+              <th>Tồn kệ + Đơn xưởng</th>
+              <th>Đủ bán (ngày)</th>
+              <th>Gợi ý gọi xưởng / Hẹn về</th>
+              <th>Phân loại bán (DKV)</th>
+              <th>Đánh dấu &amp; Ghi chú</th>
             </tr>
           </thead>
           <tbody>${tableRows}</tbody>
@@ -844,10 +906,10 @@
   }
 
   function renderTab3(items, stoppedParents) {
-    const formatMultiline = str => escapeHtml(str).replace(/\n/g, '<br>');
+    const formatMultiline = str => escapeHtml(humanizeUiText(str)).replace(/\n/g, '<br>');
     const formatActionBullets = str => {
-      const parts = String(str || '').split(/\s+;\s+/).map(s => s.trim()).filter(Boolean);
-      if (parts.length <= 1) return escapeHtml(str);
+      const parts = String(humanizeUiText(str) || '').split(/\s+;\s+/).map(s => s.trim()).filter(Boolean);
+      if (parts.length <= 1) return escapeHtml(humanizeUiText(str));
       return `<ul class="action-bullets">${parts.map(p => `<li>${escapeHtml(p)}</li>`).join('')}</ul>`;
     };
     const tableRows = items.map(it => {
@@ -860,9 +922,9 @@
           <td><span class="sku-tag">${escapeHtml(it.parent_code)}</span></td>
           <td>${formatMultiline(it.batches_text)}</td>
           <td>${formatMultiline(it.eta_text)}</td>
-          <td>${escapeHtml(it.shopee_text)}</td>
-          <td>${escapeHtml(it.tiktok_text)}</td>
-          <td>${escapeHtml(it.fls_text)}</td>
+          <td>${escapeHtml(humanizeUiText(it.shopee_text))}</td>
+          <td>${escapeHtml(humanizeUiText(it.tiktok_text))}</td>
+          <td>${escapeHtml(humanizeUiText(it.fls_text))}</td>
           <td><div class="cell-main">${formatActionBullets(it.action_text)}</div></td>
           <td><span class="badge ${badgeClassFromText(it.stop_status)}">${escapeHtml(it.stop_status)}</span></td>
           <td>${renderTickControlsTab3(it, stoppedParents)}</td>
@@ -885,12 +947,12 @@
             </div>
           </div>
           <div class="card-kv-grid">
-            <div class="kv-cell full"><span class="kv-label">Biến thể đang Fake</span><span class="kv-val">${formatMultiline(it.batches_text)}</span></div>
-            <div class="kv-cell"><span class="kv-label">Hàng về DKV</span><span class="kv-val">${formatMultiline(it.eta_text)}</span></div>
-            <div class="kv-cell"><span class="kv-label">FLS / Chiến dịch</span><span class="kv-val">${escapeHtml(it.fls_text)}</span></div>
-            <div class="kv-cell"><span class="kv-label">Shopee</span><span class="kv-val">${escapeHtml(it.shopee_text)}</span></div>
-            <div class="kv-cell"><span class="kv-label">TikTok</span><span class="kv-val">${escapeHtml(it.tiktok_text)}</span></div>
-            <div class="kv-cell full"><span class="kv-label">Cần xử lý</span><span class="kv-val">${formatActionBullets(it.action_text)}</span></div>
+            <div class="kv-cell full"><span class="kv-label">Màu/Size đang bật Fake</span><span class="kv-val">${formatMultiline(it.batches_text)}</span></div>
+            <div class="kv-cell"><span class="kv-label">Ngày hàng về</span><span class="kv-val">${formatMultiline(it.eta_text)}</span></div>
+            <div class="kv-cell"><span class="kv-label">Flash Sale / Khuyến mãi</span><span class="kv-val">${escapeHtml(humanizeUiText(it.fls_text))}</span></div>
+            <div class="kv-cell"><span class="kv-label">Shopee (Đặt trước &amp; Nhãn)</span><span class="kv-val">${escapeHtml(humanizeUiText(it.shopee_text))}</span></div>
+            <div class="kv-cell"><span class="kv-label">TikTok (Đặt trước)</span><span class="kv-val">${escapeHtml(humanizeUiText(it.tiktok_text))}</span></div>
+            <div class="kv-cell full"><span class="kv-label">Việc cần sửa</span><span class="kv-val">${formatActionBullets(it.action_text)}</span></div>
           </div>
           <div class="card-actions">${renderTickControlsTab3(it, stoppedParents)}</div>
         </article>
@@ -903,15 +965,15 @@
           <thead>
             <tr>
               <th>Mức độ</th>
-              <th>Mã SP</th>
-              <th>Biến thể đang Fake</th>
-              <th>Hàng về DKV</th>
-              <th>Shopee (PO &amp; Nhãn)</th>
-              <th>TikTok (PO)</th>
-              <th>FLS / CD</th>
-              <th>Cần xử lý</th>
-              <th>Trạng thái</th>
-              <th>Xử lý &amp; Ghi chú</th>
+              <th>Mã hàng</th>
+              <th>Màu/Size đang bật Fake</th>
+              <th>Ngày hàng về</th>
+              <th>Shopee (Đặt trước &amp; Nhãn)</th>
+              <th>TikTok (Đặt trước)</th>
+              <th>Flash Sale / Khuyến mãi</th>
+              <th>Việc cần sửa</th>
+              <th>Tình trạng bán</th>
+              <th>Đánh dấu &amp; Ghi chú</th>
             </tr>
           </thead>
           <tbody>${tableRows}</tbody>
@@ -924,46 +986,50 @@
   function renderTab4(items) {
     const tableRows = items.map(it => {
       const cls = it.stopped ? 'is-stopped-row' : '';
+      const lvlLabel = it.level === 'Mã cha' ? 'Cả mã' : 'Màu / Size';
       return `
         <tr class="${cls}">
-          <td><span class="badge badge-slate">${escapeHtml(it.level)}</span></td>
+          <td><span class="badge badge-slate">${escapeHtml(lvlLabel)}</span></td>
           <td><span class="sku-tag">${escapeHtml(it.code)}</span></td>
           <td>${escapeHtml(it.parent_code)}</td>
-          <td><span class="badge ${badgeClassFromText(it.open_hint === 'Không' ? '🟢 Không' : '⛔ ' + it.open_hint)}">${escapeHtml(it.open_hint)}</span></td>
-          <td>${escapeHtml(it.reason || '—')}</td>
+          <td><span class="badge ${badgeClassFromText(it.open_hint === 'Không' ? '🟢 Không' : '⛔ ' + it.open_hint)}">${escapeHtml(humanizeUiText(it.open_hint))}</span></td>
+          <td>${escapeHtml(humanizeUiText(it.reason || '—'))}</td>
           <td>${escapeHtml(formatShortTime(it.updated_at) || it.updated_at)}</td>
           <td>${renderTickControlsTab4(it)}</td>
         </tr>
       `;
     }).join('');
 
-    const cards = items.map(it => `
+    const cards = items.map(it => {
+      const lvlLabel = it.level === 'Mã cha' ? 'Cả mã' : 'Màu / Size';
+      return `
       <article class="item-card ${it.stopped ? 'is-stopped-row' : ''}">
         <div class="card-top">
           <div class="card-title-row">
-            <span class="badge badge-slate">${escapeHtml(it.level)}</span>
+            <span class="badge badge-slate">${escapeHtml(lvlLabel)}</span>
             <span class="sku-tag">${escapeHtml(it.code)}</span>
-            <span class="badge ${badgeClassFromText(it.open_hint === 'Không' ? '🟢 Không' : '⛔ ' + it.open_hint)}">${escapeHtml(it.open_hint)}</span>
+            <span class="badge ${badgeClassFromText(it.open_hint === 'Không' ? '🟢 Không' : '⛔ ' + it.open_hint)}">${escapeHtml(humanizeUiText(it.open_hint))}</span>
           </div>
         </div>
         <div class="card-kv-grid">
-          <div class="kv-cell"><span class="kv-label">Mã cha</span><span class="kv-val">${escapeHtml(it.parent_code)}</span></div>
+          <div class="kv-cell"><span class="kv-label">Mã gốc</span><span class="kv-val">${escapeHtml(it.parent_code)}</span></div>
           <div class="kv-cell"><span class="kv-label">Cập nhật</span><span class="kv-val">${escapeHtml(formatShortTime(it.updated_at) || it.updated_at)}</span></div>
-          <div class="kv-cell full"><span class="kv-label">Lý do / Ghi chú</span><span class="kv-val">${escapeHtml(it.reason || '—')}</span></div>
+          <div class="kv-cell full"><span class="kv-label">Lý do / Ghi chú</span><span class="kv-val">${escapeHtml(humanizeUiText(it.reason || '—'))}</span></div>
         </div>
         <div class="card-actions">${renderTickControlsTab4(it)}</div>
       </article>
-    `).join('');
+    `;
+    }).join('');
 
     return `
       <div class="desktop-table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Cấp độ</th>
+              <th>Áp dụng cho</th>
               <th>Mã áp dụng</th>
-              <th>Mã cha</th>
-              <th>Còn Fake / DSX mở?</th>
+              <th>Mã gốc</th>
+              <th>Còn Fake / Đơn xưởng mở?</th>
               <th>Lý do / Ghi chú</th>
               <th>Cập nhật</th>
               <th>Trạng thái &amp; Mở lại</th>
@@ -1020,30 +1086,59 @@
     }
 
     const pendingCount = countPendingChanges();
-    els.pendingCountBadge.textContent = String(pendingCount);
-    els.pendingCountBadge.classList.toggle('hidden', pendingCount === 0);
-    els.btnCopyChanges.classList.toggle('has-pending', pendingCount > 0);
-    els.btnResetLocal.classList.toggle('hidden', pendingCount === 0);
-    els.stickyPendingBar.classList.toggle('hidden', pendingCount === 0);
-    els.stickyPendingText.textContent = `${pendingCount} thay đổi đã lưu trên máy`;
-    document.body.classList.toggle('has-pending', pendingCount > 0);
-    if (state.fabOpen) positionFabPopover();
+    const hasGas = Boolean(state.gasUrl);
 
-    if (state.gasUrl) {
+    if (els.pendingCountBadge) {
+      els.pendingCountBadge.textContent = String(pendingCount);
+      els.pendingCountBadge.classList.toggle('hidden', pendingCount === 0 || hasGas);
+    }
+    if (els.btnCopyChanges) {
+      els.btnCopyChanges.classList.toggle('hidden', hasGas || pendingCount === 0);
+      els.btnCopyChanges.classList.toggle('has-pending', !hasGas && pendingCount > 0);
+    }
+    if (els.btnResetLocal) {
+      els.btnResetLocal.classList.toggle('hidden', pendingCount === 0);
+    }
+    if (els.btnSettingsDisconnect) {
+      els.btnSettingsDisconnect.classList.toggle('hidden', !hasGas);
+    }
+
+    if (hasGas) {
       els.syncDot.className = 'sync-dot live';
-      els.syncModePill.className = 'mode-pill mode-gas';
-      els.syncModePill.textContent = 'GAS Web App Đã Bật';
-      els.syncModeDetail.textContent = 'Tick 2 cấp tự gửi về Google Sheet + lưu dự phòng trên máy.';
+      if (els.autoSyncPill) els.autoSyncPill.classList.remove('hidden');
+      if (els.localModeBanner) els.localModeBanner.classList.add('hidden');
+      if (els.stickyPendingBar) els.stickyPendingBar.classList.add('hidden');
+      document.body.classList.remove('has-pending');
     } else {
       els.syncDot.className = 'sync-dot local';
-      els.syncModePill.className = 'mode-pill mode-local';
-      els.syncModePill.textContent = 'Lưu tạm trên máy';
-      els.syncModeDetail.innerHTML = 'Tick 2 cấp tự lưu trên máy — xong chạm <strong>Copy thay đổi gửi Đạt/AI</strong> hoặc mở Sheet.';
+      if (els.autoSyncPill) els.autoSyncPill.classList.add('hidden');
+      if (els.localModeBanner) els.localModeBanner.classList.remove('hidden');
+      if (els.btnCopyChangesInline) {
+        els.btnCopyChangesInline.classList.toggle('hidden', pendingCount === 0);
+        els.btnCopyChangesInline.classList.toggle('has-pending', pendingCount > 0);
+      }
+      if (els.inlinePendingBadge) {
+        els.inlinePendingBadge.textContent = String(pendingCount);
+        els.inlinePendingBadge.classList.toggle('hidden', pendingCount === 0);
+      }
+      if (els.syncModeDetail) {
+        els.syncModeDetail.textContent = pendingCount > 0
+          ? `Có ${pendingCount} thay đổi mới trên máy`
+          : 'Chưa bật đồng bộ tự động — tick lưu tạm trên máy';
+      }
+      if (els.stickyPendingBar) {
+        els.stickyPendingBar.classList.toggle('hidden', pendingCount === 0);
+      }
+      if (els.stickyPendingText) {
+        els.stickyPendingText.textContent = `${pendingCount} thay đổi mới chưa gửi`;
+      }
+      document.body.classList.toggle('has-pending', pendingCount > 0);
     }
+    if (state.fabOpen) positionFabPopover();
 
     const updatedLabel = formatShortTime((state.data && state.data.daily_checked_at) || (state.data && state.data.generated_at));
     els.syncText.textContent = updatedLabel
-      ? `Dữ liệu ${updatedLabel} · ${(items.tab1 || []).length} Fake / ${(items.tab2 || []).length} Xưởng / ${(items.tab3 || []).length} Mở`
+      ? `Cập nhật ${updatedLabel} · ${(items.tab1 || []).length} cần fake / ${(items.tab2 || []).length} gọi xưởng / ${(items.tab3 || []).length} đang mở`
       : 'Sẵn sàng';
     renderFeedbackWidgetMeta();
   }
@@ -1146,27 +1241,27 @@
 
       if (tickKind === 'handled_fake') {
         recordChange('handled_fake', code, { checked, parent_code: parentCode });
-        showToast(checked ? `Đã tick Fake: ${code}` : `Đã bỏ tick Fake: ${code}`);
+        showToast(checked ? `Đã đánh dấu làm xong: ${code}` : `Đã bỏ đánh dấu: ${code}`);
       } else if (tickKind === 'handled_call') {
         recordChange('handled_call', code, { checked, parent_code: parentCode });
-        showToast(checked ? `Đã tick Gọi Xưởng: ${code}` : `Đã bỏ tick: ${code}`);
+        showToast(checked ? `Đã đánh dấu đã gọi: ${code}` : `Đã bỏ đánh dấu: ${code}`);
       } else if (tickKind === 'handled_red') {
         recordChange('handled_red', code, { checked, parent_code: parentCode });
-        showToast(checked ? `Đã xử lý Lỗi Đỏ: ${code}` : `Đã bỏ tick: ${code}`);
+        showToast(checked ? `Đã đánh dấu xử lý: ${code}` : `Đã bỏ đánh dấu: ${code}`);
       } else if (tickKind === 'stopped_variant') {
         recordChange('stopped_variant', code, {
           stopped: checked,
           parent_code: parentCode,
-          reason: checked ? 'Ngừng SX (Biến thể · tick trên Web)' : 'Mở bán lại (bỏ tick trên Web)',
+          reason: checked ? 'Ngừng SX (Màu/Size · tick trên Web)' : 'Mở bán lại (bỏ tick trên Web)',
         });
-        showToast(checked ? `⛔ Ngừng SX Biến thể: ${code}` : `🔓 Mở lại Biến thể: ${code}`);
+        showToast(checked ? `⛔ Ngừng bán màu/size: ${code}` : `🔓 Mở bán lại màu/size: ${code}`);
       } else if (tickKind === 'stopped_parent') {
         recordChange('stopped_parent', code, {
           stopped: checked,
           parent_code: code,
-          reason: checked ? 'Ngừng SX (Mã cha · tick trên Web)' : 'Mở bán lại (bỏ tick trên Web)',
+          reason: checked ? 'Ngừng SX (Cả mã · tick trên Web)' : 'Mở bán lại (bỏ tick trên Web)',
         });
-        showToast(checked ? `⛔ Ngừng SX Mã cha: ${code}` : `🔓 Mở lại Mã cha: ${code}`);
+        showToast(checked ? `⛔ Ngừng bán cả mã: ${code}` : `🔓 Mở bán lại cả mã: ${code}`);
       }
     });
 
@@ -1204,39 +1299,112 @@
       showToast('Đã lưu ghi chú.');
     });
 
-    els.btnCopyChanges.addEventListener('click', copyChangesToClipboard);
-    els.btnCopyChangesInline.addEventListener('click', copyChangesToClipboard);
-    els.btnStickyCopy.addEventListener('click', copyChangesToClipboard);
+    if (els.btnCopyChanges) els.btnCopyChanges.addEventListener('click', copyChangesToClipboard);
+    if (els.btnCopyChangesInline) els.btnCopyChangesInline.addEventListener('click', copyChangesToClipboard);
+    if (els.btnStickyCopy) els.btnStickyCopy.addEventListener('click', copyChangesToClipboard);
 
-    els.btnResetLocal.addEventListener('click', () => {
-      state.localState = emptyLocalState();
-      saveLocalState();
-      renderAll();
-      showToast('Đã xóa các tick tạm trên máy.');
-    });
+    if (els.btnResetLocal) {
+      els.btnResetLocal.addEventListener('click', () => {
+        state.localState = emptyLocalState();
+        saveLocalState();
+        renderAll();
+        showToast('Đã xóa các tick lưu tạm trên máy.');
+      });
+    }
 
     els.btnRefresh.addEventListener('click', () => fetchData(false));
 
-    if (els.btnSettings) {
-      els.btnSettings.addEventListener('click', () => {
-        els.gasUrlInput.value = state.gasUrl || '';
-        els.settingsModal.classList.remove('hidden');
-      });
+    function openAutoSyncModal() {
+      els.gasUrlInput.value = state.gasUrl || '';
+      if (els.gasTestStatus) {
+        els.gasTestStatus.textContent = '';
+        els.gasTestStatus.className = 'gas-test-status hidden';
+      }
+      els.settingsModal.classList.remove('hidden');
+      setTimeout(() => els.gasUrlInput.focus(), 40);
     }
+
+    if (els.btnEnableAutoSync) els.btnEnableAutoSync.addEventListener('click', openAutoSyncModal);
+    if (els.autoSyncPill) els.autoSyncPill.addEventListener('click', openAutoSyncModal);
+    if (els.btnSettings) els.btnSettings.addEventListener('click', openAutoSyncModal);
+
     els.btnSettingsClose.addEventListener('click', () => els.settingsModal.classList.add('hidden'));
     els.settingsModal.addEventListener('click', e => {
       if (e.target === els.settingsModal) els.settingsModal.classList.add('hidden');
     });
-    els.btnSettingsSave.addEventListener('click', () => {
+
+    if (els.btnSettingsDisconnect) {
+      els.btnSettingsDisconnect.addEventListener('click', () => {
+        try { localStorage.removeItem(STORAGE_GAS_URL_KEY); } catch (e) {}
+        state.gasUrl = ((state.data && state.data.gasWebAppUrl) || '').trim();
+        els.settingsModal.classList.add('hidden');
+        renderAll();
+        showToast('Đã tắt đồng bộ tự động, quay về lưu tạm trên máy.');
+      });
+    }
+
+    els.btnSettingsSave.addEventListener('click', async () => {
       const nextUrl = els.gasUrlInput.value.trim();
+      const setTestStatus = (tone, msg) => {
+        if (!els.gasTestStatus) return;
+        els.gasTestStatus.textContent = msg;
+        els.gasTestStatus.className = `gas-test-status tone-${tone}`;
+      };
+
+      if (!nextUrl) {
+        try { localStorage.removeItem(STORAGE_GAS_URL_KEY); } catch (e) {}
+        state.gasUrl = ((state.data && state.data.gasWebAppUrl) || '').trim();
+        els.settingsModal.classList.add('hidden');
+        renderAll();
+        showToast('Đã xóa link, quay về chế độ lưu tạm trên máy.');
+        return;
+      }
+
+      if (!/^https:\/\/script\.google\.com\/.+/i.test(nextUrl) || !nextUrl.includes('/exec')) {
+        setTestStatus('error', 'Link chưa đúng — nhớ chọn đúng link Web App có đuôi /exec (không phải link /edit).');
+        els.gasUrlInput.focus();
+        return;
+      }
+
+      els.btnSettingsSave.disabled = true;
+      els.btnSettingsSave.textContent = 'Đang kiểm tra...';
+      setTestStatus('pending', '⏳ Đang kiểm tra kết nối tới Google Apps Script...');
+
       try {
-        if (nextUrl) localStorage.setItem(STORAGE_GAS_URL_KEY, nextUrl);
-        else localStorage.removeItem(STORAGE_GAS_URL_KEY);
+        localStorage.setItem(STORAGE_GAS_URL_KEY, nextUrl);
       } catch (e) {}
-      state.gasUrl = nextUrl || ((state.data && state.data.gasWebAppUrl) || '');
-      els.settingsModal.classList.add('hidden');
+      state.gasUrl = nextUrl;
+
+      let connected = false;
+      try {
+        const resp = await fetchWithTimeout(
+          nextUrl,
+          { method: 'GET', credentials: 'omit', redirect: 'follow' },
+          8000
+        );
+        if (resp.ok) {
+          const json = await resp.json().catch(() => null);
+          if (json && typeof json === 'object') {
+            connected = true;
+          }
+        }
+      } catch (e) {
+        connected = false;
+      }
+
+      els.btnSettingsSave.disabled = false;
+      els.btnSettingsSave.textContent = 'Lưu & Kiểm tra';
       renderAll();
-      showToast(state.gasUrl ? 'Đã lưu GAS Web App URL.' : 'Đã xóa GAS URL, dùng chế độ lưu tạm.');
+
+      if (connected) {
+        setTestStatus('ok', '🟢 Kết nối thành công! Đã bật đồng bộ tự động về Sheet & AI.');
+        showToast('🟢 Đã bật đồng bộ tự động về Sheet & AI!');
+        setTimeout(() => {
+          els.settingsModal.classList.add('hidden');
+        }, 700);
+      } else {
+        setTestStatus('warn', '🟡 Đã lưu link trên máy, nhưng kiểm tra nhanh chưa thấy phản hồi JSON — hãy kiểm tra mục Triển khai → Quyền truy cập là "Bất kỳ ai".');
+      }
     });
 
     bindFeedbackWidgetEvents();
@@ -1268,7 +1436,7 @@
   function updateFeedbackContextPreview() {
     if (!els.fabContextPreview) return;
     const ctxText = formatFeedbackContext(getCurrentBoardContext());
-    els.fabContextPreview.textContent = `Ngữ cảnh tự bắt: ${ctxText}`;
+    els.fabContextPreview.textContent = `Đang xem ở mục: ${ctxText}`;
   }
 
   function renderFeedbackWidgetMeta() {
@@ -1279,10 +1447,10 @@
     }
     if (els.fabSyncPill) {
       if (state.gasUrl) {
-        els.fabSyncPill.textContent = 'Sync Sheet ✓';
+        els.fabSyncPill.textContent = '🟢 Tự đồng bộ Sheet';
         els.fabSyncPill.classList.add('is-gas');
       } else {
-        els.fabSyncPill.textContent = 'Lưu máy';
+        els.fabSyncPill.textContent = 'Lưu tạm trên máy';
         els.fabSyncPill.classList.remove('is-gas');
       }
     }

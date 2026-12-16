@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" href="logo-29feb.png" />
   <link rel="apple-touch-icon" href="logo-29feb.png" />
   <title>29FEB · Fake Kho &amp; Gọi Hàng</title>
-  <link rel="stylesheet" href="styles.css?v=20261215v2" />
+  <link rel="stylesheet" href="styles.css?v=20261216v1" />
 </head>
 <body>
   <div class="board-shell">
@@ -43,10 +43,13 @@
           <span class="tool-label">Google Sheet</span>
         </a>
 
-        <button id="btnCopyChanges" class="tool-btn tool-btn-copy" type="button" title="Copy danh sách tick gửi Đạt / AI">
-          <span aria-hidden="true">📋</span>
-          <span class="tool-label">Copy thay đổi gửi Đạt/AI</span>
-          <span id="pendingCountBadge" class="tool-badge hidden">0</span>
+        <button
+          id="autoSyncPill"
+          class="auto-sync-pill hidden"
+          type="button"
+          title="Đang tự động đồng bộ 2 chiều về Google Sheet & AI — bấm để xem hoặc đổi link"
+        >
+          <span>🟢 Tự động đồng bộ về Sheet &amp; AI</span>
         </button>
 
         <button id="btnRefresh" class="icon-tool-btn" type="button" title="Làm mới dữ liệu" aria-label="Làm mới dữ liệu">
@@ -56,7 +59,7 @@
           </svg>
         </button>
 
-        <button id="btnSettings" class="icon-tool-btn hidden" type="button" title="Cài đặt GAS Web App" aria-label="Cài đặt GAS Web App">
+        <button id="btnSettings" class="icon-tool-btn hidden" type="button" title="Cài đặt đồng bộ Google Sheet" aria-label="Cài đặt đồng bộ Google Sheet">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="3"></circle>
             <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
@@ -80,17 +83,19 @@
       </div>
     </section>
 
-    <!-- Local Pending Banner (when GAS not deployed yet or changes pending) -->
-    <section id="localModeBanner" class="sync-notice-bar" aria-live="polite">
-      <div class="sync-notice-copy">
-        <span id="syncModePill" class="mode-pill mode-local">Lưu tạm trên máy</span>
-        <span id="syncModeDetail" class="mode-detail">
-          Tick 2 cấp (Mã cha / Biến thể / Đã xử lý) tự lưu trên máy — xong chạm <strong>Copy thay đổi gửi Đạt/AI</strong> hoặc mở Sheet.
-        </span>
+    <!-- Compact 1-Line Sync Bar (completely hidden when state.gasUrl is configured) -->
+    <section id="localModeBanner" class="sync-compact-bar" aria-live="polite">
+      <div class="sync-compact-status">
+        <span class="sync-status-dot" aria-hidden="true"></span>
+        <span id="syncModeDetail" class="sync-compact-text">Chưa bật đồng bộ tự động — tick tự lưu tạm trên máy</span>
       </div>
-      <div class="sync-notice-actions">
-        <button id="btnCopyChangesInline" class="notice-btn-primary" type="button">📋 Copy thay đổi gửi Đạt/AI</button>
-        <button id="btnResetLocal" class="notice-btn-ghost hidden" type="button">Xóa tick tạm</button>
+      <div class="sync-compact-actions">
+        <button id="btnCopyChangesInline" class="compact-btn-secondary hidden" type="button" title="Copy các thay đổi vừa tick để dán gửi Zalo Đạt">
+          📋 Copy gửi Đạt <span id="inlinePendingBadge" class="inline-badge hidden">0</span>
+        </button>
+        <button id="btnEnableAutoSync" class="compact-btn-primary" type="button">
+          ⚡ Bật đồng bộ tự động (1 chạm)
+        </button>
       </div>
     </section>
 
@@ -125,7 +130,7 @@
           id="searchInput"
           class="search-input"
           type="search"
-          placeholder="Tìm mã cha, biến thể, DSX, màu sắc, ghi chú (vd A632, CV77)..."
+          placeholder="Tìm mã hàng, màu sắc, số đơn xưởng, ghi chú (vd A632, CV77)..."
           autocomplete="off"
         />
         <button id="btnClearSearch" class="search-clear hidden" type="button" aria-label="Xóa tìm kiếm">✕</button>
@@ -133,20 +138,23 @@
 
       <div class="chip-row" id="chipRow" role="group" aria-label="Bộ lọc nhanh">
         <button class="filter-chip active" data-chip="all" type="button">Tất cả</button>
-        <button class="filter-chip chip-red" data-chip="urgent_0_3d" type="button">Khẩn 0-3N</button>
-        <button class="filter-chip chip-red" data-chip="topup_30" type="button">Bù +30</button>
-        <button class="filter-chip chip-orange" data-chip="new_open" type="button">Mở mới</button>
-        <button class="filter-chip chip-green" data-chip="hero" type="button">Chủ lực</button>
-        <button class="filter-chip chip-amber" data-chip="clearance" type="button">Xả hàng</button>
-        <button class="filter-chip chip-slate" data-chip="slow" type="button">Bán chậm</button>
+        <button class="filter-chip chip-red" data-chip="urgent_0_3d" type="button">Cháy kệ 0–3 ngày</button>
+        <button class="filter-chip chip-red" data-chip="topup_30" type="button" title="Đợt fake đang mở sắp cạn, cần cộng thêm số lượng">🔴 Bơm thêm kho fake</button>
+        <button class="filter-chip chip-orange" data-chip="new_open" type="button">🟠 Cần bật Fake mới</button>
+        <button class="filter-chip chip-green" data-chip="hero" type="button">Bán chạy</button>
+        <button class="filter-chip chip-amber" data-chip="clearance" type="button">Xả tồn</button>
+        <button class="filter-chip chip-slate" data-chip="slow" type="button">Chậm bán</button>
       </div>
 
       <div class="toolbar-meta">
         <span id="visibleCountText" class="visible-count">Đang hiển thị 0 mục</span>
-        <label class="hide-done-toggle">
+        <label class="hide-done-toggle" title="Chỉ ẩn tạm trên màn hình cho gọn; số liệu thật tự cập nhật từ DKV lúc 09:15 &amp; 14:15 (bỏ tick sẽ hiện lại)">
           <input id="chkHideHandled" type="checkbox" />
-          <span>Ẩn mục đã tick xử lý</span>
+          <span>Ẩn mục đã đánh dấu</span>
         </label>
+      </div>
+      <div class="toolbar-hint-line">
+        💡 <strong>☑ Đánh dấu đã làm:</strong> Chỉ ẩn tạm trên màn hình cho gọn; số liệu thật tự cập nhật từ DKV lúc 09:15 &amp; 14:15 (bỏ tick sẽ hiện lại).
       </div>
     </section>
 
@@ -160,20 +168,20 @@
     </footer>
   </div>
 
-  <!-- Sticky Mobile Pending Action Bar -->
+  <!-- Sticky Mobile Pending Action Bar (hidden when gasUrl configured or 0 pending) -->
   <div id="stickyPendingBar" class="sticky-pending-bar hidden">
     <span id="stickyPendingText" class="sticky-pending-text">0 thay đổi chưa gửi</span>
-    <button id="btnStickyCopy" class="sticky-copy-btn" type="button">📋 Copy gửi Đạt/AI</button>
+    <button id="btnStickyCopy" class="sticky-copy-btn" type="button">📋 Copy gửi Đạt</button>
   </div>
 
-  <!-- Note & 2-Level Confirm Modal -->
+  <!-- Note & Confirm Modal -->
   <div id="noteModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="noteModalTitle">
     <div class="modal-sheet">
       <div class="sheet-grabber" aria-hidden="true"></div>
       <h2 id="noteModalTitle">Ghi chú</h2>
       <p id="noteModalDesc" class="modal-desc"></p>
       <div class="note-wrap">
-        <label class="field-label" for="noteInput">Nội dung ghi chú (Chị Hà / Đạt)</label>
+        <label class="field-label" for="noteInput">Ghi chú trao đổi (Chị Hà / Đạt)</label>
         <textarea id="noteInput" class="text-area" rows="3" maxlength="240" placeholder="Ví dụ: Đã báo xưởng may 200c, hẹn 20/12 về..."></textarea>
       </div>
       <div class="modal-actions">
@@ -183,17 +191,36 @@
     </div>
   </div>
 
-  <!-- Admin GAS Settings Modal (?admin=1) -->
+  <!-- 1-Tap Auto-Sync Setup Modal -->
   <div id="settingsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
-    <div class="modal-sheet">
+    <div class="modal-sheet modal-sheet-wide">
       <div class="sheet-grabber" aria-hidden="true"></div>
-      <h2 id="settingsTitle">Cài đặt GAS Web App</h2>
-      <p class="modal-desc">Dán liên kết Google Apps Script (/exec) sau khi Founder bấm Allow/Deploy 1 chạm để bật đồng bộ 2 chiều trực tiếp về Google Sheet.</p>
-      <label class="field-label" for="gasUrlInput">GAS Web App URL (/exec)</label>
+      <h2 id="settingsTitle">⚡ Bật đồng bộ tự động (1 chạm)</h2>
+      <p class="modal-desc">Chỉ làm đúng 1 lần duy nhất — mọi tick &amp; ghi chú tự lưu thẳng về Google Sheet và AI, từ nay không cần bấm Copy gửi tay nữa.</p>
+      <ol class="setup-steps">
+        <li>
+          <span>Mở dự án Apps Script bên dưới → bấm <strong>Triển khai (Deploy)</strong> → chọn <strong>Ứng dụng web (Web app)</strong> (quyền <em>Bất kỳ ai</em>) → bấm <strong>Cho phép (Allow)</strong>.</span>
+          <a
+            id="btnOpenAppsScript"
+            class="setup-script-link"
+            href="https://script.google.com/u/0/home/projects/1qjN3BBi1WNv5y7aQXB8WgK5YDGnaEIVTG94DA5benH814rhVI67_oBBi/edit"
+            target="_blank"
+            rel="noopener noreferrer"
+          >🔗 Mở Apps Script ngay ↗</a>
+        </li>
+        <li>Copy đường link Web App có đuôi <strong>/exec</strong> ở cuối.</li>
+        <li>Dán link vào ô dưới đây rồi bấm <strong>Lưu &amp; Kiểm tra</strong>.</li>
+      </ol>
+      <label class="field-label" for="gasUrlInput">Link Web App (/exec)</label>
       <input id="gasUrlInput" class="text-input" type="url" placeholder="https://script.google.com/macros/s/.../exec" />
+      <div id="gasTestStatus" class="gas-test-status hidden" role="status" aria-live="polite"></div>
       <div class="modal-actions">
         <button id="btnSettingsClose" class="btn-secondary" type="button">Đóng</button>
-        <button id="btnSettingsSave" class="btn-primary" type="button">Lưu URL</button>
+        <button id="btnSettingsSave" class="btn-primary" type="button">Lưu &amp; Kiểm tra</button>
+      </div>
+      <div id="gasModalTools" class="modal-sub-actions">
+        <button id="btnResetLocal" class="link-muted-btn hidden" type="button">Xóa các tick lưu tạm trên máy</button>
+        <button id="btnSettingsDisconnect" class="link-danger-btn hidden" type="button">Tắt đồng bộ tự động</button>
       </div>
     </div>
   </div>
@@ -235,7 +262,7 @@
 
     <div class="fab-popover-body">
       <div id="fabPanelCompose" class="fab-panel">
-        <div id="fabContextPreview" class="fab-context-chip">Ngữ cảnh: Đang tải...</div>
+        <div id="fabContextPreview" class="fab-context-chip">Đang xem ở mục: Đang tải...</div>
 
         <form id="fabFeedbackForm" class="fab-form" novalidate>
           <input
@@ -243,7 +270,7 @@
             class="fab-input"
             type="text"
             maxlength="40"
-            placeholder="Mã SP / Biến thể (tuỳ chọn, vd A632, CV77)..."
+            placeholder="Mã hàng / Màu sắc (tuỳ chọn, vd A632, CV77)..."
             autocomplete="off"
           />
           <textarea
@@ -276,28 +303,26 @@
         <div class="fab-guide-list">
           <div class="fab-guide-card guide-red">
             <div class="fab-guide-head">a) 🚨 Khung Đỏ đầu trang</div>
-            <p class="fab-guide-text">Gom 3 việc gấp nhất: <strong>Lỗi Đỏ</strong>, <strong>Đắp +30 Gấp</strong> và <strong>Cháy Kệ 0-3N</strong>. Chạm thẳng vào bất kỳ mã nào để nhảy đúng Tab và lọc sẵn mã đó.</p>
+            <p class="fab-guide-text">Gom 3 việc gấp nhất: <strong>Lỗi Đỏ cần sửa</strong>, <strong>🔴 Bơm thêm kho fake</strong> <em>(đợt fake đang mở sắp cạn, cần cộng thêm số lượng)</em> và <strong>Cháy kệ 0–3 ngày</strong>. Chạm vào bất kỳ mã nào để nhảy thẳng tới đúng dòng đó.</p>
           </div>
           <div class="fab-guide-card">
-            <div class="fab-guide-head">b) 🗂️ 4 Tab chuyên biệt</div>
+            <div class="fab-guide-head">b) 🏷️ Ý nghĩa các nhãn thường gặp</div>
             <ul class="fab-guide-bullets">
-              <li><strong>🔥 Cần Fake Kho:</strong> Biến thể sắp hết kệ, cần bật Fake trên sàn.</li>
-              <li><strong>🏭 Cần Gọi Xưởng:</strong> Mã cần gọi thêm xưởng hoặc DSX trễ hẹn.</li>
-              <li><strong>🔴 Đang Mở &amp; Lỗi Đỏ:</strong> Lệch PO, nhãn sẵn hàng, chiến dịch cần gỡ.</li>
-              <li><strong>⛔ Đã Ngừng SX:</strong> Danh sách mã/biến thể ngừng bán (A600...).</li>
+              <li><strong>🔴 Bơm thêm kho fake:</strong> Đợt fake đang mở sắp cạn, cần cộng thêm số lượng vào đợt đang chạy (không mở đợt mới trùng).</li>
+              <li><strong>🟠 Cần bật Fake mới:</strong> Kệ sắp hết hàng nhưng đã có đơn xưởng đang may chuẩn bị về — cần bật đặt trước (Fake) trên sàn.</li>
+              <li><strong>Bán chạy · Xả tồn · Chậm bán:</strong> Đánh giá tốc độ bán từ DKV để dễ quyết định giữ bán hay ngừng.</li>
             </ul>
           </div>
           <div class="fab-guide-card">
-            <div class="fab-guide-head">c) ☑️ Tick 2 cấp (Mã cha · Biến thể · Đã xử lý)</div>
+            <div class="fab-guide-head">c) ☑️ Đánh dấu đã làm vs Tự cập nhật 09:15 &amp; 14:15 · Ngừng SX</div>
             <ul class="fab-guide-bullets">
-              <li><strong>☑ Đã Fake / Đã Gọi / Đã xử lý:</strong> Đánh dấu việc đã làm xong.</li>
-              <li><strong>⛔ Ngừng Biến thể:</strong> Chỉ tắt riêng 1 màu/size (các màu khác vẫn bán bình thường).</li>
-              <li><strong>⛔ Ngừng Mã cha:</strong> Tắt cả mã sang Tab 4 (muốn mở lại chỉ cần bỏ tick ở Tab 4).</li>
+              <li><strong>☑ Đánh dấu đã làm:</strong> Chỉ ẩn tạm dòng đó trên màn hình cho gọn; số liệu thật vẫn <strong>tự cập nhật từ DKV lúc 09:15 &amp; 14:15</strong> mỗi ngày (bỏ tick sẽ hiện lại).</li>
+              <li><strong>⛔ Ngừng SX (Màu/Size hoặc Cả mã):</strong> Đưa hẳn màu hoặc mã hàng đó sang Tab 4 <strong>Đã Ngừng SX</strong> để không nhắc lại nữa (bỏ tick ở Tab 4 nếu muốn mở bán lại).</li>
             </ul>
           </div>
           <div class="fab-guide-card guide-accent">
-            <div class="fab-guide-head">d) 📋 Copy gửi Đạt/AI &amp; Nút lơ lửng</div>
-            <p class="fab-guide-text">Mọi tick tự lưu trên máy (hoặc tự đồng bộ Sheet nếu đã bật GAS). Xong việc bấm <strong>📋 Copy thay đổi gửi Đạt/AI</strong> dán Zalo. Nút lơ lửng góc dưới kéo thả tự do quanh màn hình — chạm để <strong>🐛 Báo lỗi</strong> (tự gắn Tab &amp; lọc đang xem) hoặc ghi <strong>💡 Ý tưởng</strong> rồi copy gửi Đạt.</p>
+            <div class="fab-guide-head">d) ⚡ Tự động đồng bộ &amp; Nút góp ý</div>
+            <p class="fab-guide-text">Bấm <strong>⚡ Bật đồng bộ tự động (1 chạm)</strong> để lưu thẳng về Google Sheet — không phải Copy gửi tay nữa. Khi chưa bật, nếu có tick mới sẽ hiện nút <strong>📋 Copy gửi Đạt</strong>. Nút lơ lửng góc dưới kéo thả tự do để <strong>🐛 Báo lỗi</strong> hoặc ghi <strong>💡 Ý tưởng</strong>.</p>
           </div>
         </div>
       </div>
@@ -309,6 +334,6 @@
     <span id="toastText" class="toast-text"></span>
   </div>
 
-  <script src="app.js?v=20261215v2"></script>
+  <script src="app.js?v=20261216v1"></script>
 </body>
 </html>
