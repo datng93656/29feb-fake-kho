@@ -541,6 +541,162 @@
     await copyTextToClipboard(buildCopySummaryText(), 'Đã copy thay đổi — dán gửi Zalo Đạt nhé!');
   }
 
+  function fmtQty(n) {
+    const num = Number(n);
+    if (!Number.isFinite(num)) return String(n || '0');
+    return Math.round(num).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  }
+
+  function extractShortDate(text) {
+    const m = String(text || '').match(/(\d{4})-(\d{2})-(\d{2})/);
+    if (!m) return '';
+    return `${m[3]}/${m[2]}`;
+  }
+
+  function extractRateShort(text) {
+    const m = String(text || '').match(/([\d.]+)\s*cái\/ngày/i);
+    return m ? `${m[1]}/ngày` : '';
+  }
+
+  function summarizeRedError(actionText) {
+    const s = humanizeUiText(actionText || '');
+    const tags = [];
+    const poMatch = s.match(/hẹn giao\s*(\d+)\s*ngày\s*>\s*mức tối đa\s*(\d+)/i);
+    if (poMatch) tags.push(`TikTok ${poMatch[1]}N>${poMatch[2]}N`);
+    const dtsMatch = s.match(/days_to_ship=(\d+)\s*<\s*yêu cầu\s*(\d+)/i);
+    if (dtsMatch) tags.push(`Shopee ${dtsMatch[1]}N<${dtsMatch[2]}N`);
+    const overMatch = s.match(/còn\s*(\d+)\s*ngày\s*\(vượt trần/i);
+    if (overMatch) tags.push(`Hẹn ${overMatch[1]}N>15N`);
+    if (/khuyến mãi Shopee ngoài giá ngày/i.test(s)) tags.push('Dính KM');
+    if (/ngoặc|lệch dấu/i.test(s)) tags.push('Lỗi ngoặc nhãn');
+    else if (/cần ghi chú dạng/i.test(s)) tags.push('Thiếu note sẵn');
+    if (/pre_order_ship_day=(\d+)/i.test(s) && !dtsMatch) {
+      const m = s.match(/pre_order_ship_day=(\d+)/i);
+      tags.push(`TT ${m[1]}N`);
+    }
+    return tags.length ? tags.join(' · ') : s.slice(0, 52);
+  }
+
+  function parseTab1Summary(it) {
+    const prop = String(it.proposal || '');
+    const dsx = String(it.dsx || '');
+    const shelf = String(it.shelf || '');
+    const grp = humanizeUiText(it.group || '');
+    const isTopup = (it.chips || []).includes('topup_30') || /Bơm thêm/i.test(grp) || /Bơm thêm/i.test(prop);
+
+    const qtyMatch = prop.match(/(?:Bơm thêm|Đề xuất)\s*\+?(\d+)\s*(?:c|cái)/i);
+    const dayMatch = prop.match(/\/\s*(\d+)\s*ngày/i);
+    const fakeQty = qtyMatch ? `+${qtyMatch[1]}c` : 'Check';
+    const fakeDays = dayMatch ? `${dayMatch[1]}N` : '';
+    const fakeMain = isTopup
+      ? `${fakeQty}${fakeDays ? ` · ${fakeDays}` : ''}`
+      : `${qtyMatch ? `Mở ${qtyMatch[1]}c` : 'Bật mới'}${fakeDays ? ` · ${fakeDays}` : ''}`;
+
+    const batchMatch = prop.match(/Đợt\s*#(\d+)\s*\(([^)]+)\)/i);
+    const fakeSub = batchMatch
+      ? `Đợt #${batchMatch[1]}: ${batchMatch[2].replace(/\s*->\s*/g, '→')}`
+      : (isTopup ? 'Cộng vào đợt đang mở' : 'Tạo đợt đặt trước mới');
+    const overEta = /Quá 15 ngày|>\s*15 ngày/i.test(prop + ' ' + dsx);
+
+    const shelfQtyMatch = shelf.match(/Kệ còn\s*(-?\d+)c/i);
+    const shelfDaysMatch = shelf.match(/\(([\d.]+)\s*ngày\)/i);
+    const curFakeMatch = shelf.match(/Đang Fake\s*(\d+)c/i);
+    const shelfQtyNum = shelfQtyMatch ? Number(shelfQtyMatch[1]) : null;
+    const shelfMain = shelfQtyNum !== null ? `Kệ ${fmtQty(shelfQtyNum)}c` : (shelf || '—');
+    const shelfSub = [
+      curFakeMatch ? `Fake ${fmtQty(curFakeMatch[1])}c` : '',
+      shelfDaysMatch ? `${shelfDaysMatch[1]}N` : '',
+    ].filter(Boolean).join(' · ');
+
+    const dsxQtyMatch = dsx.match(/\+(\d+)c/i);
+    const incQtyMatch = prop.match(/đang về\s*(\d+)/i);
+    const calledNum = dsxQtyMatch ? Number(dsxQtyMatch[1]) : (incQtyMatch ? Number(incQtyMatch[1]) : 0);
+    const calledMain = calledNum > 0 ? `${fmtQty(calledNum)}c` : '0c';
+    const etaProp = prop.match(/hẹn giao\s*(\d{4}-\d{2}-\d{2})/i);
+    const etaDsx = dsx.match(/Hẹn về:\s*(\d{4}-\d{2}-\d{2})/i);
+    const etaShort = extractShortDate((etaProp && etaProp[1]) || (etaDsx && etaDsx[1]) || '');
+    const needByShort = extractShortDate((dsx.match(/Cần về:\s*(\d{4}-\d{2}-\d{2})/i) || [])[1] || '');
+    const noDate = /Chưa hẹn ngày/i.test(dsx);
+    const calledSub = etaShort
+      ? `Về ${etaShort}`
+      : (noDate ? `Chưa hẹn${needByShort ? ` (cần ${needByShort})` : ''}` : '');
+    const dsxCodes = (dsx.match(/DSX-[\w-]+/gi) || []).map(c => c.replace(/^DSX-29FEB-/i, '')).join(', ');
+    const rateShort = extractRateShort(it.hot || prop);
+
+    return {
+      isTopup,
+      grp,
+      fakeMain,
+      fakeSub,
+      overEta,
+      shelfMain,
+      shelfSub,
+      shelfQtyNum,
+      calledNum,
+      calledMain,
+      calledSub,
+      dsxCodes,
+      rateShort,
+    };
+  }
+
+  function parseTab2Summary(it) {
+    const stock = String(it.stock || '');
+    const cover = String(it.cover || '');
+    const callHint = String(it.call_hint || '');
+    const grp = humanizeUiText(it.group || '');
+
+    const shelfMatch = stock.match(/Kệ\s*(-?\d+)c/i);
+    const calledMatch = stock.match(/Đơn xưởng\s*(\d+)c/i);
+    const coverMatch = cover.match(/([\d.]+)\s*ngày/i);
+    const targetMatch = cover.match(/\/\s*([\d.]+)\s*ngày/i);
+
+    const shelfNum = shelfMatch ? Number(shelfMatch[1]) : null;
+    const calledNum = calledMatch ? Number(calledMatch[1]) : 0;
+    const shelfMain = shelfNum !== null ? `${fmtQty(shelfNum)}c` : (stock || '—');
+    const shelfSub = coverMatch ? `Đủ ${coverMatch[1]}N${targetMatch ? `/${targetMatch[1]}N` : ''}` : '';
+
+    const calledMain = `${fmtQty(calledNum)}c`;
+    const isUrgentNoOrder = /Gọi xưởng ngay/i.test(grp) || /chưa có ngày hẹn/i.test(grp);
+
+    let needNum = Number(it.suggested_order_qty || 0);
+    if (!needNum) {
+      const m = callHint.match(/\+(\d+)c/i);
+      if (m) needNum = Number(m[1]);
+    }
+    const needMain = needNum > 0
+      ? `+${fmtQty(needNum)}c`
+      : (/chờ hẹn/i.test(grp) ? 'Chờ hẹn' : 'Theo dõi');
+
+    const splitCompact = String(it.size_split_vi || '')
+      .replace(/\s*\(\d+%\)/g, '')
+      .replace(/c\b/g, '')
+      .trim();
+    const leadShort = it.expected_lead_days ? `~${it.expected_lead_days}N` : '';
+    const needSub = [splitCompact, leadShort].filter(Boolean).join(' · ');
+    const rateShort = extractRateShort(it.hot || '');
+    const dsxCodes = (String(it.key || '').match(/DSX-[\w-]+/gi) || []).map(c => c.replace(/^DSX-29FEB-/i, '')).join(', ');
+    const calledSub = calledNum === 0
+      ? 'Chưa đặt xưởng'
+      : (/chờ hẹn/i.test(grp) ? 'Đang chờ hẹn' : (/chưa có ngày hẹn/i.test(grp) ? 'Chưa hẹn về' : 'Đang về'));
+
+    return {
+      grp,
+      shelfNum,
+      shelfMain,
+      shelfSub,
+      calledNum,
+      calledMain,
+      calledSub,
+      needNum,
+      needMain,
+      needSub,
+      isUrgentNoOrder,
+      rateShort,
+      dsxCodes,
+    };
+  }
+
   function renderUrgentStrip() {
     const strip = (state.data && state.data.urgent_strip) || {};
     const reds = strip.red_errors || [];
@@ -579,10 +735,11 @@
       'Không có lỗi đỏ',
       it => {
         const cleanAction = humanizeUiText(String(it.action || '').replace(new RegExp('^' + escapeHtml(it.parent_code) + '\\s*[:\\-]?\\s*', 'i'), ''));
+        const shortErr = summarizeRedError(cleanAction || it.action);
         return `
         <button class="urgent-item-btn" type="button" data-jump-tab="tab3" data-jump-chip="all" data-jump-search="${escapeHtml(it.parent_code)}">
           <span class="urgent-sku">${escapeHtml(it.parent_code)}</span>
-          <span class="urgent-desc" title="${escapeHtml(cleanAction || it.action)}">${escapeHtml(cleanAction || it.action)}</span>
+          <span class="urgent-desc" title="${escapeHtml(cleanAction || it.action)}">${escapeHtml(shortErr)}</span>
         </button>
       `;
       }
@@ -594,12 +751,12 @@
       topups,
       'Chưa có đợt nào cần bơm thêm',
       it => {
-        const propText = humanizeUiText(it.proposal || '');
-        const shelfText = humanizeUiText(it.shelf || '');
+        const sm = parseTab1Summary(it);
+        const fullTip = humanizeUiText((it.shelf || '') + ' · ' + (it.proposal || ''));
         return `
-        <button class="urgent-item-btn" type="button" data-jump-tab="tab1" data-jump-chip="topup_30" data-jump-search="${escapeHtml(it.parent_code)}" title="${escapeHtml(TOPUP_TOOLTIP)}">
+        <button class="urgent-item-btn" type="button" data-jump-tab="tab1" data-jump-chip="topup_30" data-jump-search="${escapeHtml(it.parent_code)}" title="${escapeHtml(fullTip)}">
           <span class="urgent-sku">${escapeHtml(it.variant_code || it.parent_code)}</span>
-          <span class="urgent-desc" title="${escapeHtml(shelfText + ' · ' + propText)}">${escapeHtml(shelfText)} · ${escapeHtml(propText)}</span>
+          <span class="urgent-desc"><span class="urgent-kpi-pill">${escapeHtml(sm.fakeMain)}</span>${escapeHtml(sm.shelfMain)} · Đã gọi ${escapeHtml(sm.calledMain)}</span>
         </button>
       `;
       },
@@ -612,12 +769,12 @@
       urgents,
       'Không có mã sắp cháy kệ 0–3 ngày',
       it => {
-        const shelfText = humanizeUiText(it.shelf || '');
-        const dsxText = humanizeUiText(it.dsx || '');
+        const sm = parseTab1Summary(it);
+        const fullTip = humanizeUiText((it.shelf || '') + ' · ' + (it.dsx || ''));
         return `
         <button class="urgent-item-btn" type="button" data-jump-tab="tab1" data-jump-chip="urgent_0_3d" data-jump-search="${escapeHtml(it.parent_code)}">
           <span class="urgent-sku">${escapeHtml(it.variant_code || it.parent_code)}</span>
-          <span class="urgent-desc" title="${escapeHtml(shelfText + ' · ' + dsxText)}">${escapeHtml(shelfText)} · ${escapeHtml(dsxText)}</span>
+          <span class="urgent-desc" title="${escapeHtml(fullTip)}"><span class="urgent-kpi-pill">${escapeHtml(sm.shelfMain)}</span>${escapeHtml(sm.fakeMain)} · Đã gọi ${escapeHtml(sm.calledMain)}</span>
         </button>
       `;
       }
@@ -755,24 +912,34 @@
       const done = isHandled('tab1', it);
       const stopped = Boolean(stoppedParents[it.parent_code] || stoppedVariants[it.variant_code]);
       const cls = done ? 'is-handled' : (stopped ? 'is-stopped-row' : '');
-      const grpText = humanizeUiText(it.group);
-      const isTopup = (it.chips || []).includes('topup_30') || grpText.includes('Bơm thêm kho fake');
+      const sm = parseTab1Summary(it);
       const dkvText = humanizeUiText(it.dkv_hint);
+      const fullTip = humanizeUiText([it.hot, it.shelf, it.dsx, it.proposal].filter(Boolean).join(' | '));
       return `
-        <tr class="${cls}">
+        <tr class="${cls}" title="${escapeHtml(fullTip)}">
           <td>
-            <span class="badge ${badgeClassFromText(grpText)}" ${isTopup ? `title="${escapeHtml(TOPUP_TOOLTIP)}"` : ''}>${escapeHtml(grpText)}</span>
-            ${isTopup ? `<div class="group-sub">${escapeHtml(TOPUP_TOOLTIP)}</div>` : ''}
-          </td>
-          <td>
-            <span class="sku-tag">${escapeHtml(it.parent_code)}</span>
+            <div class="sku-meta-row">
+              <span class="sku-tag">${escapeHtml(it.parent_code)}</span>
+              <span class="badge ${badgeClassFromText(sm.grp)}" ${sm.isTopup ? `title="${escapeHtml(TOPUP_TOOLTIP)}"` : ''}>${escapeHtml(sm.isTopup ? '🔴 Bơm thêm' : (/0–3/.test(sm.grp) ? '🔴 Cháy 0–3N' : '🟠 Mở mới'))}</span>
+              ${sm.rateShort ? `<span class="rate-pill">${escapeHtml(sm.rateShort)}</span>` : ''}
+            </div>
+            <div class="cell-main" style="margin-top:4px">${escapeHtml(it.variant_label)}</div>
             ${dkvText ? `<div class="cell-sub"><span class="badge ${badgeClassFromText(dkvText)}">${escapeHtml(dkvText)}</span></div>` : ''}
           </td>
-          <td><div class="cell-main">${escapeHtml(it.variant_label)}</div></td>
-          <td>${escapeHtml(humanizeUiText(it.hot))}</td>
-          <td><div class="cell-main">${escapeHtml(humanizeUiText(it.shelf))}</div></td>
-          <td>${escapeHtml(humanizeUiText(it.dsx))}</td>
-          <td>${escapeHtml(humanizeUiText(it.proposal))}</td>
+          <td class="num-kpi-cell">
+            <div class="num-kpi ${sm.shelfQtyNum !== null && sm.shelfQtyNum <= 0 ? 'num-kpi-red' : ''}">${escapeHtml(sm.shelfMain)}</div>
+            ${sm.shelfSub ? `<div class="num-sub">${escapeHtml(sm.shelfSub)}</div>` : ''}
+          </td>
+          <td class="num-kpi-cell">
+            <div class="num-kpi ${sm.isTopup ? 'num-kpi-red' : 'num-kpi-orange'}">${escapeHtml(sm.fakeMain)}</div>
+            <div class="num-sub">${escapeHtml(sm.fakeSub)}</div>
+            ${sm.overEta ? '<div class="num-sub num-sub-alert">⚠ Hẹn &gt; 15 ngày</div>' : ''}
+          </td>
+          <td class="num-kpi-cell">
+            <div class="num-kpi ${sm.calledNum > 0 ? 'num-kpi-blue' : 'num-kpi-muted'}">${escapeHtml(sm.calledMain)}</div>
+            ${sm.calledSub ? `<div class="num-sub">${escapeHtml(sm.calledSub)}</div>` : ''}
+            ${sm.dsxCodes ? `<div class="num-sub-muted">${escapeHtml(sm.dsxCodes)}</div>` : ''}
+          </td>
           <td>${renderTickControlsTab1(it, stoppedParents, stoppedVariants)}</td>
         </tr>
       `;
@@ -782,27 +949,37 @@
       const done = isHandled('tab1', it);
       const stopped = Boolean(stoppedParents[it.parent_code] || stoppedVariants[it.variant_code]);
       const cls = `item-card${done ? ' is-handled' : ''}${stopped ? ' is-stopped-row' : ''}`;
-      const grpText = humanizeUiText(it.group);
-      const isTopup = (it.chips || []).includes('topup_30') || grpText.includes('Bơm thêm kho fake');
+      const sm = parseTab1Summary(it);
       const dkvText = humanizeUiText(it.dkv_hint);
       return `
         <article class="${cls}">
           <div class="card-top">
             <div class="card-title-col">
               <div class="card-title-row">
-                <span class="badge ${badgeClassFromText(grpText)}" ${isTopup ? `title="${escapeHtml(TOPUP_TOOLTIP)}"` : ''}>${escapeHtml(grpText)}</span>
                 <span class="sku-tag">${escapeHtml(it.parent_code)}</span>
+                <span class="badge ${badgeClassFromText(sm.grp)}">${escapeHtml(sm.isTopup ? '🔴 Bơm thêm' : (/0–3/.test(sm.grp) ? '🔴 Cháy 0–3N' : '🟠 Mở mới'))}</span>
+                ${sm.rateShort ? `<span class="rate-pill">${escapeHtml(sm.rateShort)}</span>` : ''}
                 ${dkvText ? `<span class="badge ${badgeClassFromText(dkvText)}">${escapeHtml(dkvText)}</span>` : ''}
               </div>
-              ${isTopup ? `<div class="group-sub">${escapeHtml(TOPUP_TOOLTIP)}</div>` : ''}
               <div class="card-variant-name">${escapeHtml(it.variant_label)}</div>
             </div>
           </div>
-          <div class="card-kv-grid">
-            <div class="kv-cell"><span class="kv-label">Độ bán chạy</span><span class="kv-val">${escapeHtml(humanizeUiText(it.hot))}</span></div>
-            <div class="kv-cell"><span class="kv-label">Tồn kệ / Đang Fake</span><span class="kv-val">${escapeHtml(humanizeUiText(it.shelf))}</span></div>
-            <div class="kv-cell full"><span class="kv-label">Đơn xưởng đang về</span><span class="kv-val">${escapeHtml(humanizeUiText(it.dsx))}</span></div>
-            <div class="kv-cell full"><span class="kv-label">Gợi ý xử lý</span><span class="kv-val">${escapeHtml(humanizeUiText(it.proposal))}</span></div>
+          <div class="card-kpi-strip">
+            <div class="card-kpi-box">
+              <span class="card-kpi-label">Cần Fake</span>
+              <span class="card-kpi-val ${sm.isTopup ? 'is-red' : 'is-orange'}">${escapeHtml(sm.fakeMain)}</span>
+              <span class="card-kpi-sub">${escapeHtml(sm.fakeSub)}</span>
+            </div>
+            <div class="card-kpi-box">
+              <span class="card-kpi-label">Đã gọi xưởng</span>
+              <span class="card-kpi-val ${sm.calledNum > 0 ? 'is-blue' : 'is-muted'}">${escapeHtml(sm.calledMain)}</span>
+              <span class="card-kpi-sub">${escapeHtml(sm.calledSub || sm.dsxCodes || '—')}</span>
+            </div>
+            <div class="card-kpi-box">
+              <span class="card-kpi-label">Tồn kệ</span>
+              <span class="card-kpi-val ${sm.shelfQtyNum !== null && sm.shelfQtyNum <= 0 ? 'is-red' : ''}">${escapeHtml(sm.shelfMain)}</span>
+              <span class="card-kpi-sub">${escapeHtml(sm.shelfSub || '—')}</span>
+            </div>
           </div>
           <div class="card-actions">${renderTickControlsTab1(it, stoppedParents, stoppedVariants)}</div>
         </article>
@@ -814,13 +991,10 @@
         <table class="data-table">
           <thead>
             <tr>
-              <th>Tình trạng</th>
-              <th>Mã hàng</th>
-              <th>Màu / Size</th>
-              <th>Độ bán chạy</th>
-              <th>Tồn kệ / Đang Fake</th>
-              <th>Đơn xưởng đang về</th>
-              <th>Gợi ý xử lý</th>
+              <th>Mã &amp; Màu / Size</th>
+              <th>Tồn kệ / Fake</th>
+              <th>Cần Fake</th>
+              <th>Đã gọi xưởng</th>
               <th>Đánh dấu &amp; Ghi chú</th>
             </tr>
           </thead>
@@ -836,18 +1010,33 @@
       const done = isHandled('tab2', it);
       const stopped = Boolean(stoppedParents[it.parent_code]);
       const cls = done ? 'is-handled' : (stopped ? 'is-stopped-row' : '');
-      const grpText = humanizeUiText(it.group);
+      const sm = parseTab2Summary(it);
       const dkvText = humanizeUiText(it.dkv_hint);
+      const fullTip = humanizeUiText([it.why_call_vi, it.history_basis_vi, it.call_hint].filter(Boolean).join(' | '));
       return `
-        <tr class="${cls}">
-          <td><span class="badge ${badgeClassFromText(grpText)}">${escapeHtml(grpText)}</span></td>
-          <td><span class="sku-tag">${escapeHtml(it.key)}</span></td>
-          <td><div class="cell-main">${escapeHtml(humanizeUiText(it.detail))}</div></td>
-          <td>${escapeHtml(humanizeUiText(it.hot))}</td>
-          <td>${escapeHtml(humanizeUiText(it.stock))}</td>
-          <td><div class="cell-main">${escapeHtml(humanizeUiText(it.cover))}</div></td>
-          <td><div class="cell-main">${escapeHtml(humanizeUiText(it.call_hint))}</div></td>
-          <td>${dkvText ? `<span class="badge ${badgeClassFromText(dkvText)}">${escapeHtml(dkvText)}</span>` : '—'}</td>
+        <tr class="${cls}" title="${escapeHtml(fullTip)}">
+          <td>
+            <div class="sku-meta-row">
+              <span class="sku-tag">${escapeHtml(it.key)}</span>
+              <span class="badge ${badgeClassFromText(sm.grp)}">${escapeHtml(sm.grp)}</span>
+              ${sm.rateShort ? `<span class="rate-pill">${escapeHtml(sm.rateShort)}</span>` : ''}
+            </div>
+            ${it.detail ? `<div class="cell-detail-compact">${escapeHtml(humanizeUiText(it.detail))}</div>` : ''}
+            ${dkvText ? `<div class="cell-sub"><span class="badge ${badgeClassFromText(dkvText)}">${escapeHtml(dkvText)}</span></div>` : ''}
+          </td>
+          <td class="num-kpi-cell">
+            <div class="num-kpi">${escapeHtml(sm.shelfMain)}</div>
+            ${sm.shelfSub ? `<div class="num-sub">${escapeHtml(sm.shelfSub)}</div>` : ''}
+          </td>
+          <td class="num-kpi-cell">
+            <div class="num-kpi ${sm.calledNum > 0 ? 'num-kpi-blue' : 'num-kpi-muted'}">${escapeHtml(sm.calledMain)}</div>
+            <div class="num-sub">${escapeHtml(sm.calledSub)}</div>
+            ${sm.dsxCodes ? `<div class="num-sub-muted">${escapeHtml(sm.dsxCodes)}</div>` : ''}
+          </td>
+          <td class="num-kpi-cell">
+            <div class="num-kpi ${sm.needNum > 0 ? (sm.isUrgentNoOrder ? 'num-kpi-red' : 'num-kpi-orange') : 'num-kpi-muted'}">${escapeHtml(sm.needMain)}</div>
+            ${sm.needSub ? `<div class="num-sub">${escapeHtml(sm.needSub)}</div>` : ''}
+          </td>
           <td>${renderTickControlsTab2(it, stoppedParents)}</td>
         </tr>
       `;
@@ -857,25 +1046,37 @@
       const done = isHandled('tab2', it);
       const stopped = Boolean(stoppedParents[it.parent_code]);
       const cls = `item-card${done ? ' is-handled' : ''}${stopped ? ' is-stopped-row' : ''}`;
-      const grpText = humanizeUiText(it.group);
+      const sm = parseTab2Summary(it);
       const dkvText = humanizeUiText(it.dkv_hint);
       return `
-        <article class="${cls}">
+        <article class="${cls}" title="${escapeHtml(it.why_call_vi || '')}">
           <div class="card-top">
             <div class="card-title-col">
               <div class="card-title-row">
-                <span class="badge ${badgeClassFromText(grpText)}">${escapeHtml(grpText)}</span>
                 <span class="sku-tag">${escapeHtml(it.key)}</span>
+                <span class="badge ${badgeClassFromText(sm.grp)}">${escapeHtml(sm.grp)}</span>
+                ${sm.rateShort ? `<span class="rate-pill">${escapeHtml(sm.rateShort)}</span>` : ''}
                 ${dkvText ? `<span class="badge ${badgeClassFromText(dkvText)}">${escapeHtml(dkvText)}</span>` : ''}
               </div>
-              <div class="card-variant-name">${escapeHtml(humanizeUiText(it.detail))}</div>
+              ${it.detail ? `<div class="card-variant-name" style="font-size:12.5px">${escapeHtml(humanizeUiText(it.detail))}</div>` : ''}
             </div>
           </div>
-          <div class="card-kv-grid">
-            <div class="kv-cell"><span class="kv-label">Độ bán chạy</span><span class="kv-val">${escapeHtml(humanizeUiText(it.hot))}</span></div>
-            <div class="kv-cell"><span class="kv-label">Đủ bán (ngày)</span><span class="kv-val">${escapeHtml(humanizeUiText(it.cover))}</span></div>
-            <div class="kv-cell full"><span class="kv-label">Tồn kệ + Đơn xưởng</span><span class="kv-val">${escapeHtml(humanizeUiText(it.stock))}</span></div>
-            <div class="kv-cell full"><span class="kv-label">Gợi ý gọi xưởng / Hẹn về</span><span class="kv-val">${escapeHtml(humanizeUiText(it.call_hint))}</span></div>
+          <div class="card-kpi-strip">
+            <div class="card-kpi-box">
+              <span class="card-kpi-label">Cần gọi</span>
+              <span class="card-kpi-val ${sm.needNum > 0 ? (sm.isUrgentNoOrder ? 'is-red' : 'is-orange') : 'is-muted'}">${escapeHtml(sm.needMain)}</span>
+              <span class="card-kpi-sub">${escapeHtml(sm.needSub || '—')}</span>
+            </div>
+            <div class="card-kpi-box">
+              <span class="card-kpi-label">Đã gọi</span>
+              <span class="card-kpi-val ${sm.calledNum > 0 ? 'is-blue' : 'is-muted'}">${escapeHtml(sm.calledMain)}</span>
+              <span class="card-kpi-sub">${escapeHtml(sm.calledSub)}</span>
+            </div>
+            <div class="card-kpi-box">
+              <span class="card-kpi-label">Tồn kệ</span>
+              <span class="card-kpi-val">${escapeHtml(sm.shelfMain)}</span>
+              <span class="card-kpi-sub">${escapeHtml(sm.shelfSub || '—')}</span>
+            </div>
           </div>
           <div class="card-actions">${renderTickControlsTab2(it, stoppedParents)}</div>
         </article>
@@ -887,14 +1088,10 @@
         <table class="data-table">
           <thead>
             <tr>
-              <th>Tình trạng</th>
-              <th>Mã hàng / Đơn xưởng</th>
-              <th>Chi tiết màu / size</th>
-              <th>Độ bán chạy</th>
-              <th>Tồn kệ + Đơn xưởng</th>
-              <th>Đủ bán (ngày)</th>
-              <th>Gợi ý gọi xưởng / Hẹn về</th>
-              <th>Phân loại bán (DKV)</th>
+              <th>Mã &amp; Màu sắp hết</th>
+              <th>Tồn kệ</th>
+              <th>Đã gọi</th>
+              <th>Cần gọi</th>
               <th>Đánh dấu &amp; Ghi chú</th>
             </tr>
           </thead>
