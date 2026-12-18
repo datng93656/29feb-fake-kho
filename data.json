@@ -17,7 +17,7 @@
     "red_error_count": 7,
     "topup_30_count": 8,
     "urgent_0_3d_count": 8,
-    "urgent_zero_count": 13,
+    "urgent_zero_count": 12,
     "new_open_count": 23,
     "stopped_parents_count": 10,
     "stopped_variants_count": 0,
@@ -267,8 +267,8 @@
   "urgent_stockout_zero": {
     "updated_at": "2026-12-18T09:15:06+07:00",
     "parents_zero_count": 2,
-    "variants_zero_count": 11,
-    "total_count": 13,
+    "variants_zero_count": 10,
+    "total_count": 12,
     "items": [
       {
         "key": "P:A612",
@@ -316,18 +316,6 @@
         "real_avail": -1,
         "rate": 0.43,
         "qty_7d": 2,
-        "incoming": 0
-      },
-      {
-        "key": "V:A591DOBURXL",
-        "level": "variant",
-        "code": "A591DoBurXL",
-        "parent_code": "A591",
-        "variant_code": "A591DoBurXL",
-        "name": "Áo khoác dạ cổ sen cài lệch cúc - A591 - Đỏ burgundy - XL",
-        "real_avail": 0,
-        "rate": 0.33,
-        "qty_7d": 598,
         "incoming": 0
       },
       {
