@@ -269,7 +269,7 @@
         "name": "Áo sơ mi kẻ tay bồng dáng rộng - A612",
         "real_avail": 0,
         "rate": 0.03,
-        "qty_7d": 1,
+        "qty_7d": 0,
         "incoming": 0
       },
       {
@@ -293,7 +293,7 @@
         "name": "Áo khoác kaki mềm 2 lớp cổ sen dáng lửng - A620 - Kaki - Freesize",
         "real_avail": 0,
         "rate": 24.86,
-        "qty_7d": 207,
+        "qty_7d": 195,
         "incoming": 0
       },
       {
@@ -305,7 +305,7 @@
         "name": "Áo thun giấy mỏng dài tay cuốn bèo điệu - A615 - Xanh dương - Freesize",
         "real_avail": -2,
         "rate": 10.14,
-        "qty_7d": 61,
+        "qty_7d": 47,
         "incoming": 0
       },
       {
@@ -317,19 +317,7 @@
         "name": "Áo khoác dạ cổ sen cài lệch cúc - A591 - Đỏ burgundy - XL",
         "real_avail": 0,
         "rate": 0.33,
-        "qty_7d": 710,
-        "incoming": 0
-      },
-      {
-        "key": "V:A612KEVA",
-        "level": "variant",
-        "code": "A612KeVa",
-        "parent_code": "A612",
-        "variant_code": "A612KeVa",
-        "name": "Áo sơ mi kẻ tay bồng dáng rộng - A612 - Kẻ vàng",
-        "real_avail": -1,
-        "rate": 0.29,
-        "qty_7d": 1,
+        "qty_7d": 783,
         "incoming": 0
       },
       {
@@ -345,6 +333,18 @@
         "incoming": 0
       },
       {
+        "key": "V:A612KEVA",
+        "level": "variant",
+        "code": "A612KeVa",
+        "parent_code": "A612",
+        "variant_code": "A612KeVa",
+        "name": "Áo sơ mi kẻ tay bồng dáng rộng - A612 - Kẻ vàng",
+        "real_avail": -1,
+        "rate": 0.29,
+        "qty_7d": 0,
+        "incoming": 0
+      },
+      {
         "key": "V:A607TRFREESIZE",
         "level": "variant",
         "code": "A607TrFreesize",
@@ -353,7 +353,7 @@
         "name": "Áo sơ mi linen hoa nhí cổ sen chiết eo - A607 - Trắng - Freesize",
         "real_avail": -1,
         "rate": 0.14,
-        "qty_7d": 64,
+        "qty_7d": 47,
         "incoming": 0
       },
       {
@@ -377,7 +377,7 @@
         "name": "Áo babydoll quây phồng chấm bi nhó thắt nơ - A599 - Kem",
         "real_avail": 0,
         "rate": 0.0,
-        "qty_7d": 24,
+        "qty_7d": 19,
         "incoming": 0
       },
       {
@@ -405,24 +405,24 @@
         "incoming": 0
       },
       {
-        "key": "V:A613TRFREESIZE",
-        "level": "variant",
-        "code": "A613TrFreesize",
-        "parent_code": "A613",
-        "variant_code": "A613TrFreesize",
-        "name": "Áo sơ mi thô cổ trụ cách điệu dài tay dáng ngắn - A613 - Trắng - Freesize",
-        "real_avail": 0,
-        "rate": 0.0,
-        "qty_7d": 1,
-        "incoming": 0
-      },
-      {
         "key": "V:A509TR",
         "level": "variant",
         "code": "A509Tr",
         "parent_code": "A509",
         "variant_code": "A509Tr",
         "name": "Áo Quây Ngực Bozip - A509 - Trắng",
+        "real_avail": 0,
+        "rate": 0.0,
+        "qty_7d": 0,
+        "incoming": 0
+      },
+      {
+        "key": "V:A613TRFREESIZE",
+        "level": "variant",
+        "code": "A613TrFreesize",
+        "parent_code": "A613",
+        "variant_code": "A613TrFreesize",
+        "name": "Áo sơ mi thô cổ trụ cách điệu dài tay dáng ngắn - A613 - Trắng - Freesize",
         "real_avail": 0,
         "rate": 0.0,
         "qty_7d": 0,
