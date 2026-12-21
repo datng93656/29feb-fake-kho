@@ -17,7 +17,7 @@
     "red_error_count": 6,
     "topup_30_count": 7,
     "urgent_0_3d_count": 10,
-    "urgent_zero_count": 18,
+    "urgent_zero_count": 17,
     "new_open_count": 20,
     "stopped_parents_count": 10,
     "stopped_variants_count": 0,
@@ -268,8 +268,8 @@
   "urgent_stockout_zero": {
     "updated_at": "2026-12-20T14:15:06+07:00",
     "parents_zero_count": 2,
-    "variants_zero_count": 16,
-    "total_count": 18,
+    "variants_zero_count": 15,
+    "total_count": 17,
     "items": [
       {
         "key": "P:A612",
@@ -304,7 +304,7 @@
         "name": "Áo sơ mi thô giấy tay cộc vạt lệch - A611 - Kem - Freesize",
         "real_avail": 0,
         "rate": 19.67,
-        "qty_7d": 226,
+        "qty_7d": 241,
         "incoming": 0
       },
       {
@@ -316,20 +316,8 @@
         "name": "Áo khoác kaki mềm 2 lớp cổ sen dáng lửng - A620 - Kaki - Freesize",
         "real_avail": 0,
         "rate": 15.0,
-        "qty_7d": 199,
+        "qty_7d": 175,
         "incoming": 0
-      },
-      {
-        "key": "V:A627NADAXL",
-        "level": "variant",
-        "code": "A627NaDaXL",
-        "parent_code": "A627",
-        "variant_code": "A627NaDaXL",
-        "name": "Áo thun dài tay phối ren chấm bi thiết kế giả hai lớp - A627 - Nâu đậm - XL",
-        "real_avail": 0,
-        "rate": 7.0,
-        "qty_7d": 207,
-        "incoming": 130
       },
       {
         "key": "V:A615XADUFREESIZE",
@@ -340,7 +328,7 @@
         "name": "Áo thun giấy mỏng dài tay cuốn bèo điệu - A615 - Xanh dương - Freesize",
         "real_avail": -1,
         "rate": 5.71,
-        "qty_7d": 47,
+        "qty_7d": 41,
         "incoming": 0
       },
       {
@@ -352,7 +340,7 @@
         "name": "Quần kaki giả váy phối cúc - Q81 - Be - S",
         "real_avail": 0,
         "rate": 4.0,
-        "qty_7d": 72,
+        "qty_7d": 77,
         "incoming": 0
       },
       {
@@ -364,7 +352,7 @@
         "name": "Áo khoác dạ cổ sen cài lệch cúc - A591 - Đỏ burgundy - XL",
         "real_avail": 0,
         "rate": 0.67,
-        "qty_7d": 788,
+        "qty_7d": 894,
         "incoming": 0
       },
       {
@@ -388,7 +376,7 @@
         "name": "Áo sơ mi linen hoa nhí cổ sen chiết eo - A607 - Trắng - Freesize",
         "real_avail": -1,
         "rate": 0.14,
-        "qty_7d": 47,
+        "qty_7d": 52,
         "incoming": 0
       },
       {
@@ -424,7 +412,7 @@
         "name": "Áo babydoll quây phồng chấm bi nhó thắt nơ - A599 - Kem",
         "real_avail": 0,
         "rate": 0.0,
-        "qty_7d": 19,
+        "qty_7d": 14,
         "incoming": 0
       },
       {
@@ -436,7 +424,19 @@
         "name": "Áo babydoll tay bồng chấm bi phối nơ - A603 - Đen - Freesize",
         "real_avail": 0,
         "rate": 0.0,
-        "qty_7d": 8,
+        "qty_7d": 13,
+        "incoming": 0
+      },
+      {
+        "key": "V:A509TR",
+        "level": "variant",
+        "code": "A509Tr",
+        "parent_code": "A509",
+        "variant_code": "A509Tr",
+        "name": "Áo Quây Ngực Bozip - A509 - Trắng",
+        "real_avail": 0,
+        "rate": 0.0,
+        "qty_7d": 5,
         "incoming": 0
       },
       {
@@ -461,18 +461,6 @@
         "real_avail": 0,
         "rate": 0.0,
         "qty_7d": 1,
-        "incoming": 0
-      },
-      {
-        "key": "V:A509TR",
-        "level": "variant",
-        "code": "A509Tr",
-        "parent_code": "A509",
-        "variant_code": "A509Tr",
-        "name": "Áo Quây Ngực Bozip - A509 - Trắng",
-        "real_avail": 0,
-        "rate": 0.0,
-        "qty_7d": 0,
         "incoming": 0
       },
       {
