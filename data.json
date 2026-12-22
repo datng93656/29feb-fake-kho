@@ -17,7 +17,7 @@
     "red_error_count": 7,
     "topup_30_count": 8,
     "urgent_0_3d_count": 13,
-    "urgent_zero_count": 21,
+    "urgent_zero_count": 20,
     "new_open_count": 22,
     "stopped_parents_count": 10,
     "stopped_variants_count": 0,
@@ -317,8 +317,8 @@
   "urgent_stockout_zero": {
     "updated_at": "2026-12-22T08:21:13+07:00",
     "parents_zero_count": 2,
-    "variants_zero_count": 19,
-    "total_count": 21,
+    "variants_zero_count": 18,
+    "total_count": 20,
     "items": [
       {
         "key": "P:A612",
@@ -556,18 +556,6 @@
         "variant_code": "A612KeVa",
         "name": "Áo sơ mi kẻ tay bồng dáng rộng - A612 - Kẻ vàng",
         "real_avail": -1,
-        "rate": 0.0,
-        "qty_7d": 0,
-        "incoming": 0
-      },
-      {
-        "key": "V:A613TRFREESIZE",
-        "level": "variant",
-        "code": "A613TrFreesize",
-        "parent_code": "A613",
-        "variant_code": "A613TrFreesize",
-        "name": "Áo sơ mi thô cổ trụ cách điệu dài tay dáng ngắn - A613 - Trắng - Freesize",
-        "real_avail": 0,
         "rate": 0.0,
         "qty_7d": 0,
         "incoming": 0
