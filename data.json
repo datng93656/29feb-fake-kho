@@ -2,23 +2,23 @@
   "schema_version": 1,
   "shop": "29feb.closet",
   "title": "29FEB · Fake Kho & Gọi Hàng",
-  "generated_at": "2026-12-23T09:15:06+07:00",
-  "daily_checked_at": "2026-12-23T09:15:06+07:00",
+  "generated_at": "2026-12-23T14:15:06+07:00",
+  "daily_checked_at": "2026-12-23T14:15:06+07:00",
   "today_hcm": "2026-12-23",
   "spreadsheet_id": "1eSE3l3RjEzXFKuzmIt0ehFgLDe7C8FWiBNy9wNiZE6g",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1eSE3l3RjEzXFKuzmIt0ehFgLDe7C8FWiBNy9wNiZE6g/edit",
   "gasWebAppUrl": "https://script.google.com/macros/s/AKfycbxFfOvMSFIYExQTzAd1pB3EXb3xUMXyyJblwx8tGBRRPidZPxPS30tVm6Sj8OgEvVco/exec",
   "gasStatus": "ACTIVE",
   "summary": {
-    "tab1_count": 28,
-    "tab2_count": 44,
-    "tab3_count": 11,
+    "tab1_count": 31,
+    "tab2_count": 48,
+    "tab3_count": 8,
     "tab4_count": 10,
-    "red_error_count": 7,
-    "topup_30_count": 5,
-    "urgent_0_3d_count": 10,
-    "urgent_zero_count": 17,
-    "new_open_count": 23,
+    "red_error_count": 8,
+    "topup_30_count": 6,
+    "urgent_0_3d_count": 11,
+    "urgent_zero_count": 16,
+    "new_open_count": 25,
     "stopped_parents_count": 10,
     "stopped_variants_count": 0,
     "stopped_parents": [
@@ -39,8 +39,8 @@
       {
         "parent_code": "A591",
         "severity": "🔴 Lỗi Đỏ",
-        "action": "A591 (A591GhDaXL, tồn DKV 37): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
-        "shopee": "Đặt trước BẬT (15 ngày) · Nhãn đúng",
+        "action": "A591: không tìm thấy sản phẩm trên Shopee Seller. ; A591 (A591Ke, tồn DKV 44): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591GhDa, tồn DKV 118): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591KeXL, tồn DKV 73): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591GhDaXL, tồn DKV 33): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591BeFreesize, tồn DKV 25): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591BeXL, tồn DKV 25): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591XamFreesize, tồn DKV 55): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591DeXL, tồn DKV 5): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591XamXL, tồn DKV 20): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591DeFreesize, tồn DKV 31): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591DoBur, tồn DKV 103): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
+        "shopee": "Không tìm thấy trên Shopee",
         "tiktok": "A591Ke: 15 ngày",
         "eta": "2027-01-05 (còn 13 ngày)",
         "fls": "Không dính khuyến mãi",
@@ -49,18 +49,18 @@
       {
         "parent_code": "A597",
         "severity": "🔴 Lỗi Đỏ",
-        "action": "A597 (Shopee 46006983272): đang dính khuyến mãi Shopee ngoài giá ngày!",
-        "shopee": "Đặt trước BẬT (15 ngày) · Nhãn đúng",
+        "action": "A597: không tìm thấy sản phẩm trên Shopee Seller. ; A597 (A597KeXaTh, tồn DKV 30): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A597 (A597KeDo, tồn DKV 157): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A597 (A597KeXaDu, tồn DKV 307): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
+        "shopee": "Không tìm thấy trên Shopee",
         "tiktok": "A597KeXaTh: 15 ngày",
         "eta": "2027-01-05 (còn 13 ngày)",
-        "fls": "Đang dính khuyến mãi Shopee",
+        "fls": "Không dính khuyến mãi",
         "stop_status": "Đang bán bình thường"
       },
       {
         "parent_code": "A627",
         "severity": "🔴 Lỗi Đỏ",
-        "action": "A627: Màu 'Nâu đậm(XL Sẵn Hàng)' đang fake kho nhưng vẫn gắn nhãn sẵn hàng — nên bỏ về 'Nâu đậm'. ; A627: Màu 'Đen (Sẵn Hàng)' có size sẵn ['XL'] và size fake ['Freesize'] — cần ghi chú dạng 'Đen (XL Sẵn Hàng)'.",
-        "shopee": "Đặt trước BẬT (15 ngày) · Lệch nhãn (2)",
+        "action": "A627: không tìm thấy sản phẩm trên Shopee Seller. ; A627 (A627NaDaFreesize, tồn DKV 14): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A627 (A627NaDaXL, tồn DKV 17): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A627 (A627DeFreesize, tồn DKV 18): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A627 (A627DeXL, tồn DKV 35): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
+        "shopee": "Không tìm thấy trên Shopee",
         "tiktok": "A627NaDaFreesize: 15 ngày, A627NaDaXL: 15 ngày, A627DeFreesize: 15 ngày",
         "eta": "2027-01-04 (còn 12 ngày)\n2027-01-03 (còn 11 ngày)\n2026-12-30 (còn 7 ngày)",
         "fls": "Không dính khuyến mãi",
@@ -69,8 +69,8 @@
       {
         "parent_code": "A629",
         "severity": "🔴 Lỗi Đỏ",
-        "action": "A629 (A629BeKaki): quá ngày hàng về 2026-12-22 (1 ngày)! ; A629: Màu 'Trắng kem (Sẵn Hàng)' đang fake kho nhưng vẫn gắn nhãn sẵn hàng — nên bỏ về 'Trắng kem'.",
-        "shopee": "Đặt trước BẬT (15 ngày) · Lệch nhãn (1)",
+        "action": "A629 (A629BeKaki): quá ngày hàng về 2026-12-22 (1 ngày)! ; A629: không tìm thấy sản phẩm trên Shopee Seller. ; A629 (A629BeKaki, tồn DKV 11): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A629 (A629TrKe, tồn DKV 4): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A629 (A629De, tồn DKV 74): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
+        "shopee": "Không tìm thấy trên Shopee",
         "tiktok": "A629BeKaki: 15 ngày, A629TrKe: 15 ngày",
         "eta": "2027-01-05 (còn 13 ngày)\n2026-12-22 (còn -1 ngày)",
         "fls": "Không dính khuyến mãi",
@@ -79,18 +79,28 @@
       {
         "parent_code": "A632",
         "severity": "🔴 Lỗi Đỏ",
-        "action": "A632 (Shopee 48971501785): đang mở fake kho nhưng Hàng Đặt Trước Shopee đang TẮT! ; A632 (Shopee 48971501785): ĐANG DÍNH 1 khung Flash Sale của Shop — cần gỡ ngay! ; A632 (Shopee 48971501785): đang dính khuyến mãi Shopee ngoài giá ngày! ; A632: Màu 'Xám nhạt' có size sẵn ['Freesize'] và size fake ['XL'] — cần ghi chú dạng 'Xám nhạt (Freesize)'. ; A632: Màu 'Nâu đậm' đang có sẵn hàng (tồn 10) nhưng thiếu nhãn 'Nâu đậm (Sẵn Hàng)'. ; A632: Màu 'Be nhạt' đang có sẵn hàng (tồn 4) nhưng thiếu nhãn 'Be nhạt (Sẵn Hàng)'. ; A632 (A632XamNhXL trên TikTok): pre_order_status=1, pre_order_ship_day=5 (cần bật 15 ngày)!",
-        "shopee": "Đặt trước TẮT (2 ngày) · Lệch nhãn (3)",
-        "tiktok": "A632XamNhXL: 5 ngày",
-        "eta": "2027-01-05 (còn 13 ngày)",
-        "fls": "Flash Sale (1 khung) | Đang dính khuyến mãi Shopee",
+        "action": "A632: không tìm thấy sản phẩm trên Shopee Seller. ; A632 (A632BeNhFreesize trên TikTok): pre_order_status=1, pre_order_ship_day=5 (cần bật 15 ngày)! ; A632 (A632XamNhXL trên TikTok): pre_order_status=1, pre_order_ship_day=5 (cần bật 15 ngày)! ; A632 (A632XamNhFreesize, tồn DKV 54): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632BeNhFreesize, tồn DKV 29): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632NaDaFreesize, tồn DKV 46): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632XamNhXL, tồn DKV 26): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632BeNhXL, tồn DKV 17): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632NaDaXL, tồn DKV 46): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
+        "shopee": "Không tìm thấy trên Shopee",
+        "tiktok": "A632XamNhXL: 5 ngày, A632BeNhFreesize: 5 ngày",
+        "eta": "2026-12-27 (còn 4 ngày)\n2027-01-05 (còn 13 ngày)",
+        "fls": "Không dính khuyến mãi",
+        "stop_status": "Đang bán bình thường"
+      },
+      {
+        "parent_code": "A634",
+        "severity": "🔴 Lỗi Đỏ",
+        "action": "A634: không tìm thấy sản phẩm trên Shopee Seller. ; A634 (A634BeFreesize, tồn DKV 12): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A634 (A634XamDaFreesize, tồn DKV 55): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A634 (A634BeXL, tồn DKV 18): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A634 (A634XamDaXL, tồn DKV 24): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
+        "shopee": "Không tìm thấy trên Shopee",
+        "tiktok": "A634BeXL: 15 ngày",
+        "eta": "2026-12-31 (còn 8 ngày)",
+        "fls": "Không dính khuyến mãi",
         "stop_status": "Đang bán bình thường"
       },
       {
         "parent_code": "A636",
         "severity": "🔴 Lỗi Đỏ",
-        "action": "A636: Màu 'Xám đậm' đang có sẵn hàng (tồn 45) nhưng thiếu nhãn 'Xám đậm (Sẵn Hàng)'. ; A636: Màu 'Đỏ đô' có size sẵn ['Freesize'] và size fake ['XL'] — cần ghi chú dạng 'Đỏ đô (Freesize Sẵn)'. ; A636: Màu 'Be(Sẵn Hàng)' có size sẵn ['XL'] và size fake ['Freesize'] — cần ghi chú dạng 'Be (XL Sẵn Hàng)'. ; A636 (A636XamDaFreesize trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày). ; A636 (A636XamDaXL trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày).",
-        "shopee": "Đặt trước BẬT (15 ngày) · Lệch nhãn (3)",
+        "action": "A636: không tìm thấy sản phẩm trên Shopee Seller. ; A636 (A636XamDaFreesize, tồn DKV 16): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636DoDoFreesize, tồn DKV 20): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636DoDoXL, tồn DKV 17): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636XamDaXL, tồn DKV 25): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636BeXL, tồn DKV 16): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636BeFreesize, tồn DKV 37): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636XamDaFreesize trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày). ; A636 (A636XamDaXL trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày).",
+        "shopee": "Không tìm thấy trên Shopee",
         "tiktok": "A636XamDaFreesize: 15 ngày, A636XamDaXL: 15 ngày, A636DoDoFreesize: 15 ngày",
         "eta": "2027-01-04 (còn 12 ngày)\n2026-12-26 (còn 3 ngày)",
         "fls": "Không dính khuyến mãi",
@@ -99,8 +109,8 @@
       {
         "parent_code": "Q81",
         "severity": "🔴 Lỗi Đỏ",
-        "action": "Q81: Màu 'Be' có size sẵn ['M'] và size fake ['S', 'L'] — cần ghi chú dạng 'Be (M Sẵn Hàng)'. ; Q81: Màu 'Đen' đang có sẵn hàng (tồn 80) nhưng thiếu nhãn 'Đen (Sẵn Hàng)'. ; Q81: Màu 'Trắng' đang có sẵn hàng (tồn 195) nhưng thiếu nhãn 'Trắng (Sẵn Hàng)'.",
-        "shopee": "Đặt trước BẬT (15 ngày) · Lệch nhãn (3)",
+        "action": "Q81: không tìm thấy sản phẩm trên Shopee Seller. ; Q81 (Q81BeM, tồn DKV 7): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81BeS, tồn DKV 15): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81BeL, tồn DKV 23): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81DeS, tồn DKV 27): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81DeM, tồn DKV 37): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81DeL, tồn DKV 16): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81TrS, tồn DKV 69): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81TrL, tồn DKV 41): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81TrM, tồn DKV 85): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
+        "shopee": "Không tìm thấy trên Shopee",
         "tiktok": "Q81BeS: 15 ngày, Q81BeL: 15 ngày",
         "eta": "2027-01-05 (còn 13 ngày)\n2027-01-05 (còn 13 ngày)",
         "fls": "Không dính khuyến mãi",
@@ -113,7 +123,7 @@
         "variant_code": "A629TRKE",
         "variant_label": "A629TrKe (Trắng Kem)",
         "proposal": "Bơm thêm +30c vào Đợt #45 (30 -> 60) / 15 ngày (tốc độ 20.0 cái/ngày, đang về 160, hẹn giao 2027-01-05, không mở thêm đợt trùng)",
-        "shelf": "Kệ còn -24c (0.0 ngày) · Đang Fake 30c",
+        "shelf": "Kệ còn -26c (0.0 ngày) · Đang Fake 30c",
         "hot": "Top#8 2🔥 | 20.0 cái/ngày",
         "dsx": "+160c · DSX-29FEB-202612-028 · Cần về: 2026-12-31 (Chưa hẹn ngày)"
       },
@@ -122,7 +132,7 @@
         "variant_code": "A629BEKAKI",
         "variant_label": "A629BeKaki (Be kaki)",
         "proposal": "Bơm thêm +30c vào Đợt #26 (120 -> 150) / 15 ngày (tốc độ 28.7 cái/ngày, đang về 450, hẹn giao 2026-12-22, không mở thêm đợt trùng)",
-        "shelf": "Kệ còn -103c (0.0 ngày) · Đang Fake 120c",
+        "shelf": "Kệ còn -109c (0.0 ngày) · Đang Fake 120c",
         "hot": "Top#8 2🔥 | 28.7 cái/ngày",
         "dsx": "+450c · DSX-29FEB-202612-028, DSX-29FEB-202612-011 · Cần về: 2026-12-20 (Chưa hẹn ngày)"
       },
@@ -131,7 +141,7 @@
         "variant_code": "A591KE",
         "variant_label": "A591Ke (Kem · Freesize)",
         "proposal": "Bơm thêm +30c vào Đợt #49 (50 -> 80) / 15 ngày (tốc độ 68.3 cái/ngày, đang về 800, hẹn giao 2027-01-05, không mở thêm đợt trùng)",
-        "shelf": "Kệ còn -5c (0.0 ngày) · Đang Fake 50c",
+        "shelf": "Kệ còn -6c (0.0 ngày) · Đang Fake 50c",
         "hot": "Top#1 4🔥 Bán chạy | 68.3 cái/ngày",
         "dsx": "+800c · DSX-29FEB-202612-036, DSX-29FEB-202612-034 · Cần về: 2026-12-31 (Chưa hẹn ngày)"
       },
@@ -140,7 +150,7 @@
         "variant_code": "A627NADAFREESIZE",
         "variant_label": "A627NaDaFreesize (Nâu đậm · Freesize)",
         "proposal": "Bơm thêm +30c vào Đợt #36 (90 -> 120) / 15 ngày (tốc độ 15.3 cái/ngày, đang về 390, hẹn giao 2026-12-30, không mở thêm đợt trùng)",
-        "shelf": "Kệ còn -73c (0.0 ngày) · Đang Fake 90c",
+        "shelf": "Kệ còn -76c (0.0 ngày) · Đang Fake 90c",
         "hot": "Top#14 | 15.3 cái/ngày",
         "dsx": "+360c · DSX-29FEB-202612-029, DSX-29FEB-202612-024 · Cần về: 2026-12-30 (Chưa hẹn ngày)"
       },
@@ -149,21 +159,30 @@
         "variant_code": "A597KEXATH",
         "variant_label": "A597KeXaTh (Kẻ xanh than)",
         "proposal": "Bơm thêm +30c vào Đợt #48 (50 -> 80) / 15 ngày (tốc độ 32.0 cái/ngày, đang về 400, hẹn giao 2027-01-05, không mở thêm đợt trùng)",
-        "shelf": "Kệ còn -13c (0.0 ngày) · Đang Fake 50c",
+        "shelf": "Kệ còn -20c (0.0 ngày) · Đang Fake 50c",
         "hot": "Top#7 Bán chạy | 32.0 cái/ngày",
         "dsx": "+400c · DSX-29FEB-202612-037 · Cần về: 2027-01-02 (Chưa hẹn ngày)"
-      }
-    ],
-    "urgent_0_3d": [
+      },
       {
         "parent_code": "A632",
         "variant_code": "A632BENHFREESIZE",
         "variant_label": "A632BeNhFreesize (Be nhạt · Freesize)",
+        "proposal": "Bơm thêm +30c vào Đợt #50 (30 -> 60) / 5 ngày (tốc độ 17.7 cái/ngày, đang về 525, hẹn giao 2026-12-27, không mở thêm đợt trùng)",
+        "shelf": "Kệ còn -1c (0.0 ngày) · Đang Fake 30c",
+        "hot": "Top#10 | 17.7 cái/ngày",
+        "dsx": "+525c · DSX-29FEB-202612-038, DSX-29FEB-202612-021 · Cần về: 2026-12-30 (Chưa hẹn ngày)"
+      }
+    ],
+    "urgent_0_3d": [
+      {
+        "parent_code": "A611",
+        "variant_code": "A611KE-FREESIZE",
+        "variant_label": "A611Ke-Freesize (Kem · Freesize)",
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
-        "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 17.7 cái/ngày, đang về 525, nhu cầu ~270c)",
+        "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 10.3 cái/ngày, đang về 300, nhu cầu ~160c)",
         "shelf": "Kệ còn 0c (0.0 ngày) · Đang Fake 0c",
-        "dsx": "+525c · DSX-29FEB-202612-038, DSX-29FEB-202612-021 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
-        "hot": "Top#10 | 17.7 cái/ngày"
+        "dsx": "+300c · DSX-29FEB-202612-041 · Cần về: 2027-01-04 (Chưa hẹn ngày)",
+        "hot": "Top#11 | 10.3 cái/ngày"
       },
       {
         "parent_code": "A621",
@@ -171,9 +190,19 @@
         "variant_label": "A621Xam (Xám)",
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 9.3 cái/ngày, đang về 200, nhu cầu ~140c)",
-        "shelf": "Kệ còn 10c (1.1 ngày) · Đang Fake 0c",
+        "shelf": "Kệ còn 9c (1.0 ngày) · Đang Fake 0c",
         "dsx": "+200c · DSX-29FEB-202612-032 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "hot": "Top#2 1🔥 Bán chạy | 9.3 cái/ngày"
+      },
+      {
+        "parent_code": "A634",
+        "variant_code": "A634BEFREESIZE",
+        "variant_label": "A634BeFreesize (Be · Freesize)",
+        "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
+        "proposal": "Đề xuất +30 cái / 7 ngày (tốc độ 10.7 cái/ngày, đang về 346, hẹn giao 2026-12-19, nhu cầu ~80c)",
+        "shelf": "Kệ còn 12c (1.1 ngày) · Đang Fake 0c",
+        "dsx": "+346c · DSX-29FEB-202612-022, DSX-29FEB-202612-006 · Hẹn về: 2026-12-19",
+        "hot": "Top#15 | 10.7 cái/ngày"
       },
       {
         "parent_code": "Q81",
@@ -181,7 +210,7 @@
         "variant_label": "Q81BeM (Be · M)",
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 6.0 cái/ngày, đang về 40, nhu cầu ~90c)",
-        "shelf": "Kệ còn 8c (1.3 ngày) · Đang Fake 0c",
+        "shelf": "Kệ còn 7c (1.2 ngày) · Đang Fake 0c",
         "dsx": "+40c · DSX-29FEB-202612-012 · Cần về: 2026-12-20 (Chưa hẹn ngày)",
         "hot": "Top#22 1🔥 | 6.0 cái/ngày"
       },
@@ -191,19 +220,9 @@
         "variant_label": "A626GhDa (Ghi đậm)",
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 19.3 cái/ngày, đang về 251, nhu cầu ~290c)",
-        "shelf": "Kệ còn 29c (1.5 ngày) · Đang Fake 0c",
+        "shelf": "Kệ còn 27c (1.4 ngày) · Đang Fake 0c",
         "dsx": "+250c · DSX-29FEB-202612-030 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "hot": "Top#12 | 19.3 cái/ngày"
-      },
-      {
-        "parent_code": "A634",
-        "variant_code": "A634BEFREESIZE",
-        "variant_label": "A634BeFreesize (Be · Freesize)",
-        "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
-        "proposal": "Đề xuất +30 cái / 7 ngày (tốc độ 10.7 cái/ngày, đang về 346, hẹn giao 2026-12-19, nhu cầu ~80c)",
-        "shelf": "Kệ còn 16c (1.5 ngày) · Đang Fake 0c",
-        "dsx": "+346c · DSX-29FEB-202612-022, DSX-29FEB-202612-006 · Hẹn về: 2026-12-19",
-        "hot": "Top#15 | 10.7 cái/ngày"
       },
       {
         "parent_code": "A591",
@@ -211,7 +230,7 @@
         "variant_label": "A591BeFreesize (Be · Freesize)",
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 15.0 cái/ngày, đang về 200, nhu cầu ~230c)",
-        "shelf": "Kệ còn 29c (1.9 ngày) · Đang Fake 0c",
+        "shelf": "Kệ còn 25c (1.7 ngày) · Đang Fake 0c",
         "dsx": "+200c · DSX-29FEB-202612-036, DSX-29FEB-202612-031 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "hot": "Top#1 4🔥 Bán chạy | 15.0 cái/ngày"
       },
@@ -221,7 +240,7 @@
         "variant_label": "A591GhDaXL (Ghi đậm · XL)",
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "proposal": "Đề xuất +30 cái / 7 ngày (tốc độ 18.3 cái/ngày, đang về 302, hẹn giao 2026-12-16, nhu cầu ~130c)",
-        "shelf": "Kệ còn 37c (2.0 ngày) · Đang Fake 0c",
+        "shelf": "Kệ còn 33c (1.8 ngày) · Đang Fake 0c",
         "dsx": "+300c · DSX-29FEB-202612-036, DSX-29FEB-202612-031 · Hẹn về: 2026-12-16",
         "hot": "Top#1 4🔥 Bán chạy | 18.3 cái/ngày"
       },
@@ -231,9 +250,19 @@
         "variant_label": "A617TrFreesize (Trắng · Freesize)",
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 6.6 cái/ngày, đang về 342, nhu cầu ~100c)",
-        "shelf": "Kệ còn 15c (2.3 ngày) · Đang Fake 0c",
+        "shelf": "Kệ còn 16c (2.4 ngày) · Đang Fake 0c",
         "dsx": "+270c · DSX-29FEB-202612-026, DSX-29FEB-202612-004 · Cần về: 2026-12-14 (Chưa hẹn ngày)",
-        "hot": "Top#17 | 6.6 cái/ngày"
+        "hot": "Top#18 | 6.6 cái/ngày"
+      },
+      {
+        "parent_code": "A636",
+        "variant_code": "A636XAMDAFREESIZE",
+        "variant_label": "A636XamDaFreesize (Xám đậm · Freesize)",
+        "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
+        "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 6.3 cái/ngày, đang về 234, nhu cầu ~100c)",
+        "shelf": "Kệ còn 16c (2.5 ngày) · Đang Fake 0c",
+        "dsx": "+225c · DSX-29FEB-202612-023 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
+        "hot": "Top#16 | 6.3 cái/ngày"
       },
       {
         "parent_code": "A591",
@@ -241,7 +270,7 @@
         "variant_label": "A591KeXL (Kem · XL)",
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 27.0 cái/ngày, đang về 250, nhu cầu ~410c)",
-        "shelf": "Kệ còn 74c (2.7 ngày) · Đang Fake 0c",
+        "shelf": "Kệ còn 73c (2.7 ngày) · Đang Fake 0c",
         "dsx": "+250c · DSX-29FEB-202612-036 · Cần về: 2027-01-02 (Chưa hẹn ngày)",
         "hot": "Top#1 4🔥 Bán chạy | 27.0 cái/ngày"
       },
@@ -251,17 +280,17 @@
         "variant_label": "A591BeXL (Be · XL)",
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 8.3 cái/ngày, đang về 50, nhu cầu ~130c)",
-        "shelf": "Kệ còn 23c (2.8 ngày) · Đang Fake 0c",
+        "shelf": "Kệ còn 25c (3.0 ngày) · Đang Fake 0c",
         "dsx": "+50c · DSX-29FEB-202612-036 · Cần về: 2027-01-02 (Chưa hẹn ngày)",
         "hot": "Top#1 4🔥 Bán chạy | 8.3 cái/ngày"
       }
     ]
   },
   "urgent_stockout_zero": {
-    "updated_at": "2026-12-23T09:15:06+07:00",
+    "updated_at": "2026-12-23T14:15:06+07:00",
     "parents_zero_count": 2,
-    "variants_zero_count": 15,
-    "total_count": 17,
+    "variants_zero_count": 14,
+    "total_count": 16,
     "items": [
       {
         "key": "P:A612",
@@ -300,25 +329,13 @@
         "incoming": 0
       },
       {
-        "key": "V:A632BENHFREESIZE",
-        "level": "variant",
-        "code": "A632BeNhFreesize",
-        "parent_code": "A632",
-        "variant_code": "A632BeNhFreesize",
-        "name": "Áo thun len lông thỏ dài tay lệch vai phối cách điệu cúc - A632 - Be nhạt - Freesize",
-        "real_avail": 0,
-        "rate": 17.67,
-        "qty_7d": 287,
-        "incoming": 460
-      },
-      {
         "key": "V:A623DE",
         "level": "variant",
         "code": "A623De",
         "parent_code": "A623",
         "variant_code": "A623De",
         "name": "Áo khoác nỉ 2 da cổ dựng cách điệu họa tiết Napoleon - A623 - Đen",
-        "real_avail": -2,
+        "real_avail": 0,
         "rate": 11.0,
         "qty_7d": 476,
         "incoming": 0
@@ -333,7 +350,7 @@
         "real_avail": 0,
         "rate": 10.29,
         "qty_7d": 238,
-        "incoming": 0
+        "incoming": 300
       },
       {
         "key": "V:A620KAKIFREESIZE",
@@ -342,7 +359,7 @@
         "parent_code": "A620",
         "variant_code": "A620KakiFreesize",
         "name": "Áo khoác kaki mềm 2 lớp cổ sen dáng lửng - A620 - Kaki - Freesize",
-        "real_avail": 0,
+        "real_avail": -3,
         "rate": 7.57,
         "qty_7d": 157,
         "incoming": 0
@@ -526,195 +543,221 @@
         "A629",
         "A629TrKe (Trắng Kem)",
         "Top#8 2🔥 | 20.0 cái/ngày",
-        "Kệ còn -24c (0.0 ngày) · Đang Fake 30c",
+        "Kệ còn -26c (0.0 ngày) · Đang Fake 30c",
         "+160c · DSX-29FEB-202612-028 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "Bơm thêm +30c vào Đợt #45 (30 -> 60) / 15 ngày (tốc độ 20.0 cái/ngày, đang về 160, hẹn giao 2027-01-05, không mở thêm đợt trùng)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Bơm thêm kho fake",
         "A629",
         "A629BeKaki (Be kaki)",
         "Top#8 2🔥 | 28.7 cái/ngày",
-        "Kệ còn -103c (0.0 ngày) · Đang Fake 120c",
+        "Kệ còn -109c (0.0 ngày) · Đang Fake 120c",
         "+450c · DSX-29FEB-202612-028, DSX-29FEB-202612-011 · Cần về: 2026-12-20 (Chưa hẹn ngày)",
         "Bơm thêm +30c vào Đợt #26 (120 -> 150) / 15 ngày (tốc độ 28.7 cái/ngày, đang về 450, hẹn giao 2026-12-22, không mở thêm đợt trùng)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Bơm thêm kho fake",
         "A591",
         "A591Ke (Kem · Freesize)",
         "Top#1 4🔥 Bán chạy | 68.3 cái/ngày",
-        "Kệ còn -5c (0.0 ngày) · Đang Fake 50c",
+        "Kệ còn -6c (0.0 ngày) · Đang Fake 50c",
         "+800c · DSX-29FEB-202612-036, DSX-29FEB-202612-034 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "Bơm thêm +30c vào Đợt #49 (50 -> 80) / 15 ngày (tốc độ 68.3 cái/ngày, đang về 800, hẹn giao 2027-01-05, không mở thêm đợt trùng)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Bơm thêm kho fake",
         "A627",
         "A627NaDaFreesize (Nâu đậm · Freesize)",
         "Top#14 | 15.3 cái/ngày",
-        "Kệ còn -73c (0.0 ngày) · Đang Fake 90c",
+        "Kệ còn -76c (0.0 ngày) · Đang Fake 90c",
         "+360c · DSX-29FEB-202612-029, DSX-29FEB-202612-024 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
         "Bơm thêm +30c vào Đợt #36 (90 -> 120) / 15 ngày (tốc độ 15.3 cái/ngày, đang về 390, hẹn giao 2026-12-30, không mở thêm đợt trùng)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Bơm thêm kho fake",
         "A597",
         "A597KeXaTh (Kẻ xanh than)",
         "Top#7 Bán chạy | 32.0 cái/ngày",
-        "Kệ còn -13c (0.0 ngày) · Đang Fake 50c",
+        "Kệ còn -20c (0.0 ngày) · Đang Fake 50c",
         "+400c · DSX-29FEB-202612-037 · Cần về: 2027-01-02 (Chưa hẹn ngày)",
         "Bơm thêm +30c vào Đợt #48 (50 -> 80) / 15 ngày (tốc độ 32.0 cái/ngày, đang về 400, hẹn giao 2027-01-05, không mở thêm đợt trùng)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
-        "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
+        "🔴 Bơm thêm kho fake",
         "A632",
         "A632BeNhFreesize (Be nhạt · Freesize)",
         "Top#10 | 17.7 cái/ngày",
-        "Kệ còn 0c (0.0 ngày) · Đang Fake 0c",
+        "Kệ còn -1c (0.0 ngày) · Đang Fake 30c",
         "+525c · DSX-29FEB-202612-038, DSX-29FEB-202612-021 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
-        "Đề xuất +30 cái / 15 ngày (tốc độ 17.7 cái/ngày, đang về 525, nhu cầu ~270c)",
+        "Bơm thêm +30c vào Đợt #50 (30 -> 60) / 5 ngày (tốc độ 17.7 cái/ngày, đang về 525, hẹn giao 2026-12-27, không mở thêm đợt trùng)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
+      ],
+      [
+        "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
+        "A611",
+        "A611Ke-Freesize (Kem · Freesize)",
+        "Top#11 | 10.3 cái/ngày",
+        "Kệ còn 0c (0.0 ngày) · Đang Fake 0c",
+        "+300c · DSX-29FEB-202612-041 · Cần về: 2027-01-04 (Chưa hẹn ngày)",
+        "Đề xuất +30 cái / 15 ngày (tốc độ 10.3 cái/ngày, đang về 300, nhu cầu ~160c)",
+        false,
+        false,
+        "",
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "A621",
         "A621Xam (Xám)",
         "Top#2 1🔥 Bán chạy | 9.3 cái/ngày",
-        "Kệ còn 10c (1.1 ngày) · Đang Fake 0c",
+        "Kệ còn 9c (1.0 ngày) · Đang Fake 0c",
         "+200c · DSX-29FEB-202612-032 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "Đề xuất +30 cái / 15 ngày (tốc độ 9.3 cái/ngày, đang về 200, nhu cầu ~140c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
-      ],
-      [
-        "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
-        "Q81",
-        "Q81BeM (Be · M)",
-        "Top#22 1🔥 | 6.0 cái/ngày",
-        "Kệ còn 8c (1.3 ngày) · Đang Fake 0c",
-        "+40c · DSX-29FEB-202612-012 · Cần về: 2026-12-20 (Chưa hẹn ngày)",
-        "Đề xuất +30 cái / 15 ngày (tốc độ 6.0 cái/ngày, đang về 40, nhu cầu ~90c)",
-        false,
-        false,
-        "",
-        "2026-12-23T09:15:06+07:00"
-      ],
-      [
-        "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
-        "A626",
-        "A626GhDa (Ghi đậm)",
-        "Top#12 | 19.3 cái/ngày",
-        "Kệ còn 29c (1.5 ngày) · Đang Fake 0c",
-        "+250c · DSX-29FEB-202612-030 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
-        "Đề xuất +30 cái / 15 ngày (tốc độ 19.3 cái/ngày, đang về 251, nhu cầu ~290c)",
-        false,
-        false,
-        "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "A634",
         "A634BeFreesize (Be · Freesize)",
         "Top#15 | 10.7 cái/ngày",
-        "Kệ còn 16c (1.5 ngày) · Đang Fake 0c",
+        "Kệ còn 12c (1.1 ngày) · Đang Fake 0c",
         "+346c · DSX-29FEB-202612-022, DSX-29FEB-202612-006 · Hẹn về: 2026-12-19",
         "Đề xuất +30 cái / 7 ngày (tốc độ 10.7 cái/ngày, đang về 346, hẹn giao 2026-12-19, nhu cầu ~80c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
+      ],
+      [
+        "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
+        "Q81",
+        "Q81BeM (Be · M)",
+        "Top#22 1🔥 | 6.0 cái/ngày",
+        "Kệ còn 7c (1.2 ngày) · Đang Fake 0c",
+        "+40c · DSX-29FEB-202612-012 · Cần về: 2026-12-20 (Chưa hẹn ngày)",
+        "Đề xuất +30 cái / 15 ngày (tốc độ 6.0 cái/ngày, đang về 40, nhu cầu ~90c)",
+        false,
+        false,
+        "",
+        "2026-12-23T14:15:06+07:00"
+      ],
+      [
+        "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
+        "A626",
+        "A626GhDa (Ghi đậm)",
+        "Top#12 | 19.3 cái/ngày",
+        "Kệ còn 27c (1.4 ngày) · Đang Fake 0c",
+        "+250c · DSX-29FEB-202612-030 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
+        "Đề xuất +30 cái / 15 ngày (tốc độ 19.3 cái/ngày, đang về 251, nhu cầu ~290c)",
+        false,
+        false,
+        "",
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "A591",
         "A591BeFreesize (Be · Freesize)",
         "Top#1 4🔥 Bán chạy | 15.0 cái/ngày",
-        "Kệ còn 29c (1.9 ngày) · Đang Fake 0c",
+        "Kệ còn 25c (1.7 ngày) · Đang Fake 0c",
         "+200c · DSX-29FEB-202612-036, DSX-29FEB-202612-031 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "Đề xuất +30 cái / 15 ngày (tốc độ 15.0 cái/ngày, đang về 200, nhu cầu ~230c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "A591",
         "A591GhDaXL (Ghi đậm · XL)",
         "Top#1 4🔥 Bán chạy | 18.3 cái/ngày",
-        "Kệ còn 37c (2.0 ngày) · Đang Fake 0c",
+        "Kệ còn 33c (1.8 ngày) · Đang Fake 0c",
         "+300c · DSX-29FEB-202612-036, DSX-29FEB-202612-031 · Hẹn về: 2026-12-16",
         "Đề xuất +30 cái / 7 ngày (tốc độ 18.3 cái/ngày, đang về 302, hẹn giao 2026-12-16, nhu cầu ~130c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "A617",
         "A617TrFreesize (Trắng · Freesize)",
-        "Top#17 | 6.6 cái/ngày",
-        "Kệ còn 15c (2.3 ngày) · Đang Fake 0c",
+        "Top#18 | 6.6 cái/ngày",
+        "Kệ còn 16c (2.4 ngày) · Đang Fake 0c",
         "+270c · DSX-29FEB-202612-026, DSX-29FEB-202612-004 · Cần về: 2026-12-14 (Chưa hẹn ngày)",
         "Đề xuất +30 cái / 15 ngày (tốc độ 6.6 cái/ngày, đang về 342, nhu cầu ~100c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
+      ],
+      [
+        "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
+        "A636",
+        "A636XamDaFreesize (Xám đậm · Freesize)",
+        "Top#16 | 6.3 cái/ngày",
+        "Kệ còn 16c (2.5 ngày) · Đang Fake 0c",
+        "+225c · DSX-29FEB-202612-023 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
+        "Đề xuất +30 cái / 15 ngày (tốc độ 6.3 cái/ngày, đang về 234, nhu cầu ~100c)",
+        false,
+        false,
+        "",
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "A591",
         "A591KeXL (Kem · XL)",
         "Top#1 4🔥 Bán chạy | 27.0 cái/ngày",
-        "Kệ còn 74c (2.7 ngày) · Đang Fake 0c",
+        "Kệ còn 73c (2.7 ngày) · Đang Fake 0c",
         "+250c · DSX-29FEB-202612-036 · Cần về: 2027-01-02 (Chưa hẹn ngày)",
         "Đề xuất +30 cái / 15 ngày (tốc độ 27.0 cái/ngày, đang về 250, nhu cầu ~410c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "A591",
         "A591BeXL (Be · XL)",
         "Top#1 4🔥 Bán chạy | 8.3 cái/ngày",
-        "Kệ còn 23c (2.8 ngày) · Đang Fake 0c",
+        "Kệ còn 25c (3.0 ngày) · Đang Fake 0c",
         "+50c · DSX-29FEB-202612-036 · Cần về: 2027-01-02 (Chưa hẹn ngày)",
         "Đề xuất +30 cái / 15 ngày (tốc độ 8.3 cái/ngày, đang về 50, nhu cầu ~130c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Cần bật Fake mới",
@@ -727,20 +770,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
-      ],
-      [
-        "🟠 Cần bật Fake mới",
-        "A636",
-        "A636XamDaFreesize (Xám đậm · Freesize)",
-        "Top#16 | 6.3 cái/ngày",
-        "Kệ còn 20c (3.2 ngày) · Đang Fake 0c",
-        "+225c · DSX-29FEB-202612-023 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
-        "Đề xuất +30 cái / 15 ngày (tốc độ 6.3 cái/ngày, đang về 234, nhu cầu ~100c)",
-        false,
-        false,
-        "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Cần bật Fake mới",
@@ -753,85 +783,85 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Cần bật Fake mới",
         "A636",
         "A636DoDoFreesize (Đỏ đô · Freesize)",
         "Top#16 | 5.6 cái/ngày",
-        "Kệ còn 21c (3.8 ngày) · Đang Fake 0c",
+        "Kệ còn 20c (3.6 ngày) · Đang Fake 0c",
         "+230c · DSX-29FEB-202612-023 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
         "Đề xuất +30 cái / 15 ngày (tốc độ 5.6 cái/ngày, đang về 230, nhu cầu ~90c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Cần bật Fake mới",
         "A632",
         "A632BeNhXL (Be nhạt · XL)",
         "Top#10 | 4.0 cái/ngày",
-        "Kệ còn 16c (4.0 ngày) · Đang Fake 0c",
+        "Kệ còn 17c (4.2 ngày) · Đang Fake 0c",
         "+150c · DSX-29FEB-202612-038, DSX-29FEB-202612-021 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
         "Đề xuất +30 cái / 15 ngày (tốc độ 4.0 cái/ngày, đang về 180, nhu cầu ~60c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Cần bật Fake mới",
         "A596",
         "A596VaXL (Vàng · XL)",
         "Top#4 Bán chạy | 8.6 cái/ngày",
-        "Kệ còn 42c (4.9 ngày) · Đang Fake 0c",
+        "Kệ còn 40c (4.7 ngày) · Đang Fake 0c",
         "+82c · DSX-29FEB-202612-002 · Cần về: 2026-12-14 (Chưa hẹn ngày)",
         "Đề xuất +30 cái / 15 ngày (tốc độ 8.6 cái/ngày, đang về 82, nhu cầu ~130c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Cần bật Fake mới",
         "A594",
         "A594Tr (Trắng)",
         "Top#3 Bán chạy | 24.4 cái/ngày",
-        "Kệ còn 126c (5.2 ngày) · Đang Fake 0c",
+        "Kệ còn 120c (4.9 ngày) · Đang Fake 0c",
         "+363c · DSX-29FEB-202612-003 · Cần về: 2026-12-14 (Chưa hẹn ngày)",
         "Đề xuất +30 cái / 15 ngày (tốc độ 24.4 cái/ngày, đang về 513, nhu cầu ~370c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Cần bật Fake mới",
         "A597",
         "A597KeDo (Kẻ đỏ)",
         "Top#7 Bán chạy | 28.4 cái/ngày",
-        "Kệ còn 158c (5.6 ngày) · Đang Fake 0c",
+        "Kệ còn 157c (5.5 ngày) · Đang Fake 0c",
         "+250c · DSX-29FEB-202612-037 · Cần về: 2027-01-02 (Chưa hẹn ngày)",
         "Đề xuất +30 cái / 15 ngày (tốc độ 28.4 cái/ngày, đang về 250, nhu cầu ~430c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Cần bật Fake mới",
         "A630",
         "A630KeFreesize (Kem · Freesize)",
         "Top#21 1🔥 | 12.7 cái/ngày",
-        "Kệ còn 86c (6.8 ngày) · Đang Fake 0c",
+        "Kệ còn 84c (6.6 ngày) · Đang Fake 0c",
         "+160c · DSX-29FEB-202612-027 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "Đề xuất +30 cái / 15 ngày (tốc độ 12.7 cái/ngày, đang về 160, nhu cầu ~200c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Cần bật Fake mới",
@@ -844,46 +874,72 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Cần bật Fake mới",
         "A621",
         "A621GhDa (Ghi đậm)",
         "Top#2 1🔥 Bán chạy | 56.7 cái/ngày",
-        "Kệ còn 469c (8.3 ngày) · Đang Fake 0c",
+        "Kệ còn 467c (8.2 ngày) · Đang Fake 0c",
         "+300c · DSX-29FEB-202612-032 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "Đề xuất +30 cái / 15 ngày (tốc độ 56.7 cái/ngày, đang về 300, nhu cầu ~860c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Cần bật Fake mới",
         "A596",
         "A596XaBaHa (Xanh bạc hà · Freesize)",
         "Top#4 Bán chạy | 20.3 cái/ngày",
-        "Kệ còn 185c (9.1 ngày) · Đang Fake 0c",
+        "Kệ còn 181c (8.9 ngày) · Đang Fake 0c",
         "+40c · DSX-29FEB-202612-002 · Cần về: 2026-12-14 (Chưa hẹn ngày)",
         "Đề xuất +30 cái / 15 ngày (tốc độ 20.3 cái/ngày, đang về 139, nhu cầu ~310c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Cần bật Fake mới",
         "A632",
         "A632NaDaFreesize (Nâu đậm · Freesize)",
         "Top#10 | 5.0 cái/ngày",
-        "Kệ còn 49c (9.8 ngày) · Đang Fake 0c",
+        "Kệ còn 46c (9.2 ngày) · Đang Fake 0c",
         "+175c · DSX-29FEB-202612-021 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
         "Đề xuất +30 cái / 15 ngày (tốc độ 5.0 cái/ngày, đang về 175, nhu cầu ~80c)",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
+      ],
+      [
+        "🟠 Cần bật Fake mới",
+        "A611",
+        "A611Ke-XL (Kem · XL)",
+        "Top#11 | 8.7 cái/ngày",
+        "Kệ còn 80c (9.2 ngày) · Đang Fake 0c",
+        "+100c · DSX-29FEB-202612-041 · Cần về: 2027-01-04 (Chưa hẹn ngày)",
+        "Đề xuất +30 cái / 15 ngày (tốc độ 8.7 cái/ngày, đang về 100, nhu cầu ~140c)",
+        false,
+        false,
+        "",
+        "2026-12-23T14:15:06+07:00"
+      ],
+      [
+        "🟠 Cần bật Fake mới",
+        "A582",
+        "A582TrFreesize (Trắng · Freesize)",
+        "Top#6 Bán chạy | 66.0 cái/ngày",
+        "Kệ còn 655c (9.9 ngày) · Đang Fake 0c",
+        "+700c · DSX-29FEB-202612-035 · Cần về: 2027-01-02 (Chưa hẹn ngày)",
+        "Đề xuất +30 cái / 15 ngày (tốc độ 66.0 cái/ngày, đang về 727, nhu cầu ~990c)",
+        false,
+        false,
+        "",
+        "2026-12-23T14:15:06+07:00"
       ]
     ],
     "Cần Gọi Xưởng": [
@@ -891,7 +947,7 @@
         "🔴 Gọi xưởng ngay (Chưa đơn)",
         "A509",
         "A509De(kệ 5c, bán 1.7/ngày)",
-        "Top#53 | 1.7 cái/ngày (7 ngày: 5c)",
+        "Top#54 | 1.7 cái/ngày (7 ngày: 5c)",
         "Kệ 5c + Đơn xưởng 0c = 5c",
         "2.9 ngày / 31 ngày",
         "Đặt xưởng +50c · FS ~30c (68%) · XL ~20c (32%) · Giao ~24 ngày",
@@ -899,189 +955,189 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Gọi xưởng ngay (Chưa đơn)",
         "A623",
-        "A623Ke(kệ 0c, bán 58.0/ngày); A623De(kệ -2c, bán 11.0/ngày); A623Na(kệ 24c, bán 17.0/ngày)",
-        "Top#5 4🔥 | 95.3 cái/ngày (7 ngày: 484c)",
-        "Kệ 396c + Đơn xưởng 0c = 396c",
-        "4.2 ngày / 31 ngày",
+        "A623Ke(kệ 0c, bán 58.0/ngày); A623De(kệ 0c, bán 11.0/ngày); A623Na(kệ 21c, bán 17.0/ngày)",
+        "Top#5 4🔥 | 95.3 cái/ngày (7 ngày: 496c)",
+        "Kệ 394c + Đơn xưởng 0c = 394c",
+        "4.1 ngày / 31 ngày",
         "Đặt xưởng +2600c · FS ~1780c (68%) · XL ~820c (32%) · Giao ~24 ngày",
         "",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Gọi xưởng ngay (Chưa đơn)",
         "A622",
-        "A622BeFreesize(kệ 131c, bán 22.0/ngày); A622KakiFreesize(kệ 129c, bán 18.4/ngày); A622BeXL(kệ 82c, bán 9.0/ngày)",
-        "Top#9 1🔥 | 58.0 cái/ngày (7 ngày: 296c)",
-        "Kệ 772c + Đơn xưởng 0c = 772c",
-        "13.3 ngày / 35 ngày",
+        "A622BeFreesize(kệ 122c, bán 22.0/ngày); A622KakiFreesize(kệ 125c, bán 18.4/ngày); A622BeXL(kệ 80c, bán 9.0/ngày)",
+        "Top#9 1🔥 | 58.0 cái/ngày (7 ngày: 318c)",
+        "Kệ 755c + Đơn xưởng 0c = 755c",
+        "13.0 ngày / 35 ngày",
         "Đặt xưởng +1300c · FS ~870c (67%) · XL ~430c (33%) · Giao ~31 ngày",
         "",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Gọi xưởng ngay (Chưa đơn)",
         "A595",
-        "A595KeDo(kệ 100c, bán 16.0/ngày)",
-        "Top#18 | 22.0 cái/ngày (7 ngày: 118c)",
-        "Kệ 321c + Đơn xưởng 0c = 321c",
-        "14.6 ngày / 35 ngày",
-        "Đặt xưởng +450c · FS ~330c (72%) · XL ~120c (28%) · Giao ~28 ngày",
+        "A595KeDo(kệ 95c, bán 16.0/ngày)",
+        "Top#17 | 22.0 cái/ngày (7 ngày: 128c)",
+        "Kệ 316c + Đơn xưởng 0c = 316c",
+        "14.4 ngày / 35 ngày",
+        "Đặt xưởng +500c · FS ~360c (72%) · XL ~140c (28%) · Giao ~28 ngày",
         "",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Gọi xưởng ngay (Chưa đơn)",
         "A620",
-        "A620KakiFreesize(kệ 0c, bán 7.6/ngày); A620KakiXL(kệ 71c, bán 9.7/ngày)",
-        "Top#13 | 30.0 cái/ngày (7 ngày: 157c)",
-        "Kệ 602c + Đơn xưởng 0c = 602c",
-        "20.1 ngày / 35 ngày",
+        "A620KakiFreesize(kệ -3c, bán 7.6/ngày); A620KakiXL(kệ 72c, bán 9.7/ngày)",
+        "Top#13 | 30.0 cái/ngày (7 ngày: 167c)",
+        "Kệ 600c + Đơn xưởng 0c = 600c",
+        "20.0 ngày / 35 ngày",
         "Đặt xưởng +450c · FS ~300c (67%) · XL ~150c (33%) · Giao ~31 ngày",
         "",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
-      ],
-      [
-        "🔴 Gọi xưởng ngay (Chưa đơn)",
-        "A611",
-        "A611Ke-Freesize(kệ 0c, bán 10.3/ngày); A611Ke-XL(kệ 83c, bán 8.7/ngày); A611Tr-Freesize(kệ 70c, bán 6.0/ngày)",
-        "Top#11 | 42.1 cái/ngày (7 ngày: 242c)",
-        "Kệ 904c + Đơn xưởng 0c = 904c",
-        "21.5 ngày / 35 ngày",
-        "Đặt xưởng +200c · FS ~130c (65%) · XL ~70c (35%) · Giao ~33 ngày",
-        "",
-        false,
-        false,
-        "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Gọi xưởng ngay (Chưa đơn)",
         "A589",
         "A589",
-        "Top#26 1🔥 | 10.7 cái/ngày (7 ngày: 52c)",
-        "Kệ 321c + Đơn xưởng 0c = 321c",
-        "30.0 ngày / 35 ngày",
+        "Top#24 1🔥 | 10.7 cái/ngày (7 ngày: 57c)",
+        "Kệ 316c + Đơn xưởng 0c = 316c",
+        "29.5 ngày / 35 ngày",
         "Đặt xưởng +60c · FS ~40c (71%) · XL ~20c (29%) · Giao ~34 ngày",
         "⚠️ Chậm bán · Xem xét Ngừng SX",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Có đơn xưởng vẫn thiếu",
         "A629",
-        "A629BeKaki(kệ -103c, bán 28.7/ngày); A629TrKe(kệ -24c, bán 20.0/ngày)",
-        "Top#8 2🔥 | 51.0 cái/ngày (7 ngày: 315c)",
-        "Kệ -52c + Đơn xưởng 610c = 610c",
+        "A629BeKaki(kệ -109c, bán 28.7/ngày); A629TrKe(kệ -26c, bán 20.0/ngày)",
+        "Top#8 2🔥 | 51.0 cái/ngày (7 ngày: 334c)",
+        "Kệ -61c + Đơn xưởng 610c = 610c",
         "12.0 ngày / 35 ngày",
         "Đặt xưởng +1200c · FS ~800c (67%) · XL ~400c (33%) · Giao ~31 ngày · Đơn: DSX-29FEB-202612-028, DSX-29FEB-202612-011 · Cần về: 2026-12-20",
         "⚠️ Chậm bán · Xem xét Ngừng SX",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Có đơn xưởng vẫn thiếu",
         "A621",
-        "A621Xam(kệ 10c, bán 9.3/ngày); A621NaDa(kệ 23c, bán 5.9/ngày); A621De(kệ 37c, bán 6.7/ngày)",
-        "Top#2 1🔥 Bán chạy | 161.6 cái/ngày (7 ngày: 874c)",
-        "Kệ 1478c + Đơn xưởng 500c = 1978c",
+        "A621Xam(kệ 9c, bán 9.3/ngày); A621NaDa(kệ 23c, bán 5.9/ngày); A621De(kệ 37c, bán 6.7/ngày)",
+        "Top#2 1🔥 Bán chạy | 161.6 cái/ngày (7 ngày: 908c)",
+        "Kệ 1471c + Đơn xưởng 500c = 1971c",
         "12.2 ngày / 35 ngày",
         "Đặt xưởng +3700c · FS ~2630c (71%) · XL ~1070c (29%) · Giao ~34 ngày · Đơn: DSX-29FEB-202612-032 · Cần về: 2026-12-31",
         "🔥 Bán chạy",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Có đơn xưởng vẫn thiếu",
         "A591",
-        "A591Ke(kệ -5c, bán 68.3/ngày); A591DoBurXL(kệ 0c, bán 0.3/ngày); A591DeXL(kệ 5c, bán 3.3/ngày)",
-        "Top#1 4🔥 Bán chạy | 184.6 cái/ngày (7 ngày: 1039c)",
-        "Kệ 494c + Đơn xưởng 2352c = 2846c",
+        "A591Ke(kệ -6c, bán 68.3/ngày); A591DoBurXL(kệ 0c, bán 0.3/ngày); A591DeXL(kệ 5c, bán 3.3/ngày)",
+        "Top#1 4🔥 Bán chạy | 184.6 cái/ngày (7 ngày: 1066c)",
+        "Kệ 482c + Đơn xưởng 2352c = 2834c",
         "15.4 ngày / 35 ngày",
         "Đặt xưởng +3650c · FS ~2650c (73%) · XL ~1000c (27%) · Giao ~34 ngày · Đơn: DSX-29FEB-202612-036, DSX-29FEB-202612-034 · Cần về: 2026-12-31",
         "🔥 Bán chạy",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Có đơn xưởng vẫn thiếu",
         "A597",
-        "A597KeXaTh(kệ -13c, bán 32.0/ngày); A597KeDo(kệ 158c, bán 28.4/ngày)",
-        "Top#7 Bán chạy | 67.4 cái/ngày (7 ngày: 425c)",
-        "Kệ 452c + Đơn xưởng 650c = 1102c",
-        "16.4 ngày / 35 ngày",
+        "A597KeXaTh(kệ -20c, bán 32.0/ngày); A597KeDo(kệ 157c, bán 28.4/ngày)",
+        "Top#7 Bán chạy | 67.4 cái/ngày (7 ngày: 439c)",
+        "Kệ 444c + Đơn xưởng 650c = 1094c",
+        "16.2 ngày / 35 ngày",
         "Đặt xưởng +1300c · FS ~940c (72%) · XL ~360c (28%) · Giao ~28 ngày · Đơn: DSX-29FEB-202612-037 · Cần về: 2027-01-02",
         "🔥 Bán chạy",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Có đơn xưởng vẫn thiếu",
         "A596",
-        "A596VaXL(kệ 42c, bán 8.6/ngày); A596HoXL(kệ 57c, bán 7.0/ngày); A596XaBaHa(kệ 185c, bán 20.3/ngày)",
-        "Top#4 Bán chạy | 101.9 cái/ngày (7 ngày: 577c)",
-        "Kệ 1422c + Đơn xưởng 419c = 1841c",
-        "18.1 ngày / 35 ngày",
+        "A596VaXL(kệ 40c, bán 8.6/ngày); A596HoXL(kệ 57c, bán 7.0/ngày); A596XaBaHa(kệ 181c, bán 20.3/ngày)",
+        "Top#4 Bán chạy | 101.9 cái/ngày (7 ngày: 606c)",
+        "Kệ 1406c + Đơn xưởng 419c = 1825c",
+        "17.9 ngày / 35 ngày",
         "Đặt xưởng +1750c · FS ~1270c (72%) · XL ~480c (28%) · Giao ~28 ngày · Đơn: DSX-29FEB-202612-002 · Cần về: 2026-12-14",
         "🔥 Bán chạy",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Có đơn xưởng vẫn thiếu",
         "A626",
-        "A626GhDa(kệ 29c, bán 19.3/ngày)",
-        "Top#12 | 36.9 cái/ngày (7 ngày: 213c)",
-        "Kệ 417c + Đơn xưởng 251c = 668c",
-        "18.1 ngày / 35 ngày",
+        "A626GhDa(kệ 27c, bán 19.3/ngày)",
+        "Top#12 | 36.9 cái/ngày (7 ngày: 220c)",
+        "Kệ 414c + Đơn xưởng 251c = 665c",
+        "18.0 ngày / 35 ngày",
         "Đặt xưởng +650c · FS ~460c (71%) · XL ~190c (29%) · Giao ~34 ngày · Đơn: DSX-29FEB-202612-030 · Cần về: 2026-12-31",
         "",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟠 Có đơn xưởng vẫn thiếu",
         "A594",
-        "A594DeXL(kệ 0c, bán 2.3/ngày); A594Ho(kệ 21c, bán 6.3/ngày); A594Tr(kệ 126c, bán 24.4/ngày)",
-        "Top#3 Bán chạy | 111.1 cái/ngày (7 ngày: 664c)",
-        "Kệ 2033c + Đơn xưởng 631c = 2664c",
-        "24.0 ngày / 31 ngày",
+        "A594DeXL(kệ 0c, bán 2.3/ngày); A594Ho(kệ 19c, bán 6.3/ngày); A594Tr(kệ 120c, bán 24.4/ngày)",
+        "Top#3 Bán chạy | 111.1 cái/ngày (7 ngày: 695c)",
+        "Kệ 2021c + Đơn xưởng 631c = 2652c",
+        "23.9 ngày / 31 ngày",
         "Đặt xưởng +800c · FS ~610c (76%) · XL ~190c (24%) · Giao ~24 ngày · Đơn: DSX-29FEB-202612-003 · Cần về: 2026-12-14",
         "🔥 Bán chạy",
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
+      ],
+      [
+        "🟠 Có đơn xưởng vẫn thiếu",
+        "A611",
+        "A611Ke-Freesize(kệ 0c, bán 10.3/ngày); A611Ke-XL(kệ 80c, bán 8.7/ngày); A611Tr-Freesize(kệ 70c, bán 6.0/ngày)",
+        "Top#11 | 42.1 cái/ngày (7 ngày: 249c)",
+        "Kệ 900c + Đơn xưởng 400c = 1300c",
+        "30.9 ngày / 35 ngày",
+        "Đặt xưởng +200c · FS ~130c (65%) · XL ~70c (35%) · Giao ~33 ngày · Đơn: DSX-29FEB-202612-041 · Cần về: 2027-01-04",
+        "",
+        false,
+        false,
+        "",
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟡 Thiếu màu / size lẻ",
@@ -1095,7 +1151,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1109,7 +1165,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1123,7 +1179,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1137,7 +1193,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1151,7 +1207,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1165,7 +1221,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1179,7 +1235,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1193,7 +1249,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1207,7 +1263,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1221,7 +1277,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1235,7 +1291,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1249,7 +1305,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1263,7 +1319,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1277,7 +1333,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1291,7 +1347,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1305,7 +1361,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟡 Đơn xưởng đang chờ hẹn về",
@@ -1319,7 +1375,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟡 Đơn xưởng đang chờ hẹn về",
@@ -1333,7 +1389,21 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
+      ],
+      [
+        "🟡 Đơn xưởng đang chờ hẹn về",
+        "DSX-29FEB-202612-041 (A611)",
+        "A611Ke-Freesize×300, A611Ke-XL×100",
+        "Ưu tiên: Gấp",
+        "Đặt 400c · Đã may 0c · Đã giao 0c (Chờ 400c)",
+        "Chưa quá hạn",
+        "Cần về: 2027-01-04 · Chưa có ngày hẹn",
+        "Hỏi bộ phận sản xuất ngày hàng về",
+        false,
+        false,
+        "",
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1347,7 +1417,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1361,7 +1431,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1375,7 +1445,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1389,7 +1459,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1403,7 +1473,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🔴 Đơn xưởng chưa có ngày hẹn",
@@ -1417,7 +1487,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟡 Đơn xưởng đang chờ hẹn về",
@@ -1431,7 +1501,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟡 Đơn xưởng đang chờ hẹn về",
@@ -1445,7 +1515,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟡 Đơn xưởng đang chờ hẹn về",
@@ -1459,7 +1529,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟡 Đơn xưởng đang chờ hẹn về",
@@ -1473,7 +1543,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟡 Đơn xưởng đang chờ hẹn về",
@@ -1487,7 +1557,7 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
       ],
       [
         "🟡 Đơn xưởng đang chờ hẹn về",
@@ -1501,140 +1571,146 @@
         false,
         false,
         "",
-        "2026-12-23T09:15:06+07:00"
+        "2026-12-23T14:15:06+07:00"
+      ],
+      [
+        "🟡 Đơn xưởng đang chờ hẹn về",
+        "DSX-29FEB-202612-042 (A647)",
+        "A647Ke×100, A647Ho×100, A647XaMi×100",
+        "Ưu tiên: Bình thường",
+        "Đặt 300c · Đã may 0c · Đã giao 0c (Chờ 300c)",
+        "Chưa quá hạn",
+        "Cần về: 2027-01-07 · Chưa có ngày hẹn",
+        "Hỏi bộ phận sản xuất ngày hàng về",
+        false,
+        false,
+        "",
+        "2026-12-23T14:15:06+07:00"
+      ],
+      [
+        "🟡 Đơn xưởng đang chờ hẹn về",
+        "DSX-29FEB-202612-043 (A648)",
+        "A648KekebeFreesize×100, A648KekebeXL×50, A648KeXaReFreesize×100, A648KeXaReXL×50",
+        "Ưu tiên: Bình thường",
+        "Đặt 300c · Đã may 0c · Đã giao 0c (Chờ 300c)",
+        "Chưa quá hạn",
+        "Cần về: 2027-01-07 · Chưa có ngày hẹn",
+        "Hỏi bộ phận sản xuất ngày hàng về",
+        false,
+        false,
+        "",
+        "2026-12-23T14:15:06+07:00"
+      ],
+      [
+        "🟡 Đơn xưởng đang chờ hẹn về",
+        "DSX-29FEB-202612-044 (A649)",
+        "A649KeXaThFreesize×100, A649KeXaThXL×50, A649KeXaNhFreesize×100, A649KeXaNhXL×50",
+        "Ưu tiên: Bình thường",
+        "Đặt 450c · Đã may 0c · Đã giao 0c (Chờ 450c)",
+        "Chưa quá hạn",
+        "Cần về: 2027-01-07 · Chưa có ngày hẹn",
+        "Hỏi bộ phận sản xuất ngày hàng về",
+        false,
+        false,
+        "",
+        "2026-12-23T14:15:06+07:00"
       ]
     ],
     "Đang Mở & Lỗi Đỏ": [
       [
         "🔴 Lỗi Đỏ",
         "A591",
-        "Đợt #49 · A591Ke (Đang Fake 50c, Kệ 45c, Giữ đơn 26c)",
+        "Đợt #49 · A591Ke (Đang Fake 50c, Kệ 44c, Giữ đơn 26c)",
         "2027-01-05 (còn 13 ngày)",
-        "Đặt trước BẬT (15 ngày) · Nhãn đúng",
+        "Không tìm thấy trên Shopee",
         "A591Ke: 15 ngày",
         "Không dính khuyến mãi",
-        "A591 (A591GhDaXL, tồn DKV 37): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
+        "A591: không tìm thấy sản phẩm trên Shopee Seller. ; A591 (A591Ke, tồn DKV 44): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591GhDa, tồn DKV 118): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591KeXL, tồn DKV 73): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591GhDaXL, tồn DKV 33): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591BeFreesize, tồn DKV 25): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591BeXL, tồn DKV 25): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591XamFreesize, tồn DKV 55): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591DeXL, tồn DKV 5): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591XamXL, tồn DKV 20): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591DeFreesize, tồn DKV 31): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591DoBur, tồn DKV 103): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
         "Đang bán bình thường",
         ""
       ],
       [
         "🔴 Lỗi Đỏ",
         "A597",
-        "Đợt #48 · A597KeXaTh (Đang Fake 50c, Kệ 37c, Giữ đơn 19c)",
+        "Đợt #48 · A597KeXaTh (Đang Fake 50c, Kệ 30c, Giữ đơn 27c)",
         "2027-01-05 (còn 13 ngày)",
-        "Đặt trước BẬT (15 ngày) · Nhãn đúng",
+        "Không tìm thấy trên Shopee",
         "A597KeXaTh: 15 ngày",
-        "Đang dính khuyến mãi Shopee",
-        "A597 (Shopee 46006983272): đang dính khuyến mãi Shopee ngoài giá ngày!",
+        "Không dính khuyến mãi",
+        "A597: không tìm thấy sản phẩm trên Shopee Seller. ; A597 (A597KeXaTh, tồn DKV 30): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A597 (A597KeDo, tồn DKV 157): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A597 (A597KeXaDu, tồn DKV 307): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
         "Đang bán bình thường",
         ""
       ],
       [
         "🔴 Lỗi Đỏ",
         "A627",
-        "Đợt #42 · A627DeFreesize (Đang Fake 20c, Kệ 17c, Giữ đơn 7c)\nĐợt #41 · A627NaDaXL (Đang Fake 20c, Kệ 17c, Giữ đơn 6c)\nĐợt #36 · A627NaDaFreesize (Đang Fake 90c, Kệ 17c, Giữ đơn 73c)",
+        "Đợt #42 · A627DeFreesize (Đang Fake 20c, Kệ 18c, Giữ đơn 7c)\nĐợt #41 · A627NaDaXL (Đang Fake 20c, Kệ 17c, Giữ đơn 6c)\nĐợt #36 · A627NaDaFreesize (Đang Fake 90c, Kệ 14c, Giữ đơn 76c)",
         "2027-01-04 (còn 12 ngày)\n2027-01-03 (còn 11 ngày)\n2026-12-30 (còn 7 ngày)",
-        "Đặt trước BẬT (15 ngày) · Lệch nhãn (2)",
+        "Không tìm thấy trên Shopee",
         "A627NaDaFreesize: 15 ngày, A627NaDaXL: 15 ngày, A627DeFreesize: 15 ngày",
         "Không dính khuyến mãi",
-        "A627: Màu 'Nâu đậm(XL Sẵn Hàng)' đang fake kho nhưng vẫn gắn nhãn sẵn hàng — nên bỏ về 'Nâu đậm'. ; A627: Màu 'Đen (Sẵn Hàng)' có size sẵn ['XL'] và size fake ['Freesize'] — cần ghi chú dạng 'Đen (XL Sẵn Hàng)'.",
+        "A627: không tìm thấy sản phẩm trên Shopee Seller. ; A627 (A627NaDaFreesize, tồn DKV 14): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A627 (A627NaDaXL, tồn DKV 17): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A627 (A627DeFreesize, tồn DKV 18): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A627 (A627DeXL, tồn DKV 35): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
         "Đang bán bình thường",
         ""
       ],
       [
         "🔴 Lỗi Đỏ",
         "A629",
-        "Đợt #45 · A629TrKe (Đang Fake 30c, Kệ 7c, Giữ đơn 23c)\nĐợt #26 · A629BeKaki (Đang Fake 120c, Kệ 17c, Giữ đơn 100c)",
+        "Đợt #45 · A629TrKe (Đang Fake 30c, Kệ 4c, Giữ đơn 30c)\nĐợt #26 · A629BeKaki (Đang Fake 120c, Kệ 11c, Giữ đơn 106c)",
         "2027-01-05 (còn 13 ngày)\n2026-12-22 (còn -1 ngày)",
-        "Đặt trước BẬT (15 ngày) · Lệch nhãn (1)",
+        "Không tìm thấy trên Shopee",
         "A629BeKaki: 15 ngày, A629TrKe: 15 ngày",
         "Không dính khuyến mãi",
-        "A629 (A629BeKaki): quá ngày hàng về 2026-12-22 (1 ngày)! ; A629: Màu 'Trắng kem (Sẵn Hàng)' đang fake kho nhưng vẫn gắn nhãn sẵn hàng — nên bỏ về 'Trắng kem'.",
+        "A629 (A629BeKaki): quá ngày hàng về 2026-12-22 (1 ngày)! ; A629: không tìm thấy sản phẩm trên Shopee Seller. ; A629 (A629BeKaki, tồn DKV 11): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A629 (A629TrKe, tồn DKV 4): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A629 (A629De, tồn DKV 74): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
         "Đang bán bình thường",
         ""
       ],
       [
         "🔴 Lỗi Đỏ",
         "A632",
-        "Đợt #44 · A632XamNhXL (Đang Fake 30c, Kệ 26c, Giữ đơn 6c)",
-        "2027-01-05 (còn 13 ngày)",
-        "Đặt trước TẮT (2 ngày) · Lệch nhãn (3)",
-        "A632XamNhXL: 5 ngày",
-        "Flash Sale (1 khung) | Đang dính khuyến mãi Shopee",
-        "A632 (Shopee 48971501785): đang mở fake kho nhưng Hàng Đặt Trước Shopee đang TẮT! ; A632 (Shopee 48971501785): ĐANG DÍNH 1 khung Flash Sale của Shop — cần gỡ ngay! ; A632 (Shopee 48971501785): đang dính khuyến mãi Shopee ngoài giá ngày! ; A632: Màu 'Xám nhạt' có size sẵn ['Freesize'] và size fake ['XL'] — cần ghi chú dạng 'Xám nhạt (Freesize)'. ; A632: Màu 'Nâu đậm' đang có sẵn hàng (tồn 10) nhưng thiếu nhãn 'Nâu đậm (Sẵn Hàng)'. ; A632: Màu 'Be nhạt' đang có sẵn hàng (tồn 4) nhưng thiếu nhãn 'Be nhạt (Sẵn Hàng)'. ; A632 (A632XamNhXL trên TikTok): pre_order_status=1, pre_order_ship_day=5 (cần bật 15 ngày)!",
+        "Đợt #50 · A632BeNhFreesize (Đang Fake 30c, Kệ 29c, Giữ đơn 8c)\nĐợt #44 · A632XamNhXL (Đang Fake 30c, Kệ 26c, Giữ đơn 7c)",
+        "2026-12-27 (còn 4 ngày)\n2027-01-05 (còn 13 ngày)",
+        "Không tìm thấy trên Shopee",
+        "A632XamNhXL: 5 ngày, A632BeNhFreesize: 5 ngày",
+        "Không dính khuyến mãi",
+        "A632: không tìm thấy sản phẩm trên Shopee Seller. ; A632 (A632BeNhFreesize trên TikTok): pre_order_status=1, pre_order_ship_day=5 (cần bật 15 ngày)! ; A632 (A632XamNhXL trên TikTok): pre_order_status=1, pre_order_ship_day=5 (cần bật 15 ngày)! ; A632 (A632XamNhFreesize, tồn DKV 54): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632BeNhFreesize, tồn DKV 29): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632NaDaFreesize, tồn DKV 46): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632XamNhXL, tồn DKV 26): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632BeNhXL, tồn DKV 17): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632NaDaXL, tồn DKV 46): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
         "Đang bán bình thường",
         ""
       ],
       [
-        "🟡 Cảnh Báo",
+        "🔴 Lỗi Đỏ",
         "A634",
         "Đợt #39 · A634BeXL (Đang Fake 30c, Kệ 18c, Giữ đơn 13c)",
         "2026-12-31 (còn 8 ngày)",
-        "Đặt trước BẬT (15 ngày) · Nhãn đúng",
-        "A634BeFreesize: 15 ngày, A634BeXL: 15 ngày",
+        "Không tìm thấy trên Shopee",
+        "A634BeXL: 15 ngày",
         "Không dính khuyến mãi",
-        "A634 (A634BeFreesize trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày).",
+        "A634: không tìm thấy sản phẩm trên Shopee Seller. ; A634 (A634BeFreesize, tồn DKV 12): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A634 (A634XamDaFreesize, tồn DKV 55): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A634 (A634BeXL, tồn DKV 18): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A634 (A634XamDaXL, tồn DKV 24): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
         "Đang bán bình thường",
         ""
       ],
       [
         "🔴 Lỗi Đỏ",
         "A636",
-        "Đợt #43 · A636BeFreesize (Đang Fake 30c, Kệ 37c, Giữ đơn 0c)\nĐợt #28 · A636DoDoXL (Đang Fake 9c, Kệ 18c, Giữ đơn 0c)",
+        "Đợt #43 · A636BeFreesize (Đang Fake 30c, Kệ 37c, Giữ đơn 0c)\nĐợt #28 · A636DoDoXL (Đang Fake 9c, Kệ 17c, Giữ đơn 1c)",
         "2027-01-04 (còn 12 ngày)\n2026-12-26 (còn 3 ngày)",
-        "Đặt trước BẬT (15 ngày) · Lệch nhãn (3)",
+        "Không tìm thấy trên Shopee",
         "A636XamDaFreesize: 15 ngày, A636XamDaXL: 15 ngày, A636DoDoFreesize: 15 ngày",
         "Không dính khuyến mãi",
-        "A636: Màu 'Xám đậm' đang có sẵn hàng (tồn 45) nhưng thiếu nhãn 'Xám đậm (Sẵn Hàng)'. ; A636: Màu 'Đỏ đô' có size sẵn ['Freesize'] và size fake ['XL'] — cần ghi chú dạng 'Đỏ đô (Freesize Sẵn)'. ; A636: Màu 'Be(Sẵn Hàng)' có size sẵn ['XL'] và size fake ['Freesize'] — cần ghi chú dạng 'Be (XL Sẵn Hàng)'. ; A636 (A636XamDaFreesize trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày). ; A636 (A636XamDaXL trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày).",
+        "A636: không tìm thấy sản phẩm trên Shopee Seller. ; A636 (A636XamDaFreesize, tồn DKV 16): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636DoDoFreesize, tồn DKV 20): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636DoDoXL, tồn DKV 17): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636XamDaXL, tồn DKV 25): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636BeXL, tồn DKV 16): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636BeFreesize, tồn DKV 37): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636XamDaFreesize trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày). ; A636 (A636XamDaXL trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày).",
         "Đang bán bình thường",
         ""
       ],
       [
         "🔴 Lỗi Đỏ",
         "Q81",
-        "Đợt #47 · Q81BeL (Đang Fake 20c, Kệ 22c, Giữ đơn 0c)\nĐợt #46 · Q81BeS (Đang Fake 20c, Kệ 16c, Giữ đơn 4c)",
+        "Đợt #47 · Q81BeL (Đang Fake 20c, Kệ 23c, Giữ đơn 0c)\nĐợt #46 · Q81BeS (Đang Fake 20c, Kệ 15c, Giữ đơn 5c)",
         "2027-01-05 (còn 13 ngày)\n2027-01-05 (còn 13 ngày)",
-        "Đặt trước BẬT (15 ngày) · Lệch nhãn (3)",
+        "Không tìm thấy trên Shopee",
         "Q81BeS: 15 ngày, Q81BeL: 15 ngày",
         "Không dính khuyến mãi",
-        "Q81: Màu 'Be' có size sẵn ['M'] và size fake ['S', 'L'] — cần ghi chú dạng 'Be (M Sẵn Hàng)'. ; Q81: Màu 'Đen' đang có sẵn hàng (tồn 80) nhưng thiếu nhãn 'Đen (Sẵn Hàng)'. ; Q81: Màu 'Trắng' đang có sẵn hàng (tồn 195) nhưng thiếu nhãn 'Trắng (Sẵn Hàng)'.",
+        "Q81: không tìm thấy sản phẩm trên Shopee Seller. ; Q81 (Q81BeM, tồn DKV 7): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81BeS, tồn DKV 15): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81BeL, tồn DKV 23): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81DeS, tồn DKV 27): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81DeM, tồn DKV 37): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81DeL, tồn DKV 16): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81TrS, tồn DKV 69): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81TrL, tồn DKV 41): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81TrM, tồn DKV 85): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
         "Đang bán bình thường",
-        ""
-      ],
-      [
-        "🟡 Cảnh Báo",
-        "A589",
-        "- (Không có đợt Fake mở)",
-        "-",
-        "Đặt trước TẮT · Còn '(sẵn)' cũ: [Xám đậm, Nâu đậm(Sẵn Hàng), Be]",
-        "-",
-        "-",
-        "Shopee mã 42377353292: gỡ chữ '(sẵn)' cũ trên phân loại",
-        "Đã đóng Fake — cần gỡ nhãn (sẵn)",
-        ""
-      ],
-      [
-        "🟡 Cảnh Báo",
-        "CV67",
-        "- (Không có đợt Fake mở)",
-        "-",
-        "Đặt trước TẮT · Còn '(sẵn)' cũ: [Trắng (sẵn), Kem]",
-        "-",
-        "-",
-        "Shopee mã 28433818922: gỡ chữ '(sẵn)' cũ trên phân loại",
-        "⛔ Ngừng SX — gỡ nhãn (sẵn)",
-        ""
-      ],
-      [
-        "🟡 Cảnh Báo",
-        "A583",
-        "- (Không có đợt Fake mở)",
-        "-",
-        "Đặt trước TẮT · Còn '(sẵn)' cũ: [Nâu nhạt- sẵn, Nâu đậm- sẵn, Kem-sẵn, Xám- sẵn, Trắng- sẵn]",
-        "-",
-        "-",
-        "Shopee mã 47702923588: gỡ chữ '(sẵn)' cũ trên phân loại",
-        "⛔ Ngừng SX — gỡ nhãn (sẵn)",
         ""
       ]
     ],
@@ -1742,7 +1818,7 @@
         "variant_label": "A629TrKe (Trắng Kem)",
         "hot": "Top#8 2🔥 | 20.0 cái/ngày",
         "rate": 20.0,
-        "shelf": "Kệ còn -24c (0.0 ngày) · Đang Fake 30c",
+        "shelf": "Kệ còn -26c (0.0 ngày) · Đang Fake 30c",
         "shelf_days": 0.0,
         "dsx": "+160c · DSX-29FEB-202612-028 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "proposal": "Bơm thêm +30c vào Đợt #45 (30 -> 60) / 15 ngày (tốc độ 20.0 cái/ngày, đang về 160, hẹn giao 2027-01-05, không mở thêm đợt trùng)",
@@ -1750,7 +1826,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30",
@@ -1766,7 +1842,7 @@
         "variant_label": "A629BeKaki (Be kaki)",
         "hot": "Top#8 2🔥 | 28.7 cái/ngày",
         "rate": 28.7,
-        "shelf": "Kệ còn -103c (0.0 ngày) · Đang Fake 120c",
+        "shelf": "Kệ còn -109c (0.0 ngày) · Đang Fake 120c",
         "shelf_days": 0.0,
         "dsx": "+450c · DSX-29FEB-202612-028, DSX-29FEB-202612-011 · Cần về: 2026-12-20 (Chưa hẹn ngày)",
         "proposal": "Bơm thêm +30c vào Đợt #26 (120 -> 150) / 15 ngày (tốc độ 28.7 cái/ngày, đang về 450, hẹn giao 2026-12-22, không mở thêm đợt trùng)",
@@ -1774,7 +1850,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30",
@@ -1790,7 +1866,7 @@
         "variant_label": "A591Ke (Kem · Freesize)",
         "hot": "Top#1 4🔥 Bán chạy | 68.3 cái/ngày",
         "rate": 68.3,
-        "shelf": "Kệ còn -5c (0.0 ngày) · Đang Fake 50c",
+        "shelf": "Kệ còn -6c (0.0 ngày) · Đang Fake 50c",
         "shelf_days": 0.0,
         "dsx": "+800c · DSX-29FEB-202612-036, DSX-29FEB-202612-034 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "proposal": "Bơm thêm +30c vào Đợt #49 (50 -> 80) / 15 ngày (tốc độ 68.3 cái/ngày, đang về 800, hẹn giao 2027-01-05, không mở thêm đợt trùng)",
@@ -1798,7 +1874,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30",
@@ -1814,7 +1890,7 @@
         "variant_label": "A627NaDaFreesize (Nâu đậm · Freesize)",
         "hot": "Top#14 | 15.3 cái/ngày",
         "rate": 15.3,
-        "shelf": "Kệ còn -73c (0.0 ngày) · Đang Fake 90c",
+        "shelf": "Kệ còn -76c (0.0 ngày) · Đang Fake 90c",
         "shelf_days": 0.0,
         "dsx": "+360c · DSX-29FEB-202612-029, DSX-29FEB-202612-024 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
         "proposal": "Bơm thêm +30c vào Đợt #36 (90 -> 120) / 15 ngày (tốc độ 15.3 cái/ngày, đang về 390, hẹn giao 2026-12-30, không mở thêm đợt trùng)",
@@ -1822,7 +1898,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30"
@@ -1837,7 +1913,7 @@
         "variant_label": "A597KeXaTh (Kẻ xanh than)",
         "hot": "Top#7 Bán chạy | 32.0 cái/ngày",
         "rate": 32.0,
-        "shelf": "Kệ còn -13c (0.0 ngày) · Đang Fake 50c",
+        "shelf": "Kệ còn -20c (0.0 ngày) · Đang Fake 50c",
         "shelf_days": 0.0,
         "dsx": "+400c · DSX-29FEB-202612-037 · Cần về: 2027-01-02 (Chưa hẹn ngày)",
         "proposal": "Bơm thêm +30c vào Đợt #48 (50 -> 80) / 15 ngày (tốc độ 32.0 cái/ngày, đang về 400, hẹn giao 2027-01-05, không mở thêm đợt trùng)",
@@ -1845,7 +1921,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "topup_30",
@@ -1855,21 +1931,44 @@
       {
         "id": "tab1:A632BENHFREESIZE",
         "row_index": 5,
-        "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
+        "group": "🔴 Bơm thêm kho fake",
         "parent_code": "A632",
         "variant_code": "A632BENHFREESIZE",
         "variant_label": "A632BeNhFreesize (Be nhạt · Freesize)",
         "hot": "Top#10 | 17.7 cái/ngày",
         "rate": 17.7,
-        "shelf": "Kệ còn 0c (0.0 ngày) · Đang Fake 0c",
+        "shelf": "Kệ còn -1c (0.0 ngày) · Đang Fake 30c",
         "shelf_days": 0.0,
         "dsx": "+525c · DSX-29FEB-202612-038, DSX-29FEB-202612-021 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
-        "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 17.7 cái/ngày, đang về 525, nhu cầu ~270c)",
+        "proposal": "Bơm thêm +30c vào Đợt #50 (30 -> 60) / 5 ngày (tốc độ 17.7 cái/ngày, đang về 525, hẹn giao 2026-12-27, không mở thêm đợt trùng)",
         "dkv_hint": "",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
+        "chips": [
+          "urgent_0_3d",
+          "topup_30"
+        ]
+      },
+      {
+        "id": "tab1:A611KE-FREESIZE",
+        "row_index": 6,
+        "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
+        "parent_code": "A611",
+        "variant_code": "A611KE-FREESIZE",
+        "variant_label": "A611Ke-Freesize (Kem · Freesize)",
+        "hot": "Top#11 | 10.3 cái/ngày",
+        "rate": 10.3,
+        "shelf": "Kệ còn 0c (0.0 ngày) · Đang Fake 0c",
+        "shelf_days": 0.0,
+        "dsx": "+300c · DSX-29FEB-202612-041 · Cần về: 2027-01-04 (Chưa hẹn ngày)",
+        "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 10.3 cái/ngày, đang về 300, nhu cầu ~160c)",
+        "dkv_hint": "",
+        "handled_fake": false,
+        "stopped_variant": false,
+        "note": "",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open"
@@ -1877,22 +1976,22 @@
       },
       {
         "id": "tab1:A621XAM",
-        "row_index": 6,
+        "row_index": 7,
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "parent_code": "A621",
         "variant_code": "A621XAM",
         "variant_label": "A621Xam (Xám)",
         "hot": "Top#2 1🔥 Bán chạy | 9.3 cái/ngày",
         "rate": 9.3,
-        "shelf": "Kệ còn 10c (1.1 ngày) · Đang Fake 0c",
-        "shelf_days": 1.1,
+        "shelf": "Kệ còn 9c (1.0 ngày) · Đang Fake 0c",
+        "shelf_days": 1.0,
         "dsx": "+200c · DSX-29FEB-202612-032 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 9.3 cái/ngày, đang về 200, nhu cầu ~140c)",
         "dkv_hint": "🔥 Bán chạy",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open",
@@ -1900,23 +1999,46 @@
         ]
       },
       {
+        "id": "tab1:A634BEFREESIZE",
+        "row_index": 8,
+        "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
+        "parent_code": "A634",
+        "variant_code": "A634BEFREESIZE",
+        "variant_label": "A634BeFreesize (Be · Freesize)",
+        "hot": "Top#15 | 10.7 cái/ngày",
+        "rate": 10.7,
+        "shelf": "Kệ còn 12c (1.1 ngày) · Đang Fake 0c",
+        "shelf_days": 1.1,
+        "dsx": "+346c · DSX-29FEB-202612-022, DSX-29FEB-202612-006 · Hẹn về: 2026-12-19",
+        "proposal": "Đề xuất +30 cái / 7 ngày (tốc độ 10.7 cái/ngày, đang về 346, hẹn giao 2026-12-19, nhu cầu ~80c)",
+        "dkv_hint": "",
+        "handled_fake": false,
+        "stopped_variant": false,
+        "note": "",
+        "updated_at": "2026-12-23T14:15:06+07:00",
+        "chips": [
+          "urgent_0_3d",
+          "new_open"
+        ]
+      },
+      {
         "id": "tab1:Q81BEM",
-        "row_index": 7,
+        "row_index": 9,
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "parent_code": "Q81",
         "variant_code": "Q81BEM",
         "variant_label": "Q81BeM (Be · M)",
         "hot": "Top#22 1🔥 | 6.0 cái/ngày",
         "rate": 6.0,
-        "shelf": "Kệ còn 8c (1.3 ngày) · Đang Fake 0c",
-        "shelf_days": 1.3,
+        "shelf": "Kệ còn 7c (1.2 ngày) · Đang Fake 0c",
+        "shelf_days": 1.2,
         "dsx": "+40c · DSX-29FEB-202612-012 · Cần về: 2026-12-20 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 6.0 cái/ngày, đang về 40, nhu cầu ~90c)",
         "dkv_hint": "🧹 Xả tồn · Xem xét Ngừng SX",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open",
@@ -1925,45 +2047,22 @@
       },
       {
         "id": "tab1:A626GHDA",
-        "row_index": 8,
+        "row_index": 10,
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "parent_code": "A626",
         "variant_code": "A626GHDA",
         "variant_label": "A626GhDa (Ghi đậm)",
         "hot": "Top#12 | 19.3 cái/ngày",
         "rate": 19.3,
-        "shelf": "Kệ còn 29c (1.5 ngày) · Đang Fake 0c",
-        "shelf_days": 1.5,
+        "shelf": "Kệ còn 27c (1.4 ngày) · Đang Fake 0c",
+        "shelf_days": 1.4,
         "dsx": "+250c · DSX-29FEB-202612-030 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 19.3 cái/ngày, đang về 251, nhu cầu ~290c)",
         "dkv_hint": "",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
-        "chips": [
-          "urgent_0_3d",
-          "new_open"
-        ]
-      },
-      {
-        "id": "tab1:A634BEFREESIZE",
-        "row_index": 9,
-        "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
-        "parent_code": "A634",
-        "variant_code": "A634BEFREESIZE",
-        "variant_label": "A634BeFreesize (Be · Freesize)",
-        "hot": "Top#15 | 10.7 cái/ngày",
-        "rate": 10.7,
-        "shelf": "Kệ còn 16c (1.5 ngày) · Đang Fake 0c",
-        "shelf_days": 1.5,
-        "dsx": "+346c · DSX-29FEB-202612-022, DSX-29FEB-202612-006 · Hẹn về: 2026-12-19",
-        "proposal": "Đề xuất +30 cái / 7 ngày (tốc độ 10.7 cái/ngày, đang về 346, hẹn giao 2026-12-19, nhu cầu ~80c)",
-        "dkv_hint": "",
-        "handled_fake": false,
-        "stopped_variant": false,
-        "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open"
@@ -1971,22 +2070,22 @@
       },
       {
         "id": "tab1:A591BEFREESIZE",
-        "row_index": 10,
+        "row_index": 11,
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "parent_code": "A591",
         "variant_code": "A591BEFREESIZE",
         "variant_label": "A591BeFreesize (Be · Freesize)",
         "hot": "Top#1 4🔥 Bán chạy | 15.0 cái/ngày",
         "rate": 15.0,
-        "shelf": "Kệ còn 29c (1.9 ngày) · Đang Fake 0c",
-        "shelf_days": 1.9,
+        "shelf": "Kệ còn 25c (1.7 ngày) · Đang Fake 0c",
+        "shelf_days": 1.7,
         "dsx": "+200c · DSX-29FEB-202612-036, DSX-29FEB-202612-031 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 15.0 cái/ngày, đang về 200, nhu cầu ~230c)",
         "dkv_hint": "🔥 Bán chạy",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open",
@@ -1995,22 +2094,22 @@
       },
       {
         "id": "tab1:A591GHDAXL",
-        "row_index": 11,
+        "row_index": 12,
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "parent_code": "A591",
         "variant_code": "A591GHDAXL",
         "variant_label": "A591GhDaXL (Ghi đậm · XL)",
         "hot": "Top#1 4🔥 Bán chạy | 18.3 cái/ngày",
         "rate": 18.3,
-        "shelf": "Kệ còn 37c (2.0 ngày) · Đang Fake 0c",
-        "shelf_days": 2.0,
+        "shelf": "Kệ còn 33c (1.8 ngày) · Đang Fake 0c",
+        "shelf_days": 1.8,
         "dsx": "+300c · DSX-29FEB-202612-036, DSX-29FEB-202612-031 · Hẹn về: 2026-12-16",
         "proposal": "Đề xuất +30 cái / 7 ngày (tốc độ 18.3 cái/ngày, đang về 302, hẹn giao 2026-12-16, nhu cầu ~130c)",
         "dkv_hint": "🔥 Bán chạy",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open",
@@ -2019,22 +2118,45 @@
       },
       {
         "id": "tab1:A617TRFREESIZE",
-        "row_index": 12,
+        "row_index": 13,
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "parent_code": "A617",
         "variant_code": "A617TRFREESIZE",
         "variant_label": "A617TrFreesize (Trắng · Freesize)",
-        "hot": "Top#17 | 6.6 cái/ngày",
+        "hot": "Top#18 | 6.6 cái/ngày",
         "rate": 6.6,
-        "shelf": "Kệ còn 15c (2.3 ngày) · Đang Fake 0c",
-        "shelf_days": 2.3,
+        "shelf": "Kệ còn 16c (2.4 ngày) · Đang Fake 0c",
+        "shelf_days": 2.4,
         "dsx": "+270c · DSX-29FEB-202612-026, DSX-29FEB-202612-004 · Cần về: 2026-12-14 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 6.6 cái/ngày, đang về 342, nhu cầu ~100c)",
         "dkv_hint": "",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
+        "chips": [
+          "urgent_0_3d",
+          "new_open"
+        ]
+      },
+      {
+        "id": "tab1:A636XAMDAFREESIZE",
+        "row_index": 14,
+        "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
+        "parent_code": "A636",
+        "variant_code": "A636XAMDAFREESIZE",
+        "variant_label": "A636XamDaFreesize (Xám đậm · Freesize)",
+        "hot": "Top#16 | 6.3 cái/ngày",
+        "rate": 6.3,
+        "shelf": "Kệ còn 16c (2.5 ngày) · Đang Fake 0c",
+        "shelf_days": 2.5,
+        "dsx": "+225c · DSX-29FEB-202612-023 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
+        "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 6.3 cái/ngày, đang về 234, nhu cầu ~100c)",
+        "dkv_hint": "",
+        "handled_fake": false,
+        "stopped_variant": false,
+        "note": "",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open"
@@ -2042,14 +2164,14 @@
       },
       {
         "id": "tab1:A591KEXL",
-        "row_index": 13,
+        "row_index": 15,
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "parent_code": "A591",
         "variant_code": "A591KEXL",
         "variant_label": "A591KeXL (Kem · XL)",
         "hot": "Top#1 4🔥 Bán chạy | 27.0 cái/ngày",
         "rate": 27.0,
-        "shelf": "Kệ còn 74c (2.7 ngày) · Đang Fake 0c",
+        "shelf": "Kệ còn 73c (2.7 ngày) · Đang Fake 0c",
         "shelf_days": 2.7,
         "dsx": "+250c · DSX-29FEB-202612-036 · Cần về: 2027-01-02 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 27.0 cái/ngày, đang về 250, nhu cầu ~410c)",
@@ -2057,7 +2179,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open",
@@ -2066,22 +2188,22 @@
       },
       {
         "id": "tab1:A591BEXL",
-        "row_index": 14,
+        "row_index": 16,
         "group": "🔴 Cần bật Fake mới (Cháy kệ 0–3 ngày)",
         "parent_code": "A591",
         "variant_code": "A591BEXL",
         "variant_label": "A591BeXL (Be · XL)",
         "hot": "Top#1 4🔥 Bán chạy | 8.3 cái/ngày",
         "rate": 8.3,
-        "shelf": "Kệ còn 23c (2.8 ngày) · Đang Fake 0c",
-        "shelf_days": 2.8,
+        "shelf": "Kệ còn 25c (3.0 ngày) · Đang Fake 0c",
+        "shelf_days": 3.0,
         "dsx": "+50c · DSX-29FEB-202612-036 · Cần về: 2027-01-02 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 8.3 cái/ngày, đang về 50, nhu cầu ~130c)",
         "dkv_hint": "🔥 Bán chạy",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "new_open",
@@ -2090,7 +2212,7 @@
       },
       {
         "id": "tab1:A632XAMNHFREESIZE",
-        "row_index": 15,
+        "row_index": 17,
         "group": "🟠 Cần bật Fake mới",
         "parent_code": "A632",
         "variant_code": "A632XAMNHFREESIZE",
@@ -2105,36 +2227,14 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
-        "chips": [
-          "new_open"
-        ]
-      },
-      {
-        "id": "tab1:A636XAMDAFREESIZE",
-        "row_index": 16,
-        "group": "🟠 Cần bật Fake mới",
-        "parent_code": "A636",
-        "variant_code": "A636XAMDAFREESIZE",
-        "variant_label": "A636XamDaFreesize (Xám đậm · Freesize)",
-        "hot": "Top#16 | 6.3 cái/ngày",
-        "rate": 6.3,
-        "shelf": "Kệ còn 20c (3.2 ngày) · Đang Fake 0c",
-        "shelf_days": 3.2,
-        "dsx": "+225c · DSX-29FEB-202612-023 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
-        "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 6.3 cái/ngày, đang về 234, nhu cầu ~100c)",
-        "dkv_hint": "",
-        "handled_fake": false,
-        "stopped_variant": false,
-        "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "new_open"
         ]
       },
       {
         "id": "tab1:A591GHDA",
-        "row_index": 17,
+        "row_index": 18,
         "group": "🟠 Cần bật Fake mới",
         "parent_code": "A591",
         "variant_code": "A591GHDA",
@@ -2149,7 +2249,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "new_open",
           "hero"
@@ -2157,66 +2257,66 @@
       },
       {
         "id": "tab1:A636DODOFREESIZE",
-        "row_index": 18,
+        "row_index": 19,
         "group": "🟠 Cần bật Fake mới",
         "parent_code": "A636",
         "variant_code": "A636DODOFREESIZE",
         "variant_label": "A636DoDoFreesize (Đỏ đô · Freesize)",
         "hot": "Top#16 | 5.6 cái/ngày",
         "rate": 5.6,
-        "shelf": "Kệ còn 21c (3.8 ngày) · Đang Fake 0c",
-        "shelf_days": 3.8,
+        "shelf": "Kệ còn 20c (3.6 ngày) · Đang Fake 0c",
+        "shelf_days": 3.6,
         "dsx": "+230c · DSX-29FEB-202612-023 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 5.6 cái/ngày, đang về 230, nhu cầu ~90c)",
         "dkv_hint": "",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "new_open"
         ]
       },
       {
         "id": "tab1:A632BENHXL",
-        "row_index": 19,
+        "row_index": 20,
         "group": "🟠 Cần bật Fake mới",
         "parent_code": "A632",
         "variant_code": "A632BENHXL",
         "variant_label": "A632BeNhXL (Be nhạt · XL)",
         "hot": "Top#10 | 4.0 cái/ngày",
         "rate": 4.0,
-        "shelf": "Kệ còn 16c (4.0 ngày) · Đang Fake 0c",
-        "shelf_days": 4.0,
+        "shelf": "Kệ còn 17c (4.2 ngày) · Đang Fake 0c",
+        "shelf_days": 4.2,
         "dsx": "+150c · DSX-29FEB-202612-038, DSX-29FEB-202612-021 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 4.0 cái/ngày, đang về 180, nhu cầu ~60c)",
         "dkv_hint": "",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "new_open"
         ]
       },
       {
         "id": "tab1:A596VAXL",
-        "row_index": 20,
+        "row_index": 21,
         "group": "🟠 Cần bật Fake mới",
         "parent_code": "A596",
         "variant_code": "A596VAXL",
         "variant_label": "A596VaXL (Vàng · XL)",
         "hot": "Top#4 Bán chạy | 8.6 cái/ngày",
         "rate": 8.6,
-        "shelf": "Kệ còn 42c (4.9 ngày) · Đang Fake 0c",
-        "shelf_days": 4.9,
+        "shelf": "Kệ còn 40c (4.7 ngày) · Đang Fake 0c",
+        "shelf_days": 4.7,
         "dsx": "+82c · DSX-29FEB-202612-002 · Cần về: 2026-12-14 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 8.6 cái/ngày, đang về 82, nhu cầu ~130c)",
         "dkv_hint": "🔥 Bán chạy",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "new_open",
           "hero"
@@ -2224,22 +2324,22 @@
       },
       {
         "id": "tab1:A594TR",
-        "row_index": 21,
+        "row_index": 22,
         "group": "🟠 Cần bật Fake mới",
         "parent_code": "A594",
         "variant_code": "A594TR",
         "variant_label": "A594Tr (Trắng)",
         "hot": "Top#3 Bán chạy | 24.4 cái/ngày",
         "rate": 24.4,
-        "shelf": "Kệ còn 126c (5.2 ngày) · Đang Fake 0c",
-        "shelf_days": 5.2,
+        "shelf": "Kệ còn 120c (4.9 ngày) · Đang Fake 0c",
+        "shelf_days": 4.9,
         "dsx": "+363c · DSX-29FEB-202612-003 · Cần về: 2026-12-14 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 24.4 cái/ngày, đang về 513, nhu cầu ~370c)",
         "dkv_hint": "🔥 Bán chạy",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "new_open",
           "hero"
@@ -2247,22 +2347,22 @@
       },
       {
         "id": "tab1:A597KEDO",
-        "row_index": 22,
+        "row_index": 23,
         "group": "🟠 Cần bật Fake mới",
         "parent_code": "A597",
         "variant_code": "A597KEDO",
         "variant_label": "A597KeDo (Kẻ đỏ)",
         "hot": "Top#7 Bán chạy | 28.4 cái/ngày",
         "rate": 28.4,
-        "shelf": "Kệ còn 158c (5.6 ngày) · Đang Fake 0c",
-        "shelf_days": 5.6,
+        "shelf": "Kệ còn 157c (5.5 ngày) · Đang Fake 0c",
+        "shelf_days": 5.5,
         "dsx": "+250c · DSX-29FEB-202612-037 · Cần về: 2027-01-02 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 28.4 cái/ngày, đang về 250, nhu cầu ~430c)",
         "dkv_hint": "🔥 Bán chạy",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "new_open",
           "hero"
@@ -2270,29 +2370,29 @@
       },
       {
         "id": "tab1:A630KEFREESIZE",
-        "row_index": 23,
+        "row_index": 24,
         "group": "🟠 Cần bật Fake mới",
         "parent_code": "A630",
         "variant_code": "A630KEFREESIZE",
         "variant_label": "A630KeFreesize (Kem · Freesize)",
         "hot": "Top#21 1🔥 | 12.7 cái/ngày",
         "rate": 12.7,
-        "shelf": "Kệ còn 86c (6.8 ngày) · Đang Fake 0c",
-        "shelf_days": 6.8,
+        "shelf": "Kệ còn 84c (6.6 ngày) · Đang Fake 0c",
+        "shelf_days": 6.6,
         "dsx": "+160c · DSX-29FEB-202612-027 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 12.7 cái/ngày, đang về 160, nhu cầu ~200c)",
         "dkv_hint": "",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "new_open"
         ]
       },
       {
         "id": "tab1:A591XAMXL",
-        "row_index": 24,
+        "row_index": 25,
         "group": "🟠 Cần bật Fake mới",
         "parent_code": "A591",
         "variant_code": "A591XAMXL",
@@ -2307,7 +2407,7 @@
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "new_open",
           "hero"
@@ -2315,22 +2415,22 @@
       },
       {
         "id": "tab1:A621GHDA",
-        "row_index": 25,
+        "row_index": 26,
         "group": "🟠 Cần bật Fake mới",
         "parent_code": "A621",
         "variant_code": "A621GHDA",
         "variant_label": "A621GhDa (Ghi đậm)",
         "hot": "Top#2 1🔥 Bán chạy | 56.7 cái/ngày",
         "rate": 56.7,
-        "shelf": "Kệ còn 469c (8.3 ngày) · Đang Fake 0c",
-        "shelf_days": 8.3,
+        "shelf": "Kệ còn 467c (8.2 ngày) · Đang Fake 0c",
+        "shelf_days": 8.2,
         "dsx": "+300c · DSX-29FEB-202612-032 · Cần về: 2026-12-31 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 56.7 cái/ngày, đang về 300, nhu cầu ~860c)",
         "dkv_hint": "🔥 Bán chạy",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "new_open",
           "hero"
@@ -2338,22 +2438,22 @@
       },
       {
         "id": "tab1:A596XABAHA",
-        "row_index": 26,
+        "row_index": 27,
         "group": "🟠 Cần bật Fake mới",
         "parent_code": "A596",
         "variant_code": "A596XABAHA",
         "variant_label": "A596XaBaHa (Xanh bạc hà · Freesize)",
         "hot": "Top#4 Bán chạy | 20.3 cái/ngày",
         "rate": 20.3,
-        "shelf": "Kệ còn 185c (9.1 ngày) · Đang Fake 0c",
-        "shelf_days": 9.1,
+        "shelf": "Kệ còn 181c (8.9 ngày) · Đang Fake 0c",
+        "shelf_days": 8.9,
         "dsx": "+40c · DSX-29FEB-202612-002 · Cần về: 2026-12-14 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 20.3 cái/ngày, đang về 139, nhu cầu ~310c)",
         "dkv_hint": "🔥 Bán chạy",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "new_open",
           "hero"
@@ -2361,24 +2461,69 @@
       },
       {
         "id": "tab1:A632NADAFREESIZE",
-        "row_index": 27,
+        "row_index": 28,
         "group": "🟠 Cần bật Fake mới",
         "parent_code": "A632",
         "variant_code": "A632NADAFREESIZE",
         "variant_label": "A632NaDaFreesize (Nâu đậm · Freesize)",
         "hot": "Top#10 | 5.0 cái/ngày",
         "rate": 5.0,
-        "shelf": "Kệ còn 49c (9.8 ngày) · Đang Fake 0c",
-        "shelf_days": 9.8,
+        "shelf": "Kệ còn 46c (9.2 ngày) · Đang Fake 0c",
+        "shelf_days": 9.2,
         "dsx": "+175c · DSX-29FEB-202612-021 · Cần về: 2026-12-30 (Chưa hẹn ngày)",
         "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 5.0 cái/ngày, đang về 175, nhu cầu ~80c)",
         "dkv_hint": "",
         "handled_fake": false,
         "stopped_variant": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "new_open"
+        ]
+      },
+      {
+        "id": "tab1:A611KE-XL",
+        "row_index": 29,
+        "group": "🟠 Cần bật Fake mới",
+        "parent_code": "A611",
+        "variant_code": "A611KE-XL",
+        "variant_label": "A611Ke-XL (Kem · XL)",
+        "hot": "Top#11 | 8.7 cái/ngày",
+        "rate": 8.7,
+        "shelf": "Kệ còn 80c (9.2 ngày) · Đang Fake 0c",
+        "shelf_days": 9.2,
+        "dsx": "+100c · DSX-29FEB-202612-041 · Cần về: 2027-01-04 (Chưa hẹn ngày)",
+        "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 8.7 cái/ngày, đang về 100, nhu cầu ~140c)",
+        "dkv_hint": "",
+        "handled_fake": false,
+        "stopped_variant": false,
+        "note": "",
+        "updated_at": "2026-12-23T14:15:06+07:00",
+        "chips": [
+          "new_open"
+        ]
+      },
+      {
+        "id": "tab1:A582TRFREESIZE",
+        "row_index": 30,
+        "group": "🟠 Cần bật Fake mới",
+        "parent_code": "A582",
+        "variant_code": "A582TRFREESIZE",
+        "variant_label": "A582TrFreesize (Trắng · Freesize)",
+        "hot": "Top#6 Bán chạy | 66.0 cái/ngày",
+        "rate": 66.0,
+        "shelf": "Kệ còn 655c (9.9 ngày) · Đang Fake 0c",
+        "shelf_days": 9.9,
+        "dsx": "+700c · DSX-29FEB-202612-035 · Cần về: 2027-01-02 (Chưa hẹn ngày)",
+        "proposal": "Đề xuất +30 cái / 15 ngày (tốc độ 66.0 cái/ngày, đang về 727, nhu cầu ~990c)",
+        "dkv_hint": "",
+        "handled_fake": false,
+        "stopped_variant": false,
+        "note": "",
+        "updated_at": "2026-12-23T14:15:06+07:00",
+        "chips": [
+          "new_open",
+          "hero"
         ]
       }
     ],
@@ -2390,7 +2535,7 @@
         "key": "A509",
         "parent_code": "A509",
         "detail": "A509De(kệ 5c, bán 1.7/ngày)",
-        "hot": "Top#53 | 1.7 cái/ngày (7 ngày: 5c)",
+        "hot": "Top#54 | 1.7 cái/ngày (7 ngày: 5c)",
         "stock": "Kệ 5c + Đơn xưởng 0c = 5c",
         "cover": "2.9 ngày / 31 ngày",
         "call_hint": "Đặt xưởng +50c · FS ~30c (68%) · XL ~20c (32%) · Giao ~24 ngày",
@@ -2398,7 +2543,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "slow"
@@ -2419,16 +2564,16 @@
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A623",
         "parent_code": "A623",
-        "detail": "A623Ke(kệ 0c, bán 58.0/ngày); A623De(kệ -2c, bán 11.0/ngày); A623Na(kệ 24c, bán 17.0/ngày)",
-        "hot": "Top#5 4🔥 | 95.3 cái/ngày (7 ngày: 484c)",
-        "stock": "Kệ 396c + Đơn xưởng 0c = 396c",
-        "cover": "4.2 ngày / 31 ngày",
+        "detail": "A623Ke(kệ 0c, bán 58.0/ngày); A623De(kệ 0c, bán 11.0/ngày); A623Na(kệ 21c, bán 17.0/ngày)",
+        "hot": "Top#5 4🔥 | 95.3 cái/ngày (7 ngày: 496c)",
+        "stock": "Kệ 394c + Đơn xưởng 0c = 394c",
+        "cover": "4.1 ngày / 31 ngày",
         "call_hint": "Đặt xưởng +2600c · FS ~1780c (68%) · XL ~820c (32%) · Giao ~24 ngày",
         "dkv_hint": "",
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ],
@@ -2442,7 +2587,7 @@
         "historical_last_batch_qty": 1000,
         "size_scheme": "fs_xl",
         "size_split_vi": "FS ~1780c (68%) · XL ~820c (32%)",
-        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 4.2 ngày, trong khi nhóm thun / thô / nỉ xưởng giao thực tế ~24 ngày (+7 ngày đệm = 31 ngày). Đề xuất gọi +2600c. Nên tách lô ~1000c/lần cho xưởng kịp giao.",
+        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 4.1 ngày, trong khi nhóm thun / thô / nỉ xưởng giao thực tế ~24 ngày (+7 ngày đệm = 31 ngày). Đề xuất gọi +2600c. Nên tách lô ~1000c/lần cho xưởng kịp giao.",
         "history_basis_vi": "Theo 1 lệnh xưởng cũ (cỡ lô giữa ~1000c, gần nhất 1000c); nhóm thun / thô / nỉ giao ~24 ngày."
       },
       {
@@ -2451,16 +2596,16 @@
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A622",
         "parent_code": "A622",
-        "detail": "A622BeFreesize(kệ 131c, bán 22.0/ngày); A622KakiFreesize(kệ 129c, bán 18.4/ngày); A622BeXL(kệ 82c, bán 9.0/ngày)",
-        "hot": "Top#9 1🔥 | 58.0 cái/ngày (7 ngày: 296c)",
-        "stock": "Kệ 772c + Đơn xưởng 0c = 772c",
-        "cover": "13.3 ngày / 35 ngày",
+        "detail": "A622BeFreesize(kệ 122c, bán 22.0/ngày); A622KakiFreesize(kệ 125c, bán 18.4/ngày); A622BeXL(kệ 80c, bán 9.0/ngày)",
+        "hot": "Top#9 1🔥 | 58.0 cái/ngày (7 ngày: 318c)",
+        "stock": "Kệ 755c + Đơn xưởng 0c = 755c",
+        "cover": "13.0 ngày / 35 ngày",
         "call_hint": "Đặt xưởng +1300c · FS ~870c (67%) · XL ~430c (33%) · Giao ~31 ngày",
         "dkv_hint": "",
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ],
@@ -2474,7 +2619,7 @@
         "historical_last_batch_qty": 1000,
         "size_scheme": "fs_xl",
         "size_split_vi": "FS ~870c (67%) · XL ~430c (33%)",
-        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 13.3 ngày, trong khi nhóm áo khoác kaki xưởng giao thực tế ~31 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +1300c.",
+        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 13.0 ngày, trong khi nhóm áo khoác kaki xưởng giao thực tế ~31 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +1300c.",
         "history_basis_vi": "Theo 1 lệnh xưởng cũ (cỡ lô giữa ~1000c, gần nhất 1000c); nhóm áo khoác kaki giao ~31 ngày."
       },
       {
@@ -2483,16 +2628,16 @@
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A595",
         "parent_code": "A595",
-        "detail": "A595KeDo(kệ 100c, bán 16.0/ngày)",
-        "hot": "Top#18 | 22.0 cái/ngày (7 ngày: 118c)",
-        "stock": "Kệ 321c + Đơn xưởng 0c = 321c",
-        "cover": "14.6 ngày / 35 ngày",
-        "call_hint": "Đặt xưởng +450c · FS ~330c (72%) · XL ~120c (28%) · Giao ~28 ngày",
+        "detail": "A595KeDo(kệ 95c, bán 16.0/ngày)",
+        "hot": "Top#17 | 22.0 cái/ngày (7 ngày: 128c)",
+        "stock": "Kệ 316c + Đơn xưởng 0c = 316c",
+        "cover": "14.4 ngày / 35 ngày",
+        "call_hint": "Đặt xưởng +500c · FS ~360c (72%) · XL ~140c (28%) · Giao ~28 ngày",
         "dkv_hint": "",
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ],
@@ -2500,13 +2645,13 @@
         "category_label_vi": "babydoll",
         "expected_lead_days": 28,
         "target_days": 35,
-        "suggested_order_qty": 450,
+        "suggested_order_qty": 500,
         "historical_median_batch_qty": 400,
         "historical_p75_batch_qty": 400,
         "historical_last_batch_qty": 400,
         "size_scheme": "fs_xl",
-        "size_split_vi": "FS ~330c (72%) · XL ~120c (28%)",
-        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 14.6 ngày, trong khi nhóm babydoll xưởng giao thực tế ~28 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +450c.",
+        "size_split_vi": "FS ~360c (72%) · XL ~140c (28%)",
+        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 14.4 ngày, trong khi nhóm babydoll xưởng giao thực tế ~28 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +500c.",
         "history_basis_vi": "Theo 2 lệnh xưởng cũ (cỡ lô giữa ~400c, gần nhất 400c); nhóm babydoll giao ~28 ngày."
       },
       {
@@ -2515,16 +2660,16 @@
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A620",
         "parent_code": "A620",
-        "detail": "A620KakiFreesize(kệ 0c, bán 7.6/ngày); A620KakiXL(kệ 71c, bán 9.7/ngày)",
-        "hot": "Top#13 | 30.0 cái/ngày (7 ngày: 157c)",
-        "stock": "Kệ 602c + Đơn xưởng 0c = 602c",
-        "cover": "20.1 ngày / 35 ngày",
+        "detail": "A620KakiFreesize(kệ -3c, bán 7.6/ngày); A620KakiXL(kệ 72c, bán 9.7/ngày)",
+        "hot": "Top#13 | 30.0 cái/ngày (7 ngày: 167c)",
+        "stock": "Kệ 600c + Đơn xưởng 0c = 600c",
+        "cover": "20.0 ngày / 35 ngày",
         "call_hint": "Đặt xưởng +450c · FS ~300c (67%) · XL ~150c (33%) · Giao ~31 ngày",
         "dkv_hint": "",
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ],
@@ -2538,57 +2683,25 @@
         "historical_last_batch_qty": 1000,
         "size_scheme": "fs_xl",
         "size_split_vi": "FS ~300c (67%) · XL ~150c (33%)",
-        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 20.1 ngày, trong khi nhóm áo khoác kaki xưởng giao thực tế ~31 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +450c.",
+        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 20.0 ngày, trong khi nhóm áo khoác kaki xưởng giao thực tế ~31 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +450c.",
         "history_basis_vi": "Theo 1 lệnh xưởng cũ (cỡ lô giữa ~1000c, gần nhất 1000c); nhóm áo khoác kaki giao ~31 ngày."
       },
       {
-        "id": "tab2:A611",
-        "row_index": 5,
-        "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
-        "key": "A611",
-        "parent_code": "A611",
-        "detail": "A611Ke-Freesize(kệ 0c, bán 10.3/ngày); A611Ke-XL(kệ 83c, bán 8.7/ngày); A611Tr-Freesize(kệ 70c, bán 6.0/ngày)",
-        "hot": "Top#11 | 42.1 cái/ngày (7 ngày: 242c)",
-        "stock": "Kệ 904c + Đơn xưởng 0c = 904c",
-        "cover": "21.5 ngày / 35 ngày",
-        "call_hint": "Đặt xưởng +200c · FS ~130c (65%) · XL ~70c (35%) · Giao ~33 ngày",
-        "dkv_hint": "",
-        "handled_call": false,
-        "stopped_parent": false,
-        "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
-        "chips": [
-          "urgent_0_3d"
-        ],
-        "category": "so_mi",
-        "category_label_vi": "sơ mi",
-        "expected_lead_days": 33,
-        "target_days": 35,
-        "suggested_order_qty": 600,
-        "historical_median_batch_qty": 950,
-        "historical_p75_batch_qty": 1162,
-        "historical_last_batch_qty": 1200,
-        "size_scheme": "fs_xl",
-        "size_split_vi": "FS ~130c (65%) · XL ~70c (35%)",
-        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 21.5 ngày, trong khi nhóm sơ mi xưởng giao thực tế ~33 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +600c.",
-        "history_basis_vi": "Theo 4 lệnh xưởng cũ (cỡ lô giữa ~950c, gần nhất 1200c); nhóm sơ mi giao ~33 ngày."
-      },
-      {
         "id": "tab2:A589",
-        "row_index": 6,
+        "row_index": 5,
         "group": "🔴 Gọi xưởng ngay (Chưa đơn)",
         "key": "A589",
         "parent_code": "A589",
         "detail": "A589",
-        "hot": "Top#26 1🔥 | 10.7 cái/ngày (7 ngày: 52c)",
-        "stock": "Kệ 321c + Đơn xưởng 0c = 321c",
-        "cover": "30.0 ngày / 35 ngày",
+        "hot": "Top#24 1🔥 | 10.7 cái/ngày (7 ngày: 57c)",
+        "stock": "Kệ 316c + Đơn xưởng 0c = 316c",
+        "cover": "29.5 ngày / 35 ngày",
         "call_hint": "Đặt xưởng +60c · FS ~40c (71%) · XL ~20c (29%) · Giao ~34 ngày",
         "dkv_hint": "⚠️ Chậm bán · Xem xét Ngừng SX",
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "slow"
@@ -2603,25 +2716,25 @@
         "historical_last_batch_qty": 300,
         "size_scheme": "fs_xl",
         "size_split_vi": "FS ~40c (71%) · XL ~20c (29%)",
-        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 30.0 ngày, trong khi nhóm áo khoác dạ xưởng giao thực tế ~34 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +60c.",
+        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 29.5 ngày, trong khi nhóm áo khoác dạ xưởng giao thực tế ~34 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +60c.",
         "history_basis_vi": "Theo 2 lệnh xưởng cũ (cỡ lô giữa ~400c, gần nhất 300c); nhóm áo khoác dạ giao ~34 ngày."
       },
       {
         "id": "tab2:A629",
-        "row_index": 7,
+        "row_index": 6,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A629",
         "parent_code": "A629",
-        "detail": "A629BeKaki(kệ -103c, bán 28.7/ngày); A629TrKe(kệ -24c, bán 20.0/ngày)",
-        "hot": "Top#8 2🔥 | 51.0 cái/ngày (7 ngày: 315c)",
-        "stock": "Kệ -52c + Đơn xưởng 610c = 610c",
+        "detail": "A629BeKaki(kệ -109c, bán 28.7/ngày); A629TrKe(kệ -26c, bán 20.0/ngày)",
+        "hot": "Top#8 2🔥 | 51.0 cái/ngày (7 ngày: 334c)",
+        "stock": "Kệ -61c + Đơn xưởng 610c = 610c",
         "cover": "12.0 ngày / 35 ngày",
         "call_hint": "Đặt xưởng +1200c · FS ~800c (67%) · XL ~400c (33%) · Giao ~31 ngày · Đơn: DSX-29FEB-202612-028, DSX-29FEB-202612-011 · Cần về: 2026-12-20",
         "dkv_hint": "⚠️ Chậm bán · Xem xét Ngừng SX",
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "slow"
         ],
@@ -2640,20 +2753,20 @@
       },
       {
         "id": "tab2:A621",
-        "row_index": 8,
+        "row_index": 7,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A621",
         "parent_code": "A621",
-        "detail": "A621Xam(kệ 10c, bán 9.3/ngày); A621NaDa(kệ 23c, bán 5.9/ngày); A621De(kệ 37c, bán 6.7/ngày)",
-        "hot": "Top#2 1🔥 Bán chạy | 161.6 cái/ngày (7 ngày: 874c)",
-        "stock": "Kệ 1478c + Đơn xưởng 500c = 1978c",
+        "detail": "A621Xam(kệ 9c, bán 9.3/ngày); A621NaDa(kệ 23c, bán 5.9/ngày); A621De(kệ 37c, bán 6.7/ngày)",
+        "hot": "Top#2 1🔥 Bán chạy | 161.6 cái/ngày (7 ngày: 908c)",
+        "stock": "Kệ 1471c + Đơn xưởng 500c = 1971c",
         "cover": "12.2 ngày / 35 ngày",
         "call_hint": "Đặt xưởng +3700c · FS ~2630c (71%) · XL ~1070c (29%) · Giao ~34 ngày · Đơn: DSX-29FEB-202612-032 · Cần về: 2026-12-31",
         "dkv_hint": "🔥 Bán chạy",
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "hero"
         ],
@@ -2672,20 +2785,20 @@
       },
       {
         "id": "tab2:A591",
-        "row_index": 9,
+        "row_index": 8,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A591",
         "parent_code": "A591",
-        "detail": "A591Ke(kệ -5c, bán 68.3/ngày); A591DoBurXL(kệ 0c, bán 0.3/ngày); A591DeXL(kệ 5c, bán 3.3/ngày)",
-        "hot": "Top#1 4🔥 Bán chạy | 184.6 cái/ngày (7 ngày: 1039c)",
-        "stock": "Kệ 494c + Đơn xưởng 2352c = 2846c",
+        "detail": "A591Ke(kệ -6c, bán 68.3/ngày); A591DoBurXL(kệ 0c, bán 0.3/ngày); A591DeXL(kệ 5c, bán 3.3/ngày)",
+        "hot": "Top#1 4🔥 Bán chạy | 184.6 cái/ngày (7 ngày: 1066c)",
+        "stock": "Kệ 482c + Đơn xưởng 2352c = 2834c",
         "cover": "15.4 ngày / 35 ngày",
         "call_hint": "Đặt xưởng +3650c · FS ~2650c (73%) · XL ~1000c (27%) · Giao ~34 ngày · Đơn: DSX-29FEB-202612-036, DSX-29FEB-202612-034 · Cần về: 2026-12-31",
         "dkv_hint": "🔥 Bán chạy",
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "hero"
         ],
@@ -2704,20 +2817,20 @@
       },
       {
         "id": "tab2:A597",
-        "row_index": 10,
+        "row_index": 9,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A597",
         "parent_code": "A597",
-        "detail": "A597KeXaTh(kệ -13c, bán 32.0/ngày); A597KeDo(kệ 158c, bán 28.4/ngày)",
-        "hot": "Top#7 Bán chạy | 67.4 cái/ngày (7 ngày: 425c)",
-        "stock": "Kệ 452c + Đơn xưởng 650c = 1102c",
-        "cover": "16.4 ngày / 35 ngày",
+        "detail": "A597KeXaTh(kệ -20c, bán 32.0/ngày); A597KeDo(kệ 157c, bán 28.4/ngày)",
+        "hot": "Top#7 Bán chạy | 67.4 cái/ngày (7 ngày: 439c)",
+        "stock": "Kệ 444c + Đơn xưởng 650c = 1094c",
+        "cover": "16.2 ngày / 35 ngày",
         "call_hint": "Đặt xưởng +1300c · FS ~940c (72%) · XL ~360c (28%) · Giao ~28 ngày · Đơn: DSX-29FEB-202612-037 · Cần về: 2027-01-02",
         "dkv_hint": "🔥 Bán chạy",
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "hero"
         ],
@@ -2731,25 +2844,25 @@
         "historical_last_batch_qty": 400,
         "size_scheme": "fs_xl",
         "size_split_vi": "FS ~940c (72%) · XL ~360c (28%)",
-        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 16.4 ngày, trong khi nhóm babydoll xưởng giao thực tế ~28 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +1300c. Nên tách lô ~400c/lần cho xưởng kịp giao.",
+        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 16.2 ngày, trong khi nhóm babydoll xưởng giao thực tế ~28 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +1300c. Nên tách lô ~400c/lần cho xưởng kịp giao.",
         "history_basis_vi": "Theo 3 lệnh xưởng cũ (cỡ lô giữa ~400c, gần nhất 400c); nhóm babydoll giao ~28 ngày."
       },
       {
         "id": "tab2:A596",
-        "row_index": 11,
+        "row_index": 10,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A596",
         "parent_code": "A596",
-        "detail": "A596VaXL(kệ 42c, bán 8.6/ngày); A596HoXL(kệ 57c, bán 7.0/ngày); A596XaBaHa(kệ 185c, bán 20.3/ngày)",
-        "hot": "Top#4 Bán chạy | 101.9 cái/ngày (7 ngày: 577c)",
-        "stock": "Kệ 1422c + Đơn xưởng 419c = 1841c",
-        "cover": "18.1 ngày / 35 ngày",
+        "detail": "A596VaXL(kệ 40c, bán 8.6/ngày); A596HoXL(kệ 57c, bán 7.0/ngày); A596XaBaHa(kệ 181c, bán 20.3/ngày)",
+        "hot": "Top#4 Bán chạy | 101.9 cái/ngày (7 ngày: 606c)",
+        "stock": "Kệ 1406c + Đơn xưởng 419c = 1825c",
+        "cover": "17.9 ngày / 35 ngày",
         "call_hint": "Đặt xưởng +1750c · FS ~1270c (72%) · XL ~480c (28%) · Giao ~28 ngày · Đơn: DSX-29FEB-202612-002 · Cần về: 2026-12-14",
         "dkv_hint": "🔥 Bán chạy",
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "hero"
         ],
@@ -2763,25 +2876,25 @@
         "historical_last_batch_qty": 850,
         "size_scheme": "fs_xl",
         "size_split_vi": "FS ~1270c (72%) · XL ~480c (28%)",
-        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 18.1 ngày, trong khi nhóm babydoll xưởng giao thực tế ~28 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +1750c.",
+        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 17.9 ngày, trong khi nhóm babydoll xưởng giao thực tế ~28 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +1750c.",
         "history_basis_vi": "Theo 4 lệnh xưởng cũ (cỡ lô giữa ~1150c, gần nhất 850c); nhóm babydoll giao ~28 ngày."
       },
       {
         "id": "tab2:A626",
-        "row_index": 12,
+        "row_index": 11,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A626",
         "parent_code": "A626",
-        "detail": "A626GhDa(kệ 29c, bán 19.3/ngày)",
-        "hot": "Top#12 | 36.9 cái/ngày (7 ngày: 213c)",
-        "stock": "Kệ 417c + Đơn xưởng 251c = 668c",
-        "cover": "18.1 ngày / 35 ngày",
+        "detail": "A626GhDa(kệ 27c, bán 19.3/ngày)",
+        "hot": "Top#12 | 36.9 cái/ngày (7 ngày: 220c)",
+        "stock": "Kệ 414c + Đơn xưởng 251c = 665c",
+        "cover": "18.0 ngày / 35 ngày",
         "call_hint": "Đặt xưởng +650c · FS ~460c (71%) · XL ~190c (29%) · Giao ~34 ngày · Đơn: DSX-29FEB-202612-030 · Cần về: 2026-12-31",
         "dkv_hint": "",
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [],
         "category": "ao_da",
         "category_label_vi": "áo khoác dạ",
@@ -2793,25 +2906,25 @@
         "historical_last_batch_qty": 1000,
         "size_scheme": "fs_xl",
         "size_split_vi": "FS ~460c (71%) · XL ~190c (29%)",
-        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 18.1 ngày, trong khi nhóm áo khoác dạ xưởng giao thực tế ~34 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +650c.",
+        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 18.0 ngày, trong khi nhóm áo khoác dạ xưởng giao thực tế ~34 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +650c.",
         "history_basis_vi": "Theo 1 lệnh xưởng cũ (cỡ lô giữa ~1000c, gần nhất 1000c); nhóm áo khoác dạ giao ~34 ngày."
       },
       {
         "id": "tab2:A594",
-        "row_index": 13,
+        "row_index": 12,
         "group": "🟠 Có đơn xưởng vẫn thiếu",
         "key": "A594",
         "parent_code": "A594",
-        "detail": "A594DeXL(kệ 0c, bán 2.3/ngày); A594Ho(kệ 21c, bán 6.3/ngày); A594Tr(kệ 126c, bán 24.4/ngày)",
-        "hot": "Top#3 Bán chạy | 111.1 cái/ngày (7 ngày: 664c)",
-        "stock": "Kệ 2033c + Đơn xưởng 631c = 2664c",
-        "cover": "24.0 ngày / 31 ngày",
+        "detail": "A594DeXL(kệ 0c, bán 2.3/ngày); A594Ho(kệ 19c, bán 6.3/ngày); A594Tr(kệ 120c, bán 24.4/ngày)",
+        "hot": "Top#3 Bán chạy | 111.1 cái/ngày (7 ngày: 695c)",
+        "stock": "Kệ 2021c + Đơn xưởng 631c = 2652c",
+        "cover": "23.9 ngày / 31 ngày",
         "call_hint": "Đặt xưởng +800c · FS ~610c (76%) · XL ~190c (24%) · Giao ~24 ngày · Đơn: DSX-29FEB-202612-003 · Cần về: 2026-12-14",
         "dkv_hint": "🔥 Bán chạy",
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "hero"
         ],
@@ -2825,8 +2938,38 @@
         "historical_last_batch_qty": 750,
         "size_scheme": "fs_xl",
         "size_split_vi": "FS ~610c (76%) · XL ~190c (24%)",
-        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 24.0 ngày, trong khi nhóm thun / thô / nỉ xưởng giao thực tế ~24 ngày (+7 ngày đệm = 31 ngày). Đề xuất gọi +800c.",
+        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 23.9 ngày, trong khi nhóm thun / thô / nỉ xưởng giao thực tế ~24 ngày (+7 ngày đệm = 31 ngày). Đề xuất gọi +800c.",
         "history_basis_vi": "Theo 4 lệnh xưởng cũ (cỡ lô giữa ~425c, gần nhất 750c); nhóm thun / thô / nỉ giao ~24 ngày."
+      },
+      {
+        "id": "tab2:A611",
+        "row_index": 13,
+        "group": "🟠 Có đơn xưởng vẫn thiếu",
+        "key": "A611",
+        "parent_code": "A611",
+        "detail": "A611Ke-Freesize(kệ 0c, bán 10.3/ngày); A611Ke-XL(kệ 80c, bán 8.7/ngày); A611Tr-Freesize(kệ 70c, bán 6.0/ngày)",
+        "hot": "Top#11 | 42.1 cái/ngày (7 ngày: 249c)",
+        "stock": "Kệ 900c + Đơn xưởng 400c = 1300c",
+        "cover": "30.9 ngày / 35 ngày",
+        "call_hint": "Đặt xưởng +200c · FS ~130c (65%) · XL ~70c (35%) · Giao ~33 ngày · Đơn: DSX-29FEB-202612-041 · Cần về: 2027-01-04",
+        "dkv_hint": "",
+        "handled_call": false,
+        "stopped_parent": false,
+        "note": "",
+        "updated_at": "2026-12-23T14:15:06+07:00",
+        "chips": [],
+        "category": "so_mi",
+        "category_label_vi": "sơ mi",
+        "expected_lead_days": 33,
+        "target_days": 35,
+        "suggested_order_qty": 200,
+        "historical_median_batch_qty": 950,
+        "historical_p75_batch_qty": 1162,
+        "historical_last_batch_qty": 1200,
+        "size_scheme": "fs_xl",
+        "size_split_vi": "FS ~130c (65%) · XL ~70c (35%)",
+        "why_call_vi": "Kệ + đơn xưởng còn đủ bán 30.9 ngày, trong khi nhóm sơ mi xưởng giao thực tế ~33 ngày (+7 ngày đệm = 35 ngày). Đề xuất gọi +200c.",
+        "history_basis_vi": "Theo 4 lệnh xưởng cũ (cỡ lô giữa ~950c, gần nhất 1200c); nhóm sơ mi giao ~33 ngày."
       },
       {
         "id": "tab2:A615 (A615XADUFREESIZE)",
@@ -2843,7 +2986,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d",
           "clearance"
@@ -2864,7 +3007,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -2884,7 +3027,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -2904,7 +3047,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -2924,7 +3067,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -2944,7 +3087,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -2964,7 +3107,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -2984,7 +3127,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3004,7 +3147,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3024,7 +3167,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3044,7 +3187,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3064,7 +3207,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3084,7 +3227,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3104,7 +3247,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3124,7 +3267,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3144,7 +3287,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
@@ -3164,7 +3307,7 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": []
       },
       {
@@ -3182,12 +3325,30 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
+        "chips": []
+      },
+      {
+        "id": "tab2:DSX-29FEB-202612-041 (A611)",
+        "row_index": 32,
+        "group": "🟡 Đơn xưởng đang chờ hẹn về",
+        "key": "DSX-29FEB-202612-041 (A611)",
+        "parent_code": "A611",
+        "detail": "A611Ke-Freesize×300, A611Ke-XL×100",
+        "hot": "Ưu tiên: Gấp",
+        "stock": "Đặt 400c · Đã may 0c · Đã giao 0c (Chờ 400c)",
+        "cover": "Chưa quá hạn",
+        "call_hint": "Cần về: 2027-01-04 · Chưa có ngày hẹn",
+        "dkv_hint": "Hỏi bộ phận sản xuất ngày hàng về",
+        "handled_call": false,
+        "stopped_parent": false,
+        "note": "",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": []
       },
       {
         "id": "tab2:DSX-29FEB-202612-021 (A632)",
-        "row_index": 32,
+        "row_index": 33,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-021 (A632)",
         "parent_code": "A632",
@@ -3200,14 +3361,14 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
       },
       {
         "id": "tab2:DSX-29FEB-202612-028 (A629)",
-        "row_index": 33,
+        "row_index": 34,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-028 (A629)",
         "parent_code": "A629",
@@ -3220,14 +3381,14 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
       },
       {
         "id": "tab2:DSX-29FEB-202612-029 (A627)",
-        "row_index": 34,
+        "row_index": 35,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-029 (A627)",
         "parent_code": "A627",
@@ -3240,14 +3401,14 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
       },
       {
         "id": "tab2:DSX-29FEB-202612-031 (A591)",
-        "row_index": 35,
+        "row_index": 36,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-031 (A591)",
         "parent_code": "A591",
@@ -3260,14 +3421,14 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
       },
       {
         "id": "tab2:DSX-29FEB-202612-034 (A591)",
-        "row_index": 36,
+        "row_index": 37,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-034 (A591)",
         "parent_code": "A591",
@@ -3280,14 +3441,14 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
       },
       {
         "id": "tab2:DSX-29FEB-202612-037 (A597)",
-        "row_index": 37,
+        "row_index": 38,
         "group": "🔴 Đơn xưởng chưa có ngày hẹn",
         "key": "DSX-29FEB-202612-037 (A597)",
         "parent_code": "A597",
@@ -3300,14 +3461,14 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": [
           "urgent_0_3d"
         ]
       },
       {
         "id": "tab2:DSX-29FEB-202612-013 (A644)",
-        "row_index": 38,
+        "row_index": 39,
         "group": "🟡 Đơn xưởng đang chờ hẹn về",
         "key": "DSX-29FEB-202612-013 (A644)",
         "parent_code": "A644",
@@ -3320,12 +3481,12 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": []
       },
       {
         "id": "tab2:DSX-29FEB-202612-014 (A646)",
-        "row_index": 39,
+        "row_index": 40,
         "group": "🟡 Đơn xưởng đang chờ hẹn về",
         "key": "DSX-29FEB-202612-014 (A646)",
         "parent_code": "A646",
@@ -3338,12 +3499,12 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": []
       },
       {
         "id": "tab2:DSX-29FEB-202612-015 (A645)",
-        "row_index": 40,
+        "row_index": 41,
         "group": "🟡 Đơn xưởng đang chờ hẹn về",
         "key": "DSX-29FEB-202612-015 (A645)",
         "parent_code": "A645",
@@ -3356,12 +3517,12 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": []
       },
       {
         "id": "tab2:DSX-29FEB-202612-026 (A617)",
-        "row_index": 41,
+        "row_index": 42,
         "group": "🟡 Đơn xưởng đang chờ hẹn về",
         "key": "DSX-29FEB-202612-026 (A617)",
         "parent_code": "A617",
@@ -3374,12 +3535,12 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": []
       },
       {
         "id": "tab2:DSX-29FEB-202612-027 (A630)",
-        "row_index": 42,
+        "row_index": 43,
         "group": "🟡 Đơn xưởng đang chờ hẹn về",
         "key": "DSX-29FEB-202612-027 (A630)",
         "parent_code": "A630",
@@ -3392,12 +3553,12 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": []
       },
       {
         "id": "tab2:DSX-29FEB-202612-035 (A582)",
-        "row_index": 43,
+        "row_index": 44,
         "group": "🟡 Đơn xưởng đang chờ hẹn về",
         "key": "DSX-29FEB-202612-035 (A582)",
         "parent_code": "A582",
@@ -3410,7 +3571,61 @@
         "handled_call": false,
         "stopped_parent": false,
         "note": "",
-        "updated_at": "2026-12-23T09:15:06+07:00",
+        "updated_at": "2026-12-23T14:15:06+07:00",
+        "chips": []
+      },
+      {
+        "id": "tab2:DSX-29FEB-202612-042 (A647)",
+        "row_index": 45,
+        "group": "🟡 Đơn xưởng đang chờ hẹn về",
+        "key": "DSX-29FEB-202612-042 (A647)",
+        "parent_code": "A647",
+        "detail": "A647Ke×100, A647Ho×100, A647XaMi×100",
+        "hot": "Ưu tiên: Bình thường",
+        "stock": "Đặt 300c · Đã may 0c · Đã giao 0c (Chờ 300c)",
+        "cover": "Chưa quá hạn",
+        "call_hint": "Cần về: 2027-01-07 · Chưa có ngày hẹn",
+        "dkv_hint": "Hỏi bộ phận sản xuất ngày hàng về",
+        "handled_call": false,
+        "stopped_parent": false,
+        "note": "",
+        "updated_at": "2026-12-23T14:15:06+07:00",
+        "chips": []
+      },
+      {
+        "id": "tab2:DSX-29FEB-202612-043 (A648)",
+        "row_index": 46,
+        "group": "🟡 Đơn xưởng đang chờ hẹn về",
+        "key": "DSX-29FEB-202612-043 (A648)",
+        "parent_code": "A648",
+        "detail": "A648KekebeFreesize×100, A648KekebeXL×50, A648KeXaReFreesize×100, A648KeXaReXL×50",
+        "hot": "Ưu tiên: Bình thường",
+        "stock": "Đặt 300c · Đã may 0c · Đã giao 0c (Chờ 300c)",
+        "cover": "Chưa quá hạn",
+        "call_hint": "Cần về: 2027-01-07 · Chưa có ngày hẹn",
+        "dkv_hint": "Hỏi bộ phận sản xuất ngày hàng về",
+        "handled_call": false,
+        "stopped_parent": false,
+        "note": "",
+        "updated_at": "2026-12-23T14:15:06+07:00",
+        "chips": []
+      },
+      {
+        "id": "tab2:DSX-29FEB-202612-044 (A649)",
+        "row_index": 47,
+        "group": "🟡 Đơn xưởng đang chờ hẹn về",
+        "key": "DSX-29FEB-202612-044 (A649)",
+        "parent_code": "A649",
+        "detail": "A649KeXaThFreesize×100, A649KeXaThXL×50, A649KeXaNhFreesize×100, A649KeXaNhXL×50",
+        "hot": "Ưu tiên: Bình thường",
+        "stock": "Đặt 450c · Đã may 0c · Đã giao 0c (Chờ 450c)",
+        "cover": "Chưa quá hạn",
+        "call_hint": "Cần về: 2027-01-07 · Chưa có ngày hẹn",
+        "dkv_hint": "Hỏi bộ phận sản xuất ngày hàng về",
+        "handled_call": false,
+        "stopped_parent": false,
+        "note": "",
+        "updated_at": "2026-12-23T14:15:06+07:00",
         "chips": []
       }
     ],
@@ -3420,12 +3635,12 @@
         "row_index": 0,
         "severity": "🔴 Lỗi Đỏ",
         "parent_code": "A591",
-        "batches_text": "Đợt #49 · A591Ke (Đang Fake 50c, Kệ 45c, Giữ đơn 26c)",
+        "batches_text": "Đợt #49 · A591Ke (Đang Fake 50c, Kệ 44c, Giữ đơn 26c)",
         "eta_text": "2027-01-05 (còn 13 ngày)",
-        "shopee_text": "Đặt trước BẬT (15 ngày) · Nhãn đúng",
+        "shopee_text": "Không tìm thấy trên Shopee",
         "tiktok_text": "A591Ke: 15 ngày",
         "fls_text": "Không dính khuyến mãi",
-        "action_text": "A591 (A591GhDaXL, tồn DKV 37): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
+        "action_text": "A591: không tìm thấy sản phẩm trên Shopee Seller. ; A591 (A591Ke, tồn DKV 44): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591GhDa, tồn DKV 118): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591KeXL, tồn DKV 73): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591GhDaXL, tồn DKV 33): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591BeFreesize, tồn DKV 25): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591BeXL, tồn DKV 25): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591XamFreesize, tồn DKV 55): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591DeXL, tồn DKV 5): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591XamXL, tồn DKV 20): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591DeFreesize, tồn DKV 31): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A591 (A591DoBur, tồn DKV 103): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
         "stop_status": "Đang bán bình thường",
         "note": "",
         "is_red": true,
@@ -3441,12 +3656,12 @@
         "row_index": 1,
         "severity": "🔴 Lỗi Đỏ",
         "parent_code": "A597",
-        "batches_text": "Đợt #48 · A597KeXaTh (Đang Fake 50c, Kệ 37c, Giữ đơn 19c)",
+        "batches_text": "Đợt #48 · A597KeXaTh (Đang Fake 50c, Kệ 30c, Giữ đơn 27c)",
         "eta_text": "2027-01-05 (còn 13 ngày)",
-        "shopee_text": "Đặt trước BẬT (15 ngày) · Nhãn đúng",
+        "shopee_text": "Không tìm thấy trên Shopee",
         "tiktok_text": "A597KeXaTh: 15 ngày",
-        "fls_text": "Đang dính khuyến mãi Shopee",
-        "action_text": "A597 (Shopee 46006983272): đang dính khuyến mãi Shopee ngoài giá ngày!",
+        "fls_text": "Không dính khuyến mãi",
+        "action_text": "A597: không tìm thấy sản phẩm trên Shopee Seller. ; A597 (A597KeXaTh, tồn DKV 30): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A597 (A597KeDo, tồn DKV 157): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A597 (A597KeXaDu, tồn DKV 307): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
         "stop_status": "Đang bán bình thường",
         "note": "",
         "is_red": true,
@@ -3462,12 +3677,12 @@
         "row_index": 2,
         "severity": "🔴 Lỗi Đỏ",
         "parent_code": "A627",
-        "batches_text": "Đợt #42 · A627DeFreesize (Đang Fake 20c, Kệ 17c, Giữ đơn 7c)\nĐợt #41 · A627NaDaXL (Đang Fake 20c, Kệ 17c, Giữ đơn 6c)\nĐợt #36 · A627NaDaFreesize (Đang Fake 90c, Kệ 17c, Giữ đơn 73c)",
+        "batches_text": "Đợt #42 · A627DeFreesize (Đang Fake 20c, Kệ 18c, Giữ đơn 7c)\nĐợt #41 · A627NaDaXL (Đang Fake 20c, Kệ 17c, Giữ đơn 6c)\nĐợt #36 · A627NaDaFreesize (Đang Fake 90c, Kệ 14c, Giữ đơn 76c)",
         "eta_text": "2027-01-04 (còn 12 ngày)\n2027-01-03 (còn 11 ngày)\n2026-12-30 (còn 7 ngày)",
-        "shopee_text": "Đặt trước BẬT (15 ngày) · Lệch nhãn (2)",
+        "shopee_text": "Không tìm thấy trên Shopee",
         "tiktok_text": "A627NaDaFreesize: 15 ngày, A627NaDaXL: 15 ngày, A627DeFreesize: 15 ngày",
         "fls_text": "Không dính khuyến mãi",
-        "action_text": "A627: Màu 'Nâu đậm(XL Sẵn Hàng)' đang fake kho nhưng vẫn gắn nhãn sẵn hàng — nên bỏ về 'Nâu đậm'. ; A627: Màu 'Đen (Sẵn Hàng)' có size sẵn ['XL'] và size fake ['Freesize'] — cần ghi chú dạng 'Đen (XL Sẵn Hàng)'.",
+        "action_text": "A627: không tìm thấy sản phẩm trên Shopee Seller. ; A627 (A627NaDaFreesize, tồn DKV 14): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A627 (A627NaDaXL, tồn DKV 17): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A627 (A627DeFreesize, tồn DKV 18): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A627 (A627DeXL, tồn DKV 35): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
         "stop_status": "Đang bán bình thường",
         "note": "",
         "is_red": true,
@@ -3482,12 +3697,12 @@
         "row_index": 3,
         "severity": "🔴 Lỗi Đỏ",
         "parent_code": "A629",
-        "batches_text": "Đợt #45 · A629TrKe (Đang Fake 30c, Kệ 7c, Giữ đơn 23c)\nĐợt #26 · A629BeKaki (Đang Fake 120c, Kệ 17c, Giữ đơn 100c)",
+        "batches_text": "Đợt #45 · A629TrKe (Đang Fake 30c, Kệ 4c, Giữ đơn 30c)\nĐợt #26 · A629BeKaki (Đang Fake 120c, Kệ 11c, Giữ đơn 106c)",
         "eta_text": "2027-01-05 (còn 13 ngày)\n2026-12-22 (còn -1 ngày)",
-        "shopee_text": "Đặt trước BẬT (15 ngày) · Lệch nhãn (1)",
+        "shopee_text": "Không tìm thấy trên Shopee",
         "tiktok_text": "A629BeKaki: 15 ngày, A629TrKe: 15 ngày",
         "fls_text": "Không dính khuyến mãi",
-        "action_text": "A629 (A629BeKaki): quá ngày hàng về 2026-12-22 (1 ngày)! ; A629: Màu 'Trắng kem (Sẵn Hàng)' đang fake kho nhưng vẫn gắn nhãn sẵn hàng — nên bỏ về 'Trắng kem'.",
+        "action_text": "A629 (A629BeKaki): quá ngày hàng về 2026-12-22 (1 ngày)! ; A629: không tìm thấy sản phẩm trên Shopee Seller. ; A629 (A629BeKaki, tồn DKV 11): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A629 (A629TrKe, tồn DKV 4): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A629 (A629De, tồn DKV 74): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
         "stop_status": "Đang bán bình thường",
         "note": "",
         "is_red": true,
@@ -3503,12 +3718,12 @@
         "row_index": 4,
         "severity": "🔴 Lỗi Đỏ",
         "parent_code": "A632",
-        "batches_text": "Đợt #44 · A632XamNhXL (Đang Fake 30c, Kệ 26c, Giữ đơn 6c)",
-        "eta_text": "2027-01-05 (còn 13 ngày)",
-        "shopee_text": "Đặt trước TẮT (2 ngày) · Lệch nhãn (3)",
-        "tiktok_text": "A632XamNhXL: 5 ngày",
-        "fls_text": "Flash Sale (1 khung) | Đang dính khuyến mãi Shopee",
-        "action_text": "A632 (Shopee 48971501785): đang mở fake kho nhưng Hàng Đặt Trước Shopee đang TẮT! ; A632 (Shopee 48971501785): ĐANG DÍNH 1 khung Flash Sale của Shop — cần gỡ ngay! ; A632 (Shopee 48971501785): đang dính khuyến mãi Shopee ngoài giá ngày! ; A632: Màu 'Xám nhạt' có size sẵn ['Freesize'] và size fake ['XL'] — cần ghi chú dạng 'Xám nhạt (Freesize)'. ; A632: Màu 'Nâu đậm' đang có sẵn hàng (tồn 10) nhưng thiếu nhãn 'Nâu đậm (Sẵn Hàng)'. ; A632: Màu 'Be nhạt' đang có sẵn hàng (tồn 4) nhưng thiếu nhãn 'Be nhạt (Sẵn Hàng)'. ; A632 (A632XamNhXL trên TikTok): pre_order_status=1, pre_order_ship_day=5 (cần bật 15 ngày)!",
+        "batches_text": "Đợt #50 · A632BeNhFreesize (Đang Fake 30c, Kệ 29c, Giữ đơn 8c)\nĐợt #44 · A632XamNhXL (Đang Fake 30c, Kệ 26c, Giữ đơn 7c)",
+        "eta_text": "2026-12-27 (còn 4 ngày)\n2027-01-05 (còn 13 ngày)",
+        "shopee_text": "Không tìm thấy trên Shopee",
+        "tiktok_text": "A632XamNhXL: 5 ngày, A632BeNhFreesize: 5 ngày",
+        "fls_text": "Không dính khuyến mãi",
+        "action_text": "A632: không tìm thấy sản phẩm trên Shopee Seller. ; A632 (A632BeNhFreesize trên TikTok): pre_order_status=1, pre_order_ship_day=5 (cần bật 15 ngày)! ; A632 (A632XamNhXL trên TikTok): pre_order_status=1, pre_order_ship_day=5 (cần bật 15 ngày)! ; A632 (A632XamNhFreesize, tồn DKV 54): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632BeNhFreesize, tồn DKV 29): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632NaDaFreesize, tồn DKV 46): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632XamNhXL, tồn DKV 26): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632BeNhXL, tồn DKV 17): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A632 (A632NaDaXL, tồn DKV 46): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
         "stop_status": "Đang bán bình thường",
         "note": "",
         "is_red": true,
@@ -3521,32 +3736,34 @@
       {
         "id": "tab3:A634",
         "row_index": 5,
-        "severity": "🟡 Cảnh Báo",
+        "severity": "🔴 Lỗi Đỏ",
         "parent_code": "A634",
         "batches_text": "Đợt #39 · A634BeXL (Đang Fake 30c, Kệ 18c, Giữ đơn 13c)",
         "eta_text": "2026-12-31 (còn 8 ngày)",
-        "shopee_text": "Đặt trước BẬT (15 ngày) · Nhãn đúng",
-        "tiktok_text": "A634BeFreesize: 15 ngày, A634BeXL: 15 ngày",
+        "shopee_text": "Không tìm thấy trên Shopee",
+        "tiktok_text": "A634BeXL: 15 ngày",
         "fls_text": "Không dính khuyến mãi",
-        "action_text": "A634 (A634BeFreesize trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày).",
+        "action_text": "A634: không tìm thấy sản phẩm trên Shopee Seller. ; A634 (A634BeFreesize, tồn DKV 12): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A634 (A634XamDaFreesize, tồn DKV 55): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A634 (A634BeXL, tồn DKV 18): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A634 (A634XamDaXL, tồn DKV 24): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
         "stop_status": "Đang bán bình thường",
         "note": "",
-        "is_red": false,
+        "is_red": true,
         "is_discontinued": false,
         "dkv_hint": "",
-        "chips": []
+        "chips": [
+          "urgent_0_3d"
+        ]
       },
       {
         "id": "tab3:A636",
         "row_index": 6,
         "severity": "🔴 Lỗi Đỏ",
         "parent_code": "A636",
-        "batches_text": "Đợt #43 · A636BeFreesize (Đang Fake 30c, Kệ 37c, Giữ đơn 0c)\nĐợt #28 · A636DoDoXL (Đang Fake 9c, Kệ 18c, Giữ đơn 0c)",
+        "batches_text": "Đợt #43 · A636BeFreesize (Đang Fake 30c, Kệ 37c, Giữ đơn 0c)\nĐợt #28 · A636DoDoXL (Đang Fake 9c, Kệ 17c, Giữ đơn 1c)",
         "eta_text": "2027-01-04 (còn 12 ngày)\n2026-12-26 (còn 3 ngày)",
-        "shopee_text": "Đặt trước BẬT (15 ngày) · Lệch nhãn (3)",
+        "shopee_text": "Không tìm thấy trên Shopee",
         "tiktok_text": "A636XamDaFreesize: 15 ngày, A636XamDaXL: 15 ngày, A636DoDoFreesize: 15 ngày",
         "fls_text": "Không dính khuyến mãi",
-        "action_text": "A636: Màu 'Xám đậm' đang có sẵn hàng (tồn 45) nhưng thiếu nhãn 'Xám đậm (Sẵn Hàng)'. ; A636: Màu 'Đỏ đô' có size sẵn ['Freesize'] và size fake ['XL'] — cần ghi chú dạng 'Đỏ đô (Freesize Sẵn)'. ; A636: Màu 'Be(Sẵn Hàng)' có size sẵn ['XL'] và size fake ['Freesize'] — cần ghi chú dạng 'Be (XL Sẵn Hàng)'. ; A636 (A636XamDaFreesize trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày). ; A636 (A636XamDaXL trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày).",
+        "action_text": "A636: không tìm thấy sản phẩm trên Shopee Seller. ; A636 (A636XamDaFreesize, tồn DKV 16): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636DoDoFreesize, tồn DKV 20): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636DoDoXL, tồn DKV 17): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636XamDaXL, tồn DKV 25): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636BeXL, tồn DKV 16): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636BeFreesize, tồn DKV 37): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; A636 (A636XamDaFreesize trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày). ; A636 (A636XamDaXL trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày).",
         "stop_status": "Đang bán bình thường",
         "note": "",
         "is_red": true,
@@ -3561,12 +3778,12 @@
         "row_index": 7,
         "severity": "🔴 Lỗi Đỏ",
         "parent_code": "Q81",
-        "batches_text": "Đợt #47 · Q81BeL (Đang Fake 20c, Kệ 22c, Giữ đơn 0c)\nĐợt #46 · Q81BeS (Đang Fake 20c, Kệ 16c, Giữ đơn 4c)",
+        "batches_text": "Đợt #47 · Q81BeL (Đang Fake 20c, Kệ 23c, Giữ đơn 0c)\nĐợt #46 · Q81BeS (Đang Fake 20c, Kệ 15c, Giữ đơn 5c)",
         "eta_text": "2027-01-05 (còn 13 ngày)\n2027-01-05 (còn 13 ngày)",
-        "shopee_text": "Đặt trước BẬT (15 ngày) · Lệch nhãn (3)",
+        "shopee_text": "Không tìm thấy trên Shopee",
         "tiktok_text": "Q81BeS: 15 ngày, Q81BeL: 15 ngày",
         "fls_text": "Không dính khuyến mãi",
-        "action_text": "Q81: Màu 'Be' có size sẵn ['M'] và size fake ['S', 'L'] — cần ghi chú dạng 'Be (M Sẵn Hàng)'. ; Q81: Màu 'Đen' đang có sẵn hàng (tồn 80) nhưng thiếu nhãn 'Đen (Sẵn Hàng)'. ; Q81: Màu 'Trắng' đang có sẵn hàng (tồn 195) nhưng thiếu nhãn 'Trắng (Sẵn Hàng)'.",
+        "action_text": "Q81: không tìm thấy sản phẩm trên Shopee Seller. ; Q81 (Q81BeM, tồn DKV 7): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81BeS, tồn DKV 15): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81BeL, tồn DKV 23): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81DeS, tồn DKV 27): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81DeM, tồn DKV 37): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81DeL, tồn DKV 16): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81TrS, tồn DKV 69): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81TrL, tồn DKV 41): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé! ; Q81 (Q81TrM, tồn DKV 85): THIẾU biến thể trên Shopee — bạn thêm phân loại & đồng bộ kho Nhanh.vn nhé!",
         "stop_status": "Đang bán bình thường",
         "note": "",
         "is_red": true,
@@ -3575,66 +3792,6 @@
         "chips": [
           "urgent_0_3d",
           "clearance"
-        ]
-      },
-      {
-        "id": "tab3:A589",
-        "row_index": 8,
-        "severity": "🟡 Cảnh Báo",
-        "parent_code": "A589",
-        "batches_text": "- (Không có đợt Fake mở)",
-        "eta_text": "-",
-        "shopee_text": "Đặt trước TẮT · Còn '(sẵn)' cũ: [Xám đậm, Nâu đậm(Sẵn Hàng), Be]",
-        "tiktok_text": "-",
-        "fls_text": "-",
-        "action_text": "Shopee mã 42377353292: gỡ chữ '(sẵn)' cũ trên phân loại",
-        "stop_status": "Đã đóng Fake — cần gỡ nhãn (sẵn)",
-        "note": "",
-        "is_red": false,
-        "is_discontinued": false,
-        "dkv_hint": "⚠️ Chậm bán · Xem xét Ngừng SX",
-        "chips": [
-          "slow"
-        ]
-      },
-      {
-        "id": "tab3:CV67",
-        "row_index": 9,
-        "severity": "🟡 Cảnh Báo",
-        "parent_code": "CV67",
-        "batches_text": "- (Không có đợt Fake mở)",
-        "eta_text": "-",
-        "shopee_text": "Đặt trước TẮT · Còn '(sẵn)' cũ: [Trắng (sẵn), Kem]",
-        "tiktok_text": "-",
-        "fls_text": "-",
-        "action_text": "Shopee mã 28433818922: gỡ chữ '(sẵn)' cũ trên phân loại",
-        "stop_status": "⛔ Ngừng SX — gỡ nhãn (sẵn)",
-        "note": "",
-        "is_red": false,
-        "is_discontinued": true,
-        "dkv_hint": "⚠️ Chậm bán · Xem xét Ngừng SX",
-        "chips": [
-          "slow"
-        ]
-      },
-      {
-        "id": "tab3:A583",
-        "row_index": 10,
-        "severity": "🟡 Cảnh Báo",
-        "parent_code": "A583",
-        "batches_text": "- (Không có đợt Fake mở)",
-        "eta_text": "-",
-        "shopee_text": "Đặt trước TẮT · Còn '(sẵn)' cũ: [Nâu nhạt- sẵn, Nâu đậm- sẵn, Kem-sẵn, Xám- sẵn, Trắng- sẵn]",
-        "tiktok_text": "-",
-        "fls_text": "-",
-        "action_text": "Shopee mã 47702923588: gỡ chữ '(sẵn)' cũ trên phân loại",
-        "stop_status": "⛔ Ngừng SX — gỡ nhãn (sẵn)",
-        "note": "",
-        "is_red": false,
-        "is_discontinued": true,
-        "dkv_hint": "⚠️ Chậm bán · Xem xét Ngừng SX",
-        "chips": [
-          "slow"
         ]
       }
     ],
