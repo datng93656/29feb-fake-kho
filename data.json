@@ -17,7 +17,7 @@
     "red_error_count": 7,
     "topup_30_count": 5,
     "urgent_0_3d_count": 10,
-    "urgent_zero_count": 19,
+    "urgent_zero_count": 17,
     "new_open_count": 23,
     "stopped_parents_count": 10,
     "stopped_variants_count": 0,
@@ -260,8 +260,8 @@
   "urgent_stockout_zero": {
     "updated_at": "2026-12-23T09:15:06+07:00",
     "parents_zero_count": 2,
-    "variants_zero_count": 17,
-    "total_count": 19,
+    "variants_zero_count": 15,
+    "total_count": 17,
     "items": [
       {
         "key": "P:A612",
@@ -417,30 +417,6 @@
         "real_avail": -1,
         "rate": 0.0,
         "qty_7d": 47,
-        "incoming": 0
-      },
-      {
-        "key": "V:A599KE",
-        "level": "variant",
-        "code": "A599Ke",
-        "parent_code": "A599",
-        "variant_code": "A599Ke",
-        "name": "Áo babydoll quây phồng chấm bi nhó thắt nơ - A599 - Kem",
-        "real_avail": 0,
-        "rate": 0.0,
-        "qty_7d": 11,
-        "incoming": 0
-      },
-      {
-        "key": "V:A509TR",
-        "level": "variant",
-        "code": "A509Tr",
-        "parent_code": "A509",
-        "variant_code": "A509Tr",
-        "name": "Áo Quây Ngực Bozip - A509 - Trắng",
-        "real_avail": 0,
-        "rate": 0.0,
-        "qty_7d": 5,
         "incoming": 0
       },
       {
