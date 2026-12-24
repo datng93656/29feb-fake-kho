@@ -17,7 +17,7 @@
     "red_error_count": 7,
     "topup_30_count": 6,
     "urgent_0_3d_count": 12,
-    "urgent_zero_count": 17,
+    "urgent_zero_count": 16,
     "new_open_count": 26,
     "stopped_parents_count": 10,
     "stopped_variants_count": 0,
@@ -288,9 +288,9 @@
   },
   "urgent_stockout_zero": {
     "updated_at": "2026-12-23T23:42:36+07:00",
-    "parents_zero_count": 2,
+    "parents_zero_count": 1,
     "variants_zero_count": 15,
-    "total_count": 17,
+    "total_count": 16,
     "items": [
       {
         "key": "P:A612",
@@ -305,18 +305,6 @@
         "incoming": 0
       },
       {
-        "key": "P:V254",
-        "level": "parent",
-        "code": "V254",
-        "parent_code": "V254",
-        "variant_code": "",
-        "name": "Váy hai dây thô kẻ kèm dây buộc eo - V254",
-        "real_avail": 0,
-        "rate": 0.0,
-        "qty_7d": 0,
-        "incoming": 0
-      },
-      {
         "key": "V:A623KE",
         "level": "variant",
         "code": "A623Ke",
@@ -325,7 +313,7 @@
         "name": "Áo khoác nỉ 2 da cổ dựng cách điệu họa tiết Napoleon - A623 - Kem",
         "real_avail": 0,
         "rate": 58.0,
-        "qty_7d": 512,
+        "qty_7d": 442,
         "incoming": 0
       },
       {
@@ -337,7 +325,7 @@
         "name": "Áo khoác nỉ 2 da cổ dựng cách điệu họa tiết Napoleon - A623 - Đen",
         "real_avail": 0,
         "rate": 11.0,
-        "qty_7d": 512,
+        "qty_7d": 442,
         "incoming": 0
       },
       {
@@ -349,7 +337,7 @@
         "name": "Áo sơ mi thô giấy tay cộc vạt lệch - A611 - Kem - Freesize",
         "real_avail": 0,
         "rate": 10.29,
-        "qty_7d": 272,
+        "qty_7d": 246,
         "incoming": 300
       },
       {
@@ -361,7 +349,7 @@
         "name": "Áo khoác kaki mềm 2 lớp cổ sen dáng lửng - A620 - Kaki - Freesize",
         "real_avail": -2,
         "rate": 7.57,
-        "qty_7d": 174,
+        "qty_7d": 143,
         "incoming": 0
       },
       {
@@ -373,7 +361,7 @@
         "name": "Áo thun giấy mỏng dài tay cuốn bèo điệu - A615 - Xanh dương - Freesize",
         "real_avail": 0,
         "rate": 2.71,
-        "qty_7d": 40,
+        "qty_7d": 32,
         "incoming": 0
       },
       {
@@ -385,7 +373,7 @@
         "name": "Áo thô tay bồng trễ vai kèm dây buộc eo - A594 - Đen - XL",
         "real_avail": 0,
         "rate": 2.33,
-        "qty_7d": 753,
+        "qty_7d": 673,
         "incoming": 0
       },
       {
@@ -397,7 +385,7 @@
         "name": "Áo sơ mi gió nhăn cổ sen phối bèo ngực - A604 - Xanh dương",
         "real_avail": 0,
         "rate": 1.71,
-        "qty_7d": 116,
+        "qty_7d": 96,
         "incoming": 0
       },
       {
@@ -421,7 +409,7 @@
         "name": "Áo khoác dạ cổ sen cài lệch cúc - A591 - Đỏ burgundy - XL",
         "real_avail": 0,
         "rate": 0.29,
-        "qty_7d": 1118,
+        "qty_7d": 1008,
         "incoming": 0
       },
       {
@@ -445,7 +433,7 @@
         "name": "Áo sơ mi linen hoa nhí cổ sen chiết eo - A607 - Trắng - Freesize",
         "real_avail": -1,
         "rate": 0.0,
-        "qty_7d": 52,
+        "qty_7d": 47,
         "incoming": 0
       },
       {
