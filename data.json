@@ -331,7 +331,7 @@
         "name": "Áo khoác nỉ 2 da cổ dựng cách điệu họa tiết Napoleon - A623 - Kem",
         "real_avail": 0,
         "rate": 41.71,
-        "qty_7d": 442,
+        "qty_7d": 381,
         "incoming": 0
       },
       {
@@ -343,7 +343,7 @@
         "name": "Áo khoác nỉ 2 da cổ dựng cách điệu họa tiết Napoleon - A623 - Đen",
         "real_avail": 0,
         "rate": 10.0,
-        "qty_7d": 442,
+        "qty_7d": 381,
         "incoming": 0
       },
       {
@@ -355,7 +355,7 @@
         "name": "Áo sơ mi thô giấy tay cộc vạt lệch - A611 - Kem - Freesize",
         "real_avail": 0,
         "rate": 9.29,
-        "qty_7d": 246,
+        "qty_7d": 225,
         "incoming": 300
       },
       {
@@ -367,7 +367,7 @@
         "name": "Áo khoác kaki mềm 2 lớp cổ sen dáng lửng - A620 - Kaki - Freesize",
         "real_avail": -2,
         "rate": 6.43,
-        "qty_7d": 143,
+        "qty_7d": 144,
         "incoming": 0
       },
       {
@@ -391,7 +391,7 @@
         "name": "Áo sơ mi gió nhăn cổ sen phối bèo ngực - A604 - Xanh dương",
         "real_avail": 0,
         "rate": 1.43,
-        "qty_7d": 96,
+        "qty_7d": 104,
         "incoming": 0
       },
       {
@@ -403,7 +403,7 @@
         "name": "Áo thô tay bồng trễ vai kèm dây buộc eo - A594 - Đen - XL",
         "real_avail": 0,
         "rate": 1.33,
-        "qty_7d": 673,
+        "qty_7d": 650,
         "incoming": 0
       },
       {
@@ -415,7 +415,7 @@
         "name": "Áo khoác dạ dáng ngắn cổ phối ren - A590 - Kem - M",
         "real_avail": 0,
         "rate": 1.0,
-        "qty_7d": 8,
+        "qty_7d": 10,
         "incoming": 0
       },
       {
@@ -427,7 +427,7 @@
         "name": "Áo khoác dạ cổ sen cài lệch cúc - A591 - Đỏ burgundy - XL",
         "real_avail": 0,
         "rate": 0.29,
-        "qty_7d": 1008,
+        "qty_7d": 936,
         "incoming": 0
       },
       {
@@ -451,7 +451,7 @@
         "name": "Áo sơ mi linen hoa nhí cổ sen chiết eo - A607 - Trắng - Freesize",
         "real_avail": -1,
         "rate": 0.0,
-        "qty_7d": 47,
+        "qty_7d": 57,
         "incoming": 0
       },
       {
@@ -467,24 +467,24 @@
         "incoming": 0
       },
       {
-        "key": "V:A585NADA",
-        "level": "variant",
-        "code": "A585NaDa",
-        "parent_code": "A585",
-        "variant_code": "A585NaDa",
-        "name": "Áo khoác lông thỏ cổ tròn 2 lớp dày dặn - A585 - Nâu đậm",
-        "real_avail": 0,
-        "rate": 0.0,
-        "qty_7d": 1,
-        "incoming": 0
-      },
-      {
         "key": "V:A559DOM",
         "level": "variant",
         "code": "A559DoM",
         "parent_code": "A559",
         "variant_code": "A559DoM",
         "name": "Áo thun trễ vai cotton zip phối bèo nhún - A559 - Đỏ đô - M",
+        "real_avail": 0,
+        "rate": 0.0,
+        "qty_7d": 0,
+        "incoming": 0
+      },
+      {
+        "key": "V:A585NADA",
+        "level": "variant",
+        "code": "A585NaDa",
+        "parent_code": "A585",
+        "variant_code": "A585NaDa",
+        "name": "Áo khoác lông thỏ cổ tròn 2 lớp dày dặn - A585 - Nâu đậm",
         "real_avail": 0,
         "rate": 0.0,
         "qty_7d": 0,
