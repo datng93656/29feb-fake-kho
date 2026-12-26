@@ -17,7 +17,7 @@
     "red_error_count": 7,
     "topup_30_count": 7,
     "urgent_0_3d_count": 12,
-    "urgent_zero_count": 20,
+    "urgent_zero_count": 19,
     "new_open_count": 29,
     "stopped_parents_count": 10,
     "stopped_variants_count": 0,
@@ -298,8 +298,8 @@
   "urgent_stockout_zero": {
     "updated_at": "2026-12-26T08:19:20+07:00",
     "parents_zero_count": 1,
-    "variants_zero_count": 19,
-    "total_count": 20,
+    "variants_zero_count": 18,
+    "total_count": 19,
     "items": [
       {
         "key": "P:A612",
@@ -515,18 +515,6 @@
         "real_avail": 0,
         "rate": 0.0,
         "qty_7d": 2,
-        "incoming": 0
-      },
-      {
-        "key": "V:A559DOM",
-        "level": "variant",
-        "code": "A559DoM",
-        "parent_code": "A559",
-        "variant_code": "A559DoM",
-        "name": "Áo thun trễ vai cotton zip phối bèo nhún - A559 - Đỏ đô - M",
-        "real_avail": 0,
-        "rate": 0.0,
-        "qty_7d": 0,
         "incoming": 0
       },
       {
