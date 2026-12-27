@@ -17,7 +17,7 @@
     "red_error_count": 6,
     "topup_30_count": 8,
     "urgent_0_3d_count": 14,
-    "urgent_zero_count": 21,
+    "urgent_zero_count": 19,
     "new_open_count": 29,
     "stopped_parents_count": 10,
     "stopped_variants_count": 0,
@@ -317,8 +317,8 @@
   "urgent_stockout_zero": {
     "updated_at": "2026-12-27T09:15:05+07:00",
     "parents_zero_count": 1,
-    "variants_zero_count": 20,
-    "total_count": 21,
+    "variants_zero_count": 18,
+    "total_count": 19,
     "items": [
       {
         "key": "P:A612",
@@ -405,18 +405,6 @@
         "incoming": 0
       },
       {
-        "key": "V:A594HO",
-        "level": "variant",
-        "code": "A594Ho",
-        "parent_code": "A594",
-        "variant_code": "A594Ho",
-        "name": "Áo thô tay bồng trễ vai kèm dây buộc eo - A594 - Hồng",
-        "real_avail": -1,
-        "rate": 4.57,
-        "qty_7d": 606,
-        "incoming": 0
-      },
-      {
         "key": "V:Q81BEM",
         "level": "variant",
         "code": "Q81BeM",
@@ -451,18 +439,6 @@
         "rate": 1.86,
         "qty_7d": 747,
         "incoming": 0
-      },
-      {
-        "key": "V:A611KE-FREESIZE",
-        "level": "variant",
-        "code": "A611Ke-Freesize",
-        "parent_code": "A611",
-        "variant_code": "A611Ke-Freesize",
-        "name": "Áo sơ mi thô giấy tay cộc vạt lệch - A611 - Kem - Freesize",
-        "real_avail": 0,
-        "rate": 1.67,
-        "qty_7d": 200,
-        "incoming": 300
       },
       {
         "key": "V:A594DEXL",
