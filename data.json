@@ -9,12 +9,21 @@
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1eSE3l3RjEzXFKuzmIt0ehFgLDe7C8FWiBNy9wNiZE6g/edit",
   "gasWebAppUrl": "https://script.google.com/macros/s/AKfycbxFfOvMSFIYExQTzAd1pB3EXb3xUMXyyJblwx8tGBRRPidZPxPS30tVm6Sj8OgEvVco/exec",
   "gasStatus": "ACTIVE",
+  "deferred_fake_variants": [
+    {
+      "variant_code": "A594DeXL",
+      "parent_code": "A594",
+      "reason": "chưa đặt vải, để qua tuần",
+      "source": "Zalo chị P L Vân Anh (14:44 / 25/12 16:44)",
+      "until": "2027-01-04"
+    }
+  ],
   "summary": {
     "tab1_count": 34,
     "tab2_count": 48,
     "tab3_count": 11,
     "tab4_count": 10,
-    "red_error_count": 7,
+    "red_error_count": 4,
     "topup_30_count": 7,
     "urgent_0_3d_count": 7,
     "urgent_zero_count": 19,
@@ -37,16 +46,6 @@
   "urgent_strip": {
     "red_errors": [
       {
-        "parent_code": "A591",
-        "severity": "🔴 Lỗi Đỏ",
-        "action": "A591 (Shopee 53054061939): days_to_ship=12 < yêu cầu 15 ngày! ; A591 (A591BeFreesize trên TikTok): pre_order_status=1, pre_order_ship_day=12 (cần bật 15 ngày)! ; A591 (A591GhDaXL trên TikTok): pre_order_status=1, pre_order_ship_day=12 (cần bật 15 ngày)! ; A591 (A591Ke trên TikTok): pre_order_status=1, pre_order_ship_day=10 (cần bật 15 ngày)!",
-        "shopee": "Đặt trước BẬT (12 ngày) · Nhãn đúng",
-        "tiktok": "A591GhDaXL: 12 ngày, A591Ke: 10 ngày, A591BeFreesize: 12 ngày",
-        "eta": "2027-01-11 (còn 14 ngày)\n2027-01-11 (còn 14 ngày)\n2027-01-05 (còn 8 ngày)",
-        "fls": "Không dính khuyến mãi",
-        "stop_status": "Đang bán bình thường"
-      },
-      {
         "parent_code": "A597",
         "severity": "🔴 Lỗi Đỏ",
         "action": "A597 (Shopee 46006983272): đang dính khuyến mãi Shopee ngoài giá ngày!",
@@ -54,16 +53,6 @@
         "tiktok": "A597KeXaTh: 15 ngày",
         "eta": "2027-01-05 (còn 8 ngày)",
         "fls": "Đang dính khuyến mãi Shopee",
-        "stop_status": "Đang bán bình thường"
-      },
-      {
-        "parent_code": "A621",
-        "severity": "🔴 Lỗi Đỏ",
-        "action": "A621 (Shopee 54968702526): đang mở fake kho nhưng Hàng Đặt Trước Shopee đang TẮT! ; A621: Màu 'Kem' đang có sẵn hàng (tồn 530) nhưng thiếu nhãn 'Kem (Sẵn Hàng)'. ; A621: Màu 'Ghi đậm' đang có sẵn hàng (tồn 324) nhưng thiếu nhãn 'Ghi đậm (Sẵn Hàng)'. ; A621: Màu 'Be' đang có sẵn hàng (tồn 234) nhưng thiếu nhãn 'Be (Sẵn Hàng)'. ; A621: Màu 'Nâu đậm' đang có sẵn hàng (tồn 14) nhưng thiếu nhãn 'Nâu đậm (Sẵn Hàng)'. ; A621: Màu 'Đen' đang có sẵn hàng (tồn 14) nhưng thiếu nhãn 'Đen (Sẵn Hàng)'.",
-        "shopee": "Đặt trước TẮT (2 ngày) · Lệch nhãn (5)",
-        "tiktok": "A621Xam: 15 ngày",
-        "eta": "2027-01-08 (còn 11 ngày)",
-        "fls": "Không dính khuyến mãi",
         "stop_status": "Đang bán bình thường"
       },
       {
@@ -77,19 +66,9 @@
         "stop_status": "Đang bán bình thường"
       },
       {
-        "parent_code": "A634",
-        "severity": "🔴 Lỗi Đỏ",
-        "action": "A634 (Shopee 56671644500): days_to_ship=7 < yêu cầu 15 ngày! ; A634 (A634BeFreesize trên TikTok): pre_order_status=1, pre_order_ship_day=7 (cần bật 15 ngày)! ; A634 (A634BeXL trên TikTok): pre_order_status=1, pre_order_ship_day=7 (cần bật 15 ngày)!",
-        "shopee": "Đặt trước BẬT (7 ngày) · Nhãn đúng",
-        "tiktok": "A634BeFreesize: 7 ngày, A634BeXL: 7 ngày",
-        "eta": "2027-01-07 (còn 10 ngày)\n2026-12-31 (còn 3 ngày)",
-        "fls": "Không dính khuyến mãi",
-        "stop_status": "Đang bán bình thường"
-      },
-      {
         "parent_code": "A636",
         "severity": "🔴 Lỗi Đỏ",
-        "action": "A636 (A636DoDoXL): quá ngày hàng về 2026-12-26 (2 ngày)! ; A636: Màu 'Xám đậm' đang có sẵn hàng (tồn 16) nhưng thiếu nhãn 'Xám đậm (Sẵn Hàng)'. ; A636 (A636DoDoFreesize trên TikTok): pre_order_status=1, pre_order_ship_day=5 (cần bật 15 ngày)! ; A636 (A636DoDoXL): đã mở 17 ngày, tồn khả dụng còn 5/9 (holding=6) — kiểm tra tiến độ hàng về! ; A636 (A636XamDaFreesize trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày).",
+        "action": "A636 (A636DoDoXL): quá ngày hàng về 2026-12-26 (2 ngày)! ; A636: Màu 'Xám đậm' đang có sẵn hàng (tồn 16) nhưng thiếu nhãn 'Xám đậm (Sẵn Hàng)'. ; A636 (A636DoDoXL): đã mở 17 ngày, tồn khả dụng còn 5/9 (holding=6) — kiểm tra tiến độ hàng về! ; A636 (A636XamDaFreesize trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày).",
         "shopee": "Đặt trước BẬT (15 ngày) · Lệch nhãn (1)",
         "tiktok": "A636XamDaFreesize: 15 ngày, A636XamDaXL: 15 ngày, A636DoDoFreesize: 5 ngày",
         "eta": "2027-01-11 (còn 14 ngày)\n2027-01-04 (còn 7 ngày)\n2026-12-26 (còn -2 ngày)",
@@ -1708,14 +1687,14 @@
     ],
     "Đang Mở & Lỗi Đỏ": [
       [
-        "🔴 Lỗi Đỏ",
+        "🟢 Ổn Định",
         "A591",
         "Đợt #56 · A591GhDaXL (Đang Fake 30c, Kệ 35c, Giữ đơn 3c)\nĐợt #55 · A591BeFreesize (Đang Fake 50c, Kệ 50c, Giữ đơn 1c)\nĐợt #49 · A591Ke (Đang Fake 130c, Kệ 23c, Giữ đơn 123c)",
         "2027-01-11 (còn 14 ngày)\n2027-01-11 (còn 14 ngày)\n2027-01-05 (còn 8 ngày)",
         "Đặt trước BẬT (12 ngày) · Nhãn đúng",
         "A591GhDaXL: 12 ngày, A591Ke: 10 ngày, A591BeFreesize: 12 ngày",
         "Không dính khuyến mãi",
-        "A591 (Shopee 53054061939): days_to_ship=12 < yêu cầu 15 ngày! ; A591 (A591BeFreesize trên TikTok): pre_order_status=1, pre_order_ship_day=12 (cần bật 15 ngày)! ; A591 (A591GhDaXL trên TikTok): pre_order_status=1, pre_order_ship_day=12 (cần bật 15 ngày)! ; A591 (A591Ke trên TikTok): pre_order_status=1, pre_order_ship_day=10 (cần bật 15 ngày)!",
+        "Theo dõi lịch hàng về & kiểm chốt Fake",
         "Đang bán bình thường",
         ""
       ],
@@ -1732,14 +1711,14 @@
         ""
       ],
       [
-        "🔴 Lỗi Đỏ",
+        "🟢 Ổn Định",
         "A621",
         "Đợt #52 · A621Xam (Đang Fake 30c, Kệ 25c, Giữ đơn 5c)",
         "2027-01-08 (còn 11 ngày)",
-        "Đặt trước TẮT (2 ngày) · Lệch nhãn (5)",
+        "Đặt trước TẮT (cố ý — màu Fake tồn 0)",
         "A621Xam: 15 ngày",
         "Không dính khuyến mãi",
-        "A621 (Shopee 54968702526): đang mở fake kho nhưng Hàng Đặt Trước Shopee đang TẮT! ; A621: Màu 'Kem' đang có sẵn hàng (tồn 530) nhưng thiếu nhãn 'Kem (Sẵn Hàng)'. ; A621: Màu 'Ghi đậm' đang có sẵn hàng (tồn 324) nhưng thiếu nhãn 'Ghi đậm (Sẵn Hàng)'. ; A621: Màu 'Be' đang có sẵn hàng (tồn 234) nhưng thiếu nhãn 'Be (Sẵn Hàng)'. ; A621: Màu 'Nâu đậm' đang có sẵn hàng (tồn 14) nhưng thiếu nhãn 'Nâu đậm (Sẵn Hàng)'. ; A621: Màu 'Đen' đang có sẵn hàng (tồn 14) nhưng thiếu nhãn 'Đen (Sẵn Hàng)'.",
+        "Theo dõi lịch hàng về & kiểm chốt Fake",
         "Đang bán bình thường",
         ""
       ],
@@ -1768,14 +1747,14 @@
         ""
       ],
       [
-        "🔴 Lỗi Đỏ",
+        "🟢 Ổn Định",
         "A634",
         "Đợt #51 · A634BeFreesize (Đang Fake 60c, Kệ 11c, Giữ đơn 20c)\nĐợt #39 · A634BeXL (Đang Fake 60c, Kệ 28c, Giữ đơn 4c)",
         "2027-01-07 (còn 10 ngày)\n2026-12-31 (còn 3 ngày)",
         "Đặt trước BẬT (7 ngày) · Nhãn đúng",
         "A634BeFreesize: 7 ngày, A634BeXL: 7 ngày",
         "Không dính khuyến mãi",
-        "A634 (Shopee 56671644500): days_to_ship=7 < yêu cầu 15 ngày! ; A634 (A634BeFreesize trên TikTok): pre_order_status=1, pre_order_ship_day=7 (cần bật 15 ngày)! ; A634 (A634BeXL trên TikTok): pre_order_status=1, pre_order_ship_day=7 (cần bật 15 ngày)!",
+        "Theo dõi lịch hàng về & kiểm chốt Fake",
         "Đang bán bình thường",
         ""
       ],
@@ -1787,7 +1766,7 @@
         "Đặt trước BẬT (15 ngày) · Lệch nhãn (1)",
         "A636XamDaFreesize: 15 ngày, A636XamDaXL: 15 ngày, A636DoDoFreesize: 5 ngày",
         "Không dính khuyến mãi",
-        "A636 (A636DoDoXL): quá ngày hàng về 2026-12-26 (2 ngày)! ; A636: Màu 'Xám đậm' đang có sẵn hàng (tồn 16) nhưng thiếu nhãn 'Xám đậm (Sẵn Hàng)'. ; A636 (A636DoDoFreesize trên TikTok): pre_order_status=1, pre_order_ship_day=5 (cần bật 15 ngày)! ; A636 (A636DoDoXL): đã mở 17 ngày, tồn khả dụng còn 5/9 (holding=6) — kiểm tra tiến độ hàng về! ; A636 (A636XamDaFreesize trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày).",
+        "A636 (A636DoDoXL): quá ngày hàng về 2026-12-26 (2 ngày)! ; A636: Màu 'Xám đậm' đang có sẵn hàng (tồn 16) nhưng thiếu nhãn 'Xám đậm (Sẵn Hàng)'. ; A636 (A636DoDoXL): đã mở 17 ngày, tồn khả dụng còn 5/9 (holding=6) — kiểm tra tiến độ hàng về! ; A636 (A636XamDaFreesize trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày).",
         "Đang bán bình thường",
         ""
       ],
@@ -3986,21 +3965,20 @@
       {
         "id": "tab3:A591",
         "row_index": 0,
-        "severity": "🔴 Lỗi Đỏ",
+        "severity": "🟢 Ổn Định",
         "parent_code": "A591",
         "batches_text": "Đợt #56 · A591GhDaXL (Đang Fake 30c, Kệ 35c, Giữ đơn 3c)\nĐợt #55 · A591BeFreesize (Đang Fake 50c, Kệ 50c, Giữ đơn 1c)\nĐợt #49 · A591Ke (Đang Fake 130c, Kệ 23c, Giữ đơn 123c)",
         "eta_text": "2027-01-11 (còn 14 ngày)\n2027-01-11 (còn 14 ngày)\n2027-01-05 (còn 8 ngày)",
         "shopee_text": "Đặt trước BẬT (12 ngày) · Nhãn đúng",
         "tiktok_text": "A591GhDaXL: 12 ngày, A591Ke: 10 ngày, A591BeFreesize: 12 ngày",
         "fls_text": "Không dính khuyến mãi",
-        "action_text": "A591 (Shopee 53054061939): days_to_ship=12 < yêu cầu 15 ngày! ; A591 (A591BeFreesize trên TikTok): pre_order_status=1, pre_order_ship_day=12 (cần bật 15 ngày)! ; A591 (A591GhDaXL trên TikTok): pre_order_status=1, pre_order_ship_day=12 (cần bật 15 ngày)! ; A591 (A591Ke trên TikTok): pre_order_status=1, pre_order_ship_day=10 (cần bật 15 ngày)!",
+        "action_text": "Theo dõi lịch hàng về & kiểm chốt Fake",
         "stop_status": "Đang bán bình thường",
         "note": "",
-        "is_red": true,
+        "is_red": false,
         "is_discontinued": false,
         "dkv_hint": "🔥 Bán chạy",
         "chips": [
-          "urgent_0_3d",
           "hero"
         ]
       },
@@ -4028,21 +4006,20 @@
       {
         "id": "tab3:A621",
         "row_index": 2,
-        "severity": "🔴 Lỗi Đỏ",
+        "severity": "🟢 Ổn Định",
         "parent_code": "A621",
         "batches_text": "Đợt #52 · A621Xam (Đang Fake 30c, Kệ 25c, Giữ đơn 5c)",
         "eta_text": "2027-01-08 (còn 11 ngày)",
-        "shopee_text": "Đặt trước TẮT (2 ngày) · Lệch nhãn (5)",
+        "shopee_text": "Đặt trước TẮT (cố ý — màu Fake tồn 0)",
         "tiktok_text": "A621Xam: 15 ngày",
         "fls_text": "Không dính khuyến mãi",
-        "action_text": "A621 (Shopee 54968702526): đang mở fake kho nhưng Hàng Đặt Trước Shopee đang TẮT! ; A621: Màu 'Kem' đang có sẵn hàng (tồn 530) nhưng thiếu nhãn 'Kem (Sẵn Hàng)'. ; A621: Màu 'Ghi đậm' đang có sẵn hàng (tồn 324) nhưng thiếu nhãn 'Ghi đậm (Sẵn Hàng)'. ; A621: Màu 'Be' đang có sẵn hàng (tồn 234) nhưng thiếu nhãn 'Be (Sẵn Hàng)'. ; A621: Màu 'Nâu đậm' đang có sẵn hàng (tồn 14) nhưng thiếu nhãn 'Nâu đậm (Sẵn Hàng)'. ; A621: Màu 'Đen' đang có sẵn hàng (tồn 14) nhưng thiếu nhãn 'Đen (Sẵn Hàng)'.",
+        "action_text": "Theo dõi lịch hàng về & kiểm chốt Fake",
         "stop_status": "Đang bán bình thường",
         "note": "",
-        "is_red": true,
+        "is_red": false,
         "is_discontinued": false,
         "dkv_hint": "🔥 Bán chạy",
         "chips": [
-          "urgent_0_3d",
           "hero"
         ]
       },
@@ -4088,22 +4065,20 @@
       {
         "id": "tab3:A634",
         "row_index": 5,
-        "severity": "🔴 Lỗi Đỏ",
+        "severity": "🟢 Ổn Định",
         "parent_code": "A634",
         "batches_text": "Đợt #51 · A634BeFreesize (Đang Fake 60c, Kệ 11c, Giữ đơn 20c)\nĐợt #39 · A634BeXL (Đang Fake 60c, Kệ 28c, Giữ đơn 4c)",
         "eta_text": "2027-01-07 (còn 10 ngày)\n2026-12-31 (còn 3 ngày)",
         "shopee_text": "Đặt trước BẬT (7 ngày) · Nhãn đúng",
         "tiktok_text": "A634BeFreesize: 7 ngày, A634BeXL: 7 ngày",
         "fls_text": "Không dính khuyến mãi",
-        "action_text": "A634 (Shopee 56671644500): days_to_ship=7 < yêu cầu 15 ngày! ; A634 (A634BeFreesize trên TikTok): pre_order_status=1, pre_order_ship_day=7 (cần bật 15 ngày)! ; A634 (A634BeXL trên TikTok): pre_order_status=1, pre_order_ship_day=7 (cần bật 15 ngày)!",
+        "action_text": "Theo dõi lịch hàng về & kiểm chốt Fake",
         "stop_status": "Đang bán bình thường",
         "note": "",
-        "is_red": true,
+        "is_red": false,
         "is_discontinued": false,
         "dkv_hint": "",
-        "chips": [
-          "urgent_0_3d"
-        ]
+        "chips": []
       },
       {
         "id": "tab3:A636",
@@ -4115,7 +4090,7 @@
         "shopee_text": "Đặt trước BẬT (15 ngày) · Lệch nhãn (1)",
         "tiktok_text": "A636XamDaFreesize: 15 ngày, A636XamDaXL: 15 ngày, A636DoDoFreesize: 5 ngày",
         "fls_text": "Không dính khuyến mãi",
-        "action_text": "A636 (A636DoDoXL): quá ngày hàng về 2026-12-26 (2 ngày)! ; A636: Màu 'Xám đậm' đang có sẵn hàng (tồn 16) nhưng thiếu nhãn 'Xám đậm (Sẵn Hàng)'. ; A636 (A636DoDoFreesize trên TikTok): pre_order_status=1, pre_order_ship_day=5 (cần bật 15 ngày)! ; A636 (A636DoDoXL): đã mở 17 ngày, tồn khả dụng còn 5/9 (holding=6) — kiểm tra tiến độ hàng về! ; A636 (A636XamDaFreesize trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày).",
+        "action_text": "A636 (A636DoDoXL): quá ngày hàng về 2026-12-26 (2 ngày)! ; A636: Màu 'Xám đậm' đang có sẵn hàng (tồn 16) nhưng thiếu nhãn 'Xám đậm (Sẵn Hàng)'. ; A636 (A636DoDoXL): đã mở 17 ngày, tồn khả dụng còn 5/9 (holding=6) — kiểm tra tiến độ hàng về! ; A636 (A636XamDaFreesize trên TikTok): Màu/size này không bật Fake nhưng đang bật Đặt trước (15 ngày).",
         "stop_status": "Đang bán bình thường",
         "note": "",
         "is_red": true,
