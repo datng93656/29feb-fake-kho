@@ -17,7 +17,7 @@
     "red_error_count": 7,
     "topup_30_count": 7,
     "urgent_0_3d_count": 7,
-    "urgent_zero_count": 21,
+    "urgent_zero_count": 19,
     "new_open_count": 15,
     "stopped_parents_count": 10,
     "stopped_variants_count": 0,
@@ -304,8 +304,8 @@
   "urgent_stockout_zero": {
     "updated_at": "2026-12-28T14:15:07+07:00",
     "parents_zero_count": 1,
-    "variants_zero_count": 20,
-    "total_count": 21,
+    "variants_zero_count": 18,
+    "total_count": 19,
     "items": [
       {
         "key": "P:A612",
@@ -354,18 +354,6 @@
         "rate": 9.43,
         "qty_7d": 682,
         "incoming": 224
-      },
-      {
-        "key": "V:A617TRFREESIZE",
-        "level": "variant",
-        "code": "A617TrFreesize",
-        "parent_code": "A617",
-        "variant_code": "A617TrFreesize",
-        "name": "Áo sơ mi gió hàn cổ tàu phối ren dáng ôm - A617 - Trắng - Freesize",
-        "real_avail": 0,
-        "rate": 5.29,
-        "qty_7d": 143,
-        "incoming": 342
       },
       {
         "key": "V:Q81BEM",
@@ -450,18 +438,6 @@
         "rate": 0.57,
         "qty_7d": 638,
         "incoming": 100
-      },
-      {
-        "key": "V:A604XADU",
-        "level": "variant",
-        "code": "A604XaDu",
-        "parent_code": "A604",
-        "variant_code": "A604XaDu",
-        "name": "Áo sơ mi gió nhăn cổ sen phối bèo ngực - A604 - Xanh dương",
-        "real_avail": 0,
-        "rate": 0.43,
-        "qty_7d": 120,
-        "incoming": 0
       },
       {
         "key": "V:A350NANH",
