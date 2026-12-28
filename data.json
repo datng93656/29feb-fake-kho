@@ -17,7 +17,7 @@
     "red_error_count": 6,
     "topup_30_count": 2,
     "urgent_0_3d_count": 4,
-    "urgent_zero_count": 22,
+    "urgent_zero_count": 21,
     "new_open_count": 9,
     "stopped_parents_count": 10,
     "stopped_variants_count": 0,
@@ -187,8 +187,8 @@
   "urgent_stockout_zero": {
     "updated_at": "2026-12-28T08:16:09+07:00",
     "parents_zero_count": 1,
-    "variants_zero_count": 21,
-    "total_count": 22,
+    "variants_zero_count": 20,
+    "total_count": 21,
     "items": [
       {
         "key": "P:A612",
@@ -356,18 +356,6 @@
         "real_avail": 0,
         "rate": 1.0,
         "qty_7d": 41,
-        "incoming": 0
-      },
-      {
-        "key": "V:A590KEM",
-        "level": "variant",
-        "code": "A590KeM",
-        "parent_code": "A590",
-        "variant_code": "A590KeM",
-        "name": "Áo khoác dạ dáng ngắn cổ phối ren - A590 - Kem - M",
-        "real_avail": 0,
-        "rate": 0.71,
-        "qty_7d": 5,
         "incoming": 0
       },
       {
