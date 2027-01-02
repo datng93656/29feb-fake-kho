@@ -26,7 +26,7 @@
     "red_error_count": 1,
     "topup_30_count": 5,
     "urgent_0_3d_count": 4,
-    "urgent_zero_count": 37,
+    "urgent_zero_count": 33,
     "new_open_count": 9,
     "stopped_parents_count": 10,
     "stopped_variants_count": 0,
@@ -185,8 +185,8 @@
   "urgent_stockout_zero": {
     "updated_at": "2027-01-02T14:15:08+07:00",
     "parents_zero_count": 4,
-    "variants_zero_count": 33,
-    "total_count": 37,
+    "variants_zero_count": 29,
+    "total_count": 33,
     "items": [
       {
         "key": "P:A487",
@@ -273,30 +273,6 @@
         "incoming": 0
       },
       {
-        "key": "V:A622BEFREESIZE",
-        "level": "variant",
-        "code": "A622BeFreesize",
-        "parent_code": "A622",
-        "variant_code": "A622BeFreesize",
-        "name": "Áo khoác kaki 2 lớp cổ sen cách điệu chi tiết Napoleon - A622 - Be - Freesize",
-        "real_avail": 0,
-        "rate": 12.71,
-        "qty_7d": 395,
-        "incoming": 0
-      },
-      {
-        "key": "V:A622BEXL",
-        "level": "variant",
-        "code": "A622BeXL",
-        "parent_code": "A622",
-        "variant_code": "A622BeXL",
-        "name": "Áo khoác kaki 2 lớp cổ sen cách điệu chi tiết Napoleon - A622 - Be - XL",
-        "real_avail": 0,
-        "rate": 10.0,
-        "qty_7d": 395,
-        "incoming": 0
-      },
-      {
         "key": "V:A611TR-FREESIZE",
         "level": "variant",
         "code": "A611Tr-Freesize",
@@ -318,18 +294,6 @@
         "real_avail": 0,
         "rate": 8.57,
         "qty_7d": 126,
-        "incoming": 0
-      },
-      {
-        "key": "V:A573XAM",
-        "level": "variant",
-        "code": "A573Xam",
-        "parent_code": "A573",
-        "variant_code": "A573Xam",
-        "name": "Áo khoác dạ ép hai lớp dáng ngắn tay bo - A573 - Xám",
-        "real_avail": 0,
-        "rate": 7.67,
-        "qty_7d": 96,
         "incoming": 0
       },
       {
@@ -570,18 +534,6 @@
         "real_avail": 0,
         "rate": 0.14,
         "qty_7d": 1,
-        "incoming": 0
-      },
-      {
-        "key": "V:A607TRFREESIZE",
-        "level": "variant",
-        "code": "A607TrFreesize",
-        "parent_code": "A607",
-        "variant_code": "A607TrFreesize",
-        "name": "Áo sơ mi linen hoa nhí cổ sen chiết eo - A607 - Trắng - Freesize",
-        "real_avail": -1,
-        "rate": 0.0,
-        "qty_7d": 74,
         "incoming": 0
       },
       {
